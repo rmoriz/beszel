@@ -1,0 +1,19 @@
+[request]
+method = "GET"
+path = "/api/collections/alerts_history/records?sort=-value"
+
+[request.headers]
+Authorization = "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb2xsZWN0aW9uSWQiOiJwYmNfMzE0MjYzNTgyMyIsImV4cCI6MTc5ODY0MDQ1NSwiaWQiOiJ3dG96cm9kcmR3YjNramMiLCJyZWZyZXNoYWJsZSI6dHJ1ZSwidHlwZSI6ImF1dGgifQ.fesjPTHpuFx0U5ctF7BfGSMhriqCBGY4tcfMMzGEikg"
+
+[response]
+status = 200
+literal = ["body", "effects"]
+optional_headers = []
+
+[response.headers]
+content-type = "application/json"
+cross-origin-opener-policy = "same-origin"
+vary = "Origin"
+x-content-type-options = "nosniff"
+x-frame-options = "SAMEORIGIN"
+x-xss-protection = "1; mode=block"

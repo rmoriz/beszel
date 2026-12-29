@@ -1,0 +1,50 @@
+{
+  "unit": "internal/entities/monitor/",
+  "files": 3,
+  "fingerprint": "c1c7af84ed4faa06",
+  "file_sha256": {
+    "go.mod": "20e7c15a036061afca1de98b29491b86510a71ffcc058bc4fb4f4dd21c7ec79f",
+    "go.sum": "00d07756de1cb419f6132d6be01e13261f2897fb7fb2c3771e535f8248eaa982",
+    "internal/entities/monitor/monitor.go": "fa348dcbbddd33f0981678438c4cb56fc4a6fe1c3bd11a600d36a7117f74c610"
+  },
+  "closure": 2,
+  "producer": {
+    "version": "6.4.0",
+    "sha256": "f5b81639af78f719accc38ed2ad4f6a6ed48dcaa8aec4b92099d8f1ff0cd95af",
+    "target": "aarch64-macos"
+  },
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": false,
+    "no_messages": false
+  },
+  "time_zone": {
+    "TZ": null,
+    "localtime": "Europe/Berlin"
+  },
+  "locale": {
+    "LC_ALL": "en_US.UTF-8",
+    "LC_CTYPE": null,
+    "LC_MESSAGES": null,
+    "LANG": "de_DE.UTF-8"
+  },
+  "cases": 141,
+  "cases_hash": "19d70917f1f46967",
+  "generated": 237,
+  "dropped": 0,
+  "inapplicable": 96,
+  "explored": [],
+  "sources": true,
+  "runtime": {
+    "program": "go",
+    "version": "go version go1.27.5 darwin/arm64"
+  },
+  "invocation": {
+    "args": [
+      "record",
+      "rust/monitor-rs"
+    ],
+    "cwd": "../.."
+  }
+}

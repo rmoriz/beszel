@@ -1,0 +1,46 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "agent/health/",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "health-rs",
+  "exports": [
+    {
+      "name": "Update",
+      "file": "agent/health/health.go",
+      "line": 79,
+      "params": [],
+      "returns": "void",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(error)",
+      "prototype": "func Update() error"
+    },
+    {
+      "name": "CleanUp",
+      "file": "agent/health/health.go",
+      "line": 98,
+      "params": [],
+      "returns": "void",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(error)",
+      "prototype": "func CleanUp() error"
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "Check",
+      "file": "agent/health/health.go",
+      "line": 55,
+      "reason": "takes nothing and reads the clock or randomness (`time.Since`): one recorded case is one moment"
+    }
+  ],
+  "end_state": "scaffold"
+}

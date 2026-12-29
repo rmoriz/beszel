@@ -1,0 +1,37 @@
+# CLI surface that the Go obligation detectors cannot enumerate (ADR-008).
+# Declared from the original's hub/agent entry points and PocketBase cobra/pflag definitions.
+commands = [
+  "serve",
+  "migrate",
+  "superuser",
+  "health",
+  "update",
+  "fingerprint",
+  "help",
+]
+
+flags = [
+  "--dev",
+  "--dir",
+  "--encryptionEnv",
+  "--queryTimeout",
+  "--version",
+  "-v",
+  "--help",
+  "-h",
+  "serve --http",
+  "serve --https",
+  "serve --origins",
+  "health --url",
+  "update --china-mirrors",
+  "--key",
+  "-k",
+  "--listen",
+  "-l",
+  "--url",
+  "-u",
+  "--token",
+  "-t",
+  "--china-mirrors",
+  "-c",
+]

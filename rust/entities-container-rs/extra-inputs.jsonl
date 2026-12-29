@@ -1,0 +1,65 @@
+{"fn":"IsStoppedStatus","args":["Up 5 minutes"]}
+{"fn":"IsStoppedStatus","args":["Up About a minute (Paused)"]}
+{"fn":"IsStoppedStatus","args":["Exited (0) 2 minutes ago"]}
+{"fn":"IsStoppedStatus","args":["Exited (143) 2 minutes ago"]}
+{"fn":"IsStoppedStatus","args":["Exited (137) 2 minutes ago"]}
+{"fn":"IsStoppedStatus","args":["Exited (1) 2 minutes ago"]}
+{"fn":"IsStoppedStatus","args":["Created"]}
+{"fn":"IsStoppedStatus","args":["Restarting (1) 2 seconds ago"]}
+{"fn":"IsStoppedStatus","args":["Dead"]}
+{"fn":"IsStoppedStatus","args":["Removing"]}
+{"fn":"IsStoppedStatus","args":["Paused"]}
+{"fn":"IsStoppedStatus","args":[""]}
+{"fn":"IsStoppedStatus","args":["up 5 minutes"]}
+{"fn":"IsStoppedStatus","args":["UP 5 minutes"]}
+{"fn":"IsStoppedStatus","args":["Up 5 minutes (Paused)"]}
+{"fn":"IsStoppedStatus","args":["Up 5 minutes (paused)"]}
+{"fn":"IsStoppedStatus","args":["Up 5 minutes (Paused) "]}
+{"fn":"IsStoppedStatus","args":["Up 5 minutes(Paused)"]}
+{"fn":"IsStoppedStatus","args":["Running"]}
+{"fn":"IsStoppedStatus","args":["Exited"]}
+{"fn":"IsStoppedStatus","args":["Up"]}
+{"fn":"IsStoppedStatus","args":["Up 5 minutes (Paused) extra"]}
+{"fn":"IsStoppedStatus","args":["Up 5 minutes (Paused))"]}
+{"fn":"IsStoppedStatus","args":[" Up 5 minutes"]}
+{"fn":"IsStoppedStatus","args":["Up\t5 minutes"]}
+{"fn":"IsStoppedStatus","args":["Üp 5 minutes"]}
+{"fn":"IsCrashedStatus","args":["Up 5 minutes"]}
+{"fn":"IsCrashedStatus","args":["Up About a minute (Paused)"]}
+{"fn":"IsCrashedStatus","args":["Exited (0) 2 minutes ago"]}
+{"fn":"IsCrashedStatus","args":["Exited (143) 2 minutes ago"]}
+{"fn":"IsCrashedStatus","args":["Exited (137) 2 minutes ago"]}
+{"fn":"IsCrashedStatus","args":["Exited (1) 2 minutes ago"]}
+{"fn":"IsCrashedStatus","args":["Created"]}
+{"fn":"IsCrashedStatus","args":["Restarting (1) 2 seconds ago"]}
+{"fn":"IsCrashedStatus","args":["Dead"]}
+{"fn":"IsCrashedStatus","args":["Removing"]}
+{"fn":"IsCrashedStatus","args":["Paused"]}
+{"fn":"IsCrashedStatus","args":[""]}
+{"fn":"IsCrashedStatus","args":["exited (1) 2 minutes ago"]}
+{"fn":"IsCrashedStatus","args":["restarting (1) 2 seconds ago"]}
+{"fn":"IsCrashedStatus","args":["dead"]}
+{"fn":"IsCrashedStatus","args":["Exit (1) 2 minutes ago"]}
+{"fn":"IsCrashedStatus","args":["Exited 1"]}
+{"fn":"IsCrashedStatus","args":["Exited ("]}
+{"fn":"IsCrashedStatus","args":["Exited ()"]}
+{"fn":"IsCrashedStatus","args":["Exited () 2 minutes ago"]}
+{"fn":"IsCrashedStatus","args":["Exited (0)"]}
+{"fn":"IsCrashedStatus","args":["Exited (143)"]}
+{"fn":"IsCrashedStatus","args":["Exited (137)"]}
+{"fn":"IsCrashedStatus","args":["Exited (1)"]}
+{"fn":"IsCrashedStatus","args":["Exited (1))"]}
+{"fn":"IsCrashedStatus","args":["Exited ((1) 2 minutes ago"]}
+{"fn":"IsCrashedStatus","args":["Exited (0)) 2 minutes ago"]}
+{"fn":"IsCrashedStatus","args":["Exited (137) (foo)"]}
+{"fn":"IsCrashedStatus","args":["Exited (-1) 2 minutes ago"]}
+{"fn":"IsCrashedStatus","args":["Exited (01) 2 minutes ago"]}
+{"fn":"IsCrashedStatus","args":["Exited ( 1) 2 minutes ago"]}
+{"fn":"IsCrashedStatus","args":["Exited (1 ) 2 minutes ago"]}
+{"fn":"IsCrashedStatus","args":["Restarting"]}
+{"fn":"IsCrashedStatus","args":["Deadbeef"]}
+{"fn":"IsCrashedStatus","args":["Up 5 minutes (Paused)"]}
+{"fn":"IsCrashedStatus","args":[" Exited (1) 2 minutes ago"]}
+{"fn":"IsCrashedStatus","args":["Exited (1)\t2 minutes ago"]}
+{"fn":"IsCrashedStatus","args":["Exited (１) 2 minutes ago"]}
+{"fn":"IsCrashedStatus","args":["Exited (0)"]}

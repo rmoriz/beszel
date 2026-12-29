@@ -1,0 +1,1 @@
+{"config":"# Values for port, users, token, and tags are optional.\n# Defaults are port 45876, the first created user, and a generated UUID token.\n\nsystems:\n    - name: Test Server\n      host: 127.0.0.1\n      port: 45876\n      token: test-token-123\n      users:\n        - admin@example.com\n"}

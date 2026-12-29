@@ -1,0 +1,17 @@
+{"args":["active"],"fn":"ParseServiceStatus","from":{"file":"systemd_test.go","line":32,"source":"tests","test":"TestParseServiceStatus"}}
+{"args":["inactive"],"fn":"ParseServiceStatus","from":{"file":"systemd_test.go","line":32,"source":"tests","test":"TestParseServiceStatus"}}
+{"args":["failed"],"fn":"ParseServiceStatus","from":{"file":"systemd_test.go","line":32,"source":"tests","test":"TestParseServiceStatus"}}
+{"args":["activating"],"fn":"ParseServiceStatus","from":{"file":"systemd_test.go","line":32,"source":"tests","test":"TestParseServiceStatus"}}
+{"args":["deactivating"],"fn":"ParseServiceStatus","from":{"file":"systemd_test.go","line":32,"source":"tests","test":"TestParseServiceStatus"}}
+{"args":["reloading"],"fn":"ParseServiceStatus","from":{"file":"systemd_test.go","line":32,"source":"tests","test":"TestParseServiceStatus"}}
+{"args":["unknown"],"fn":"ParseServiceStatus","from":{"file":"systemd_test.go","line":32,"source":"tests","test":"TestParseServiceStatus"}}
+{"args":[""],"fn":"ParseServiceStatus","from":{"file":"systemd_test.go","line":32,"source":"tests","test":"TestParseServiceStatus"}}
+{"args":["dead"],"fn":"ParseServiceSubState","from":{"file":"systemd_test.go","line":56,"source":"tests","test":"TestParseServiceSubState"}}
+{"args":["running"],"fn":"ParseServiceSubState","from":{"file":"systemd_test.go","line":56,"source":"tests","test":"TestParseServiceSubState"}}
+{"args":["exited"],"fn":"ParseServiceSubState","from":{"file":"systemd_test.go","line":56,"source":"tests","test":"TestParseServiceSubState"}}
+{"args":["failed"],"fn":"ParseServiceSubState","from":{"file":"systemd_test.go","line":56,"source":"tests","test":"TestParseServiceSubState"}}
+{"args":["waiting"],"fn":"ParseServiceSubState","from":{"file":"systemd_test.go","line":56,"source":"tests","test":"TestParseServiceSubState"}}
+{"args":["elapsed"],"fn":"ParseServiceSubState","from":{"file":"systemd_test.go","line":56,"source":"tests","test":"TestParseServiceSubState"}}
+{"args":["unknown"],"fn":"ParseServiceSubState","from":{"file":"systemd_test.go","line":56,"source":"tests","test":"TestParseServiceSubState"}}
+{"args":["other"],"fn":"ParseServiceSubState","from":{"file":"systemd_test.go","line":56,"source":"tests","test":"TestParseServiceSubState"}}
+{"args":[""],"fn":"ParseServiceSubState","from":{"file":"systemd_test.go","line":56,"source":"tests","test":"TestParseServiceSubState"}}

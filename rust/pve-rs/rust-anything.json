@@ -1,0 +1,59 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "agent/pve/",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "pve-rs",
+  "exports": [
+    {
+      "name": "NormalizeURL",
+      "file": "agent/pve/client.go",
+      "line": 81,
+      "params": [
+        {
+          "name": "raw",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string, error)",
+      "prototype": "func NormalizeURL(raw string) (string, error)"
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "NewClient",
+      "file": "agent/pve/client.go",
+      "line": 51,
+      "reason": "takes or returns a pointer (`*Client`)"
+    },
+    {
+      "name": "IsStatus",
+      "file": "agent/pve/client.go",
+      "line": 127,
+      "reason": "takes an `error` value"
+    },
+    {
+      "name": "VMDiskSize",
+      "file": "agent/pve/disks.go",
+      "line": 21,
+      "reason": "uses `json.RawMessage` from another package"
+    },
+    {
+      "name": "RedactConfig",
+      "file": "agent/pve/redact.go",
+      "line": 15,
+      "reason": "uses `json.RawMessage` from another package"
+    }
+  ],
+  "end_state": "scaffold"
+}

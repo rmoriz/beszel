@@ -1,0 +1,28 @@
+recorded_path = "/api/collections/network_monitors/records"
+[request]
+method = "POST"
+path = "/api/collections/network_monitors/records"
+body = '{"system":"testsystem00001","target":"10.0.0.1","protocol":"tcp","port":443,"interval":60,"enabled":true,"name":"Tcp Monitor"}'
+
+[request.headers]
+Authorization = "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb2xsZWN0aW9uSWQiOiJfcGJfdXNlcnNfYXV0aF8iLCJleHAiOjQ5NTE5MzA1NjQsImlkIjoidmo4MHhjMHJ6anhscWxjIiwicmVmcmVzaGFibGUiOmZhbHNlLCJ0eXBlIjoiYXV0aCJ9.DJ4hFOkUCLfJPRHhOVJYtpBr_SaGSum1JLJLxgAGkpI"
+Content-Type = "application/json"
+
+[response]
+status = 200
+literal = ["body", "effects"]
+optional_headers = []
+
+[response.headers]
+content-type = "application/json"
+cross-origin-opener-policy = "same-origin"
+vary = "Origin"
+x-content-type-options = "nosniff"
+x-frame-options = "SAMEORIGIN"
+x-xss-protection = "1; mode=block"
+
+[flow]
+expect_status = 200
+
+[flow.capture]
+monitor_id = "/id"

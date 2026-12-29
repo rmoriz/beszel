@@ -1,0 +1,64 @@
+{
+  "unit": "agent/pve/",
+  "files": 8,
+  "fingerprint": "1cd0eeeff27e5f0c",
+  "file_sha256": {
+    "agent/pve/client.go": "cc2c720af9282c02069119fb1034a5159705ce09df0d11ea8d1b5be60e2b204d",
+    "agent/pve/client_test.go": "93bd28e23cc640f798cd9ccc2663051d91dc146ded0881f442bb963eaa3596fb",
+    "agent/pve/disks.go": "881ae498108a39601055825f4371d4c96fb07e487ce354fe8675dac25bbaaa53",
+    "agent/pve/redact.go": "236255022991f7fbdd074c95230205de643158e56d9e67d80de5126825b08283",
+    "agent/pve/redact_test.go": "3578b03c64b7acaf61db74716e53e25b452280ae958676bbb396b3913e6c63f6",
+    "agent/pve/types.go": "10b487ecba1416431f9d0685f2cdfea6a64201980e9255c10bffc09775cea329",
+    "go.mod": "20e7c15a036061afca1de98b29491b86510a71ffcc058bc4fb4f4dd21c7ec79f",
+    "go.sum": "00d07756de1cb419f6132d6be01e13261f2897fb7fb2c3771e535f8248eaa982"
+  },
+  "closure": 2,
+  "producer": {
+    "version": "6.4.0",
+    "sha256": "f5b81639af78f719accc38ed2ad4f6a6ed48dcaa8aec4b92099d8f1ff0cd95af",
+    "target": "aarch64-macos"
+  },
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": false,
+    "no_messages": false
+  },
+  "time_zone": {
+    "TZ": null,
+    "localtime": "Europe/Berlin"
+  },
+  "locale": {
+    "LC_ALL": "en_US.UTF-8",
+    "LC_CTYPE": null,
+    "LC_MESSAGES": null,
+    "LANG": "de_DE.UTF-8"
+  },
+  "cases": 437,
+  "cases_hash": "77bb4249b7beeebe",
+  "generated": 437,
+  "dropped": 0,
+  "inapplicable": 0,
+  "explored": [],
+  "sources": true,
+  "runtime": {
+    "program": "go",
+    "version": "go version go1.27.5 darwin/arm64"
+  },
+  "invocation": {
+    "args": [
+      "record",
+      "rust/pve-rs",
+      "--inputs",
+      "/private/var/folders/yv/wmw_npmn7y5c2lwxjywt_f800000gn/T/opencode/pve-inputs-combined.jsonl",
+      "--from-tests",
+      "--",
+      "go",
+      "test",
+      "-tags",
+      "testing",
+      "./agent/pve"
+    ],
+    "cwd": "../.."
+  }
+}

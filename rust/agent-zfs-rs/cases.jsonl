@@ -1,0 +1,7 @@
+{"args":[],"error":"zpool list: exec: \"zpool\": executable file not found in $PATH","fn":"PoolStats","post":true}
+{"args":[],"error":"zfs list: exec: \"zfs\": executable file not found in $PATH","fn":"Datasets","post":true}
+{"args":[],"error":"zpool status: exec: \"zpool\": executable file not found in $PATH","fn":"PoolStatuses","post":true}
+{"args":[],"error":"unsupported operation","fn":"ARCSize","post":true}
+{"args":[],"error":"unsupported operation","fn":"PoolKernelStats","post":true}
+{"args":[],"error":"zfs list: exec: \"zfs\": executable file not found in $PATH","fn":"Datasets","post":true,"from":{"file":"zfs_nonlinux_test.go","line":34,"source":"tests","test":"TestCollectorsUseUtilitiesOnNonLinux"}}
+{"args":[],"error":"zpool list: exec: \"zpool\": executable file not found in $PATH","fn":"PoolStats","post":true,"from":{"file":"zfs_nonlinux_test.go","line":31,"source":"tests","test":"TestCollectorsUseUtilitiesOnNonLinux"}}

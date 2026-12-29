@@ -1,0 +1,134 @@
+name: Rust release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            target: x86_64-unknown-linux-gnu
+            cross: false
+            archive: tar.gz
+          - os: ubuntu-latest
+            target: aarch64-unknown-linux-gnu
+            cross: true
+            archive: tar.gz
+          - os: ubuntu-latest
+            target: x86_64-unknown-linux-musl
+            cross: true
+            archive: tar.gz
+          - os: ubuntu-latest
+            target: x86_64-unknown-freebsd
+            cross: true
+            archive: tar.gz
+          - os: macos-latest
+            target: aarch64-apple-darwin
+            cross: false
+            archive: tar.gz
+          - os: macos-latest
+            target: x86_64-apple-darwin
+            cross: false
+            archive: tar.gz
+          - os: windows-latest
+            target: x86_64-pc-windows-msvc
+            cross: false
+            archive: zip
+    steps:
+      - uses: actions/checkout@v7
+      - uses: oven-sh/setup-bun@v2
+      - name: Build web UI
+        shell: bash
+        run: |
+          bun install --no-save --cwd ./internal/site
+          bun run --cwd ./internal/site build
+          mkdir -p rust/app/dist
+          cp -R internal/site/dist/. rust/app/dist/
+      - name: Set up .NET
+        if: matrix.target == 'x86_64-pc-windows-msvc'
+        uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: "9.0.x"
+      - name: Build Windows LHM helper
+        if: matrix.target == 'x86_64-pc-windows-msvc'
+        shell: bash
+        run: dotnet build -c Release ./agent/lhm/beszel_lhm.csproj
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.target }}
+      - name: Install cross
+        if: matrix.cross
+        uses: taiki-e/install-action@v2
+        with:
+          tool: cross
+      - name: Build release binaries
+        shell: bash
+        run: |
+          if [[ "${{ matrix.cross }}" == "true" ]]; then
+            cross build --release --manifest-path rust/agent/Cargo.toml --target ${{ matrix.target }}
+            cross build --release --manifest-path rust/app/Cargo.toml --target ${{ matrix.target }}
+          else
+            cargo build --release --manifest-path rust/agent/Cargo.toml --target ${{ matrix.target }}
+            cargo build --release --manifest-path rust/app/Cargo.toml --target ${{ matrix.target }}
+          fi
+      - name: Package and checksum
+        shell: bash
+        run: |
+          bash rust/packaging/package-release.sh \
+            --target "${{ matrix.target }}" \
+            --hub-bin "rust/app/target/${{ matrix.target }}/release/hub${{ matrix.target == 'x86_64-pc-windows-msvc' && '.exe' || '' }}" \
+            --agent-bin "rust/agent/target/${{ matrix.target }}/release/beszel-agent${{ matrix.target == 'x86_64-pc-windows-msvc' && '.exe' || '' }}" \
+            --out dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rust-binaries-${{ matrix.target }}
+          path: dist/*
+  docker:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: docker/setup-buildx-action@v4
+      - uses: docker/login-action@v4
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - uses: docker/build-push-action@v7
+        with:
+          context: .
+          file: rust/packaging/Dockerfile.hub
+          push: true
+          tags: ghcr.io/${{ github.repository }}/beszel-rust:edge
+      - uses: docker/build-push-action@v7
+        with:
+          context: .
+          file: rust/packaging/Dockerfile.agent
+          push: true
+          tags: ghcr.io/${{ github.repository }}/beszel-agent-rust:edge
+  release:
+    needs: [build]
+    if: startsWith(github.ref, 'refs/tags/')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+          merge-multiple: true
+      - uses: softprops/action-gh-release@v2
+        with:
+          draft: false
+          prerelease: false
+          files: artifacts/*

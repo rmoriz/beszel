@@ -1,0 +1,10 @@
+{"fn":"LookPathHomebrew","args":["/usr/libexec/cups/backend/http"]}
+{"fn":"LookPathHomebrew","args":["/usr/libexec/cups/backend/ipp"]}
+{"fn":"LookPathHomebrew","args":["/bin/ls"]}
+{"fn":"LookPathHomebrew","args":["/usr/bin/env"]}
+{"fn":"LookPathHomebrew","args":["/usr/libexec/cups/backend"]}
+{"fn":"LookPathHomebrew","args":["\u0378"]}
+{"fn":"LookPathHomebrew","args":["a\u0378b"]}
+{"fn":"LookPathHomebrew","args":["/\u0378"]}
+{"fn":"LookPathHomebrew","args":["/tmp/\u0378"]}
+{"fn":"LookPathHomebrew","args":["\u0380"]}

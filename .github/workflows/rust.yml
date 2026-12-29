@@ -1,0 +1,222 @@
+name: Rust port
+
+on:
+  push:
+    paths:
+      - "rust/**"
+      - "internal/site/**"
+      - ".github/workflows/rust.yml"
+  pull_request:
+    paths:
+      - "rust/**"
+      - "internal/site/**"
+      - ".github/workflows/rust.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  hub:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Set up bun
+        uses: oven-sh/setup-bun@v2
+
+      - name: Build web UI assets
+        run: |
+          bun install --no-save --cwd ./internal/site
+          bun run --cwd ./internal/site build
+          mkdir -p rust/app/dist
+          cp -R internal/site/dist/. rust/app/dist/
+
+      - name: Set up Go (for original replay/drift/interop)
+        uses: actions/setup-go@v7
+        with:
+          go-version: stable
+
+      - name: Download Go modules and build reference hub (with retry)
+        run: |
+          for attempt in 1 2 3 4 5; do
+            if go mod download && go build -o build/beszel ./internal/cmd/hub; then
+              exit 0
+            fi
+            echo "Go module download failed (attempt $attempt); retrying..."
+            sleep $((attempt * 5))
+          done
+          exit 1
+
+      - name: Set up Rust
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+
+      - name: Format, lint, test and build native hub
+        run: |
+          cargo fmt --manifest-path rust/app/Cargo.toml -- --check
+          cargo clippy --manifest-path rust/app/Cargo.toml --all-targets -- -D warnings
+          cargo test --manifest-path rust/app/Cargo.toml
+          cargo build --release --manifest-path rust/app/Cargo.toml
+
+      - name: Format, lint, test and build native agent
+        run: |
+          cargo fmt --manifest-path rust/agent/Cargo.toml -- --check
+          cargo clippy --manifest-path rust/agent/Cargo.toml --all-targets -- -D warnings
+          cargo test --manifest-path rust/agent/Cargo.toml
+          cargo build --release --manifest-path rust/agent/Cargo.toml
+
+      - name: Test wired unit crate
+        run: cargo test --manifest-path rust/hub-systems-rs/Cargo.toml
+
+      - name: Install rust-anything
+        run: cargo install rust-anything --version 6.4.1 --locked
+
+      - name: Replay recorded HTTP cases
+        run: rust-anything app replay . --build "bash rust/record/with-smtp-forward.sh $PWD/rust/app/target/release/hub"
+
+      - name: Check recording drift (Go original vs Rust hub)
+        run: rust-anything app drift . --build "bash rust/record/with-smtp-forward.sh $PWD/rust/app/target/release/hub"
+
+      - name: Replay and drift recorded CLI cases
+        run: |
+          rust-anything app replay rust/cli-cases/hub --build "$PWD/rust/app/target/release/hub"
+          rust-anything app replay rust/cli-cases/agent --build "$PWD/rust/agent/target/release/beszel-agent"
+          rust-anything app drift rust/cli-cases/hub --build "$PWD/rust/app/target/release/hub"
+          rust-anything app drift rust/cli-cases/agent --build "$PWD/rust/agent/target/release/beszel-agent"
+
+      - name: Check obligations
+        run: GOOS=linux rust-anything obligations . --check
+
+      - name: CLI smoke tests
+        run: bash rust/tests/cli.sh
+
+      - name: Interop matrix (Go <-> Rust WebSocket/SSH + migration)
+        run: bash rust/interop.sh
+
+  native:
+    runs-on: ${{ matrix.os }}
+    env:
+      CARGO_PROFILE_RELEASE_LTO: "false"
+      CARGO_PROFILE_RELEASE_CODEGEN_UNITS: "16"
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-15-intel, windows-latest]
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Set up bun
+        uses: oven-sh/setup-bun@v2
+
+      - name: Build web UI assets
+        shell: bash
+        run: |
+          bun install --no-save --cwd ./internal/site
+          bun run --cwd ./internal/site build
+          mkdir -p rust/app/dist
+          cp -R internal/site/dist/. rust/app/dist/
+
+      - name: Set up Rust
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+
+      - name: Build and test hub
+        shell: bash
+        run: |
+          cargo test --manifest-path rust/app/Cargo.toml
+          cargo build --release --manifest-path rust/app/Cargo.toml
+
+      - name: Set up .NET for Windows LHM helper
+        if: matrix.os == 'windows-latest'
+        uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: "9.0.x"
+
+      - name: Build and smoke-test Windows LHM helper
+        if: matrix.os == 'windows-latest'
+        shell: pwsh
+        run: |
+          dotnet build -c Release ./agent/lhm/beszel_lhm.csproj
+          $helper = "./agent/lhm/bin/Release/net48/beszel_lhm.exe"
+          $out = "getTemps" | & $helper
+          if ($LASTEXITCODE -ne 0) { Write-Error "LHM helper exited $LASTEXITCODE"; exit 1 }
+          Write-Output "LHM helper answered getTemps ($($out.Count) response lines)"
+
+      - name: Build and test agent
+        shell: bash
+        run: |
+          cargo test --manifest-path rust/agent/Cargo.toml
+          cargo build --release --manifest-path rust/agent/Cargo.toml
+
+  cross:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        target:
+          - aarch64-unknown-linux-gnu
+          - x86_64-unknown-linux-musl
+          - aarch64-unknown-linux-musl
+          - x86_64-unknown-freebsd
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: Install cross
+        uses: taiki-e/install-action@v2
+        with:
+          tool: cross
+      - name: Set up Rust
+        uses: dtolnay/rust-toolchain@stable
+      - name: Cross-check agent
+        run: cross check --manifest-path rust/agent/Cargo.toml --target ${{ matrix.target }}
+      - name: Cross-check hub (native UI placeholder)
+        run: |
+          mkdir -p rust/app/dist
+          echo '<!doctype html><title>beszel</title>' > rust/app/dist/index.html
+          cross check --manifest-path rust/app/Cargo.toml --target ${{ matrix.target }}
+
+
+  bsd:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: openbsd
+            prepare: pkg_add rust
+          - os: freebsd
+            prepare: pkg install -y rust
+    steps:
+      - uses: actions/checkout@v7
+      - name: Test on OpenBSD
+        if: matrix.os == 'openbsd'
+        uses: vmactions/openbsd-vm@v1
+        with:
+          usesh: true
+          prepare: ${{ matrix.prepare }}
+          run: cargo test --manifest-path rust/agent/Cargo.toml
+      - name: Test on FreeBSD
+        if: matrix.os == 'freebsd'
+        uses: vmactions/freebsd-vm@v1
+        with:
+          usesh: true
+          prepare: ${{ matrix.prepare }}
+          run: cargo test --manifest-path rust/agent/Cargo.toml
+
+  deny:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: Set up Rust
+        uses: dtolnay/rust-toolchain@stable
+      - name: Install cargo-deny
+        run: cargo install cargo-deny --version 0.22.3 --locked
+      - name: Cargo deny (hub)
+        run: cargo deny --manifest-path rust/app/Cargo.toml --config rust/deny.toml check
+      - name: Cargo deny (agent)
+        run: cargo deny --manifest-path rust/agent/Cargo.toml --config rust/deny-agent.toml check

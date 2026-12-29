@@ -1,0 +1,60 @@
+{
+  "unit": "internal/entities/smart/",
+  "files": 4,
+  "fingerprint": "b39e1528d65d2b6e",
+  "file_sha256": {
+    "go.mod": "20e7c15a036061afca1de98b29491b86510a71ffcc058bc4fb4f4dd21c7ec79f",
+    "go.sum": "00d07756de1cb419f6132d6be01e13261f2897fb7fb2c3771e535f8248eaa982",
+    "internal/entities/smart/smart.go": "6a91cd98e09ccb22df73cc02708a0d6df7dd0b0b4136fbf24881dc7604888bbb",
+    "internal/entities/smart/smart_test.go": "c77bac2de387e14c95f4ebd2d4bd11498db25ce86e89501a82b8b039cde03dd5"
+  },
+  "closure": 2,
+  "producer": {
+    "version": "6.4.0",
+    "sha256": "f5b81639af78f719accc38ed2ad4f6a6ed48dcaa8aec4b92099d8f1ff0cd95af",
+    "target": "aarch64-macos"
+  },
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": false,
+    "no_messages": false
+  },
+  "time_zone": {
+    "TZ": null,
+    "localtime": "Europe/Berlin"
+  },
+  "locale": {
+    "LC_ALL": "en_US.UTF-8",
+    "LC_CTYPE": null,
+    "LC_MESSAGES": null,
+    "LANG": "de_DE.UTF-8"
+  },
+  "cases": 350,
+  "cases_hash": "4693342a25d91a79",
+  "generated": 350,
+  "dropped": 0,
+  "inapplicable": 0,
+  "explored": [],
+  "sources": true,
+  "runtime": {
+    "program": "go",
+    "version": "go version go1.27.5 darwin/arm64"
+  },
+  "invocation": {
+    "args": [
+      "record",
+      "rust/entities-smart-rs",
+      "--inputs",
+      "rust/entities-smart-rs/review-inputs.jsonl",
+      "--from-tests",
+      "--",
+      "go",
+      "test",
+      "-tags",
+      "testing",
+      "./internal/entities/smart"
+    ],
+    "cwd": "../.."
+  }
+}

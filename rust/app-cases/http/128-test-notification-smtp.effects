@@ -1,0 +1,18 @@
+smtp from <sender@example.com> to <recipient@example.com>
+From: "Beszel" <sender@example.com>
+To: <recipient@example.com>
+Subject: Test
+part text/plain
+Test Alert
+
+This is a notification from Beszel.
+
+http://localhost:8090
+db
+system|Test Server|["prod","web"]|127.0.0.1|45876
+alert|CPU|0|42|testsystem00001|vj80xc0rzjxlqlc|0
+alert|NetworkMonitorLoss|5|0|testsystem00001|vj80xc0rzjxlqlc|0
+quiet|vj80xc0rzjxlqlc|testsystem00001|daily|[..]|[..]
+monitor|testsystem00001|https://example.com|http|0|60|1|Example
+user|admin@example.com||admin|1
+settings|vj80xc0rzjxlqlc|{"chartTime":"1h","emails":["admin@example.com"]}

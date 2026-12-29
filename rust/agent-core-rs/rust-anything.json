@@ -1,0 +1,188 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "agent/",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "agent-core-rs",
+  "exports": [
+    {
+      "name": "GetFingerprint",
+      "file": "agent/fingerprint.go",
+      "line": 27,
+      "params": [
+        {
+          "name": "dataDir",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "hostname",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "cpuModel",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func GetFingerprint(dataDir, hostname, cpuModel string) string"
+    },
+    {
+      "name": "SaveFingerprint",
+      "file": "agent/fingerprint.go",
+      "line": 78,
+      "params": [
+        {
+          "name": "dataDir",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "fingerprint",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "void",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(error)",
+      "prototype": "func SaveFingerprint(dataDir, fingerprint string) error"
+    },
+    {
+      "name": "DeleteFingerprint",
+      "file": "agent/fingerprint.go",
+      "line": 84,
+      "params": [
+        {
+          "name": "dataDir",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "void",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(error)",
+      "prototype": "func DeleteFingerprint(dataDir string) error"
+    },
+    {
+      "name": "GetAddress",
+      "file": "agent/server.go",
+      "line": 261,
+      "params": [
+        {
+          "name": "addr",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func GetAddress(addr string) string"
+    },
+    {
+      "name": "GetNetwork",
+      "file": "agent/server.go",
+      "line": 282,
+      "params": [
+        {
+          "name": "addr",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func GetNetwork(addr string) string"
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "NewAgent",
+      "file": "agent/agent.go",
+      "line": 71,
+      "reason": "is variadic"
+    },
+    {
+      "name": "NewSystemDataCache",
+      "file": "agent/agent_cache.go",
+      "line": 21,
+      "reason": "takes or returns a pointer (`*systemDataCache`)"
+    },
+    {
+      "name": "GetDataDir",
+      "file": "agent/data_dir.go",
+      "line": 16,
+      "reason": "is variadic"
+    },
+    {
+      "name": "NewGPUManager",
+      "file": "agent/gpu.go",
+      "line": 854,
+      "reason": "takes or returns a pointer (`*GPUManager`)"
+    },
+    {
+      "name": "NewHandlerRegistry",
+      "file": "agent/handlers.go",
+      "line": 48,
+      "reason": "takes or returns a pointer (`*HandlerRegistry`)"
+    },
+    {
+      "name": "ParseKeys",
+      "file": "agent/server.go",
+      "line": 240,
+      "reason": "uses `gossh.PublicKey` from another package"
+    },
+    {
+      "name": "NewSmartManager",
+      "file": "agent/smart.go",
+      "line": 556,
+      "reason": "takes or returns a pointer (`*SmartManager`)"
+    },
+    {
+      "name": "Update",
+      "file": "agent/update.go",
+      "line": 119,
+      "reason": "reads the environment (`os.TempDir`): the recording would hold this machine's value"
+    }
+  ],
+  "end_state": "scaffold"
+}

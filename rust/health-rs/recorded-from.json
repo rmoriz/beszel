@@ -1,0 +1,51 @@
+{
+  "unit": "agent/health/",
+  "files": 4,
+  "fingerprint": "262167c42d3546fa",
+  "file_sha256": {
+    "agent/health/health.go": "ff8f4e2c9784233f5226a865aab37d8e7f5a45fd528496c7e2872924457f8b4a",
+    "agent/health/health_test.go": "27e264c2a9d835fc3c9bd9180c987989237d7ff8504fa48784f024b1780e2594",
+    "go.mod": "20e7c15a036061afca1de98b29491b86510a71ffcc058bc4fb4f4dd21c7ec79f",
+    "go.sum": "00d07756de1cb419f6132d6be01e13261f2897fb7fb2c3771e535f8248eaa982"
+  },
+  "closure": 2,
+  "producer": {
+    "version": "6.4.0",
+    "sha256": "f5b81639af78f719accc38ed2ad4f6a6ed48dcaa8aec4b92099d8f1ff0cd95af",
+    "target": "aarch64-macos"
+  },
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": false,
+    "no_messages": false
+  },
+  "time_zone": {
+    "TZ": null,
+    "localtime": "Europe/Berlin"
+  },
+  "locale": {
+    "LC_ALL": "en_US.UTF-8",
+    "LC_CTYPE": null,
+    "LC_MESSAGES": null,
+    "LANG": "de_DE.UTF-8"
+  },
+  "cases": 2,
+  "cases_hash": "e6cfb7a90be10a86",
+  "generated": 2,
+  "dropped": 0,
+  "inapplicable": 0,
+  "explored": [],
+  "sources": true,
+  "runtime": {
+    "program": "go",
+    "version": "go version go1.27.5 darwin/arm64"
+  },
+  "invocation": {
+    "args": [
+      "record",
+      "rust/health-rs"
+    ],
+    "cwd": "../.."
+  }
+}

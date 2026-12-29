@@ -1,0 +1,65 @@
+{
+  "unit": "internal/ghupdate/",
+  "files": 14,
+  "fingerprint": "6fae7695a5d3e1f6",
+  "file_sha256": {
+    "beszel.go": "bd8f837054c1a6f2a0be758b244f998a9f40e397584e3c62700097c7f872dcbf",
+    "go.mod": "20e7c15a036061afca1de98b29491b86510a71ffcc058bc4fb4f4dd21c7ec79f",
+    "go.sum": "00d07756de1cb419f6132d6be01e13261f2897fb7fb2c3771e535f8248eaa982",
+    "internal/ghupdate/checksum.go": "0b6bec026873bebbb9c445fd7b6ec24775a466f26bbc0996bc2c217d3b4742a8",
+    "internal/ghupdate/checksum_test.go": "0403fa0eaa9bfa2ebeb5401a3356a198174100708ffecd9e94c8174e1ca5f295",
+    "internal/ghupdate/extract.go": "641c353a0adadd179de359de0779720736fbd330e30ec78046a3e8f86fde2975",
+    "internal/ghupdate/ghupdate.go": "a00baf5a4a2df89cfc4ab97f9fd124b40fc83dd2992bd1c3692ead92c3db6594",
+    "internal/ghupdate/ghupdate_test.go": "f86ceb7d2ff3db46ab844b05af5a7656e1faee3943d2245a1a8cf58727e6d547",
+    "internal/ghupdate/release.go": "3242005b26c07d0fb3eaa571fe34cbe694c0410e4971e772c5ef32ec236602ad",
+    "internal/ghupdate/selfupdate.go": "5f36eb880ed29c943f439a8bc1ffc4bc0025c38b57d6bad107cd225e64c36d9b",
+    "internal/ghupdate/selfupdate_disabled.go": "9fb16d12e5f7c458e22d460ca197533745a372a367aef2be108e099b2db26c91",
+    "internal/ghupdate/selfupdate_disabled_test.go": "e265a87baf87e1d851ab27492e3c7c474446b6c3fbf61eb6a23458152c978388",
+    "internal/ghupdate/selinux.go": "98de0c0cdc6f3cbf8d3e69a463f75d77a49b557be8b769204b53965ce40c2549",
+    "internal/ghupdate/selinux_test.go": "6dfdf96bbea9ff64384001a849116ea6ccba2f308261a6d70cc66216a5f77a11"
+  },
+  "closure": 2,
+  "producer": {
+    "version": "6.4.0",
+    "sha256": "f5b81639af78f719accc38ed2ad4f6a6ed48dcaa8aec4b92099d8f1ff0cd95af",
+    "target": "aarch64-macos"
+  },
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": false,
+    "no_messages": false
+  },
+  "time_zone": {
+    "TZ": null,
+    "localtime": "Europe/Berlin"
+  },
+  "locale": {
+    "LC_ALL": "en_US.UTF-8",
+    "LC_CTYPE": null,
+    "LC_MESSAGES": null,
+    "LANG": "de_DE.UTF-8"
+  },
+  "cases": 175,
+  "cases_hash": "7eb897d8c0c6a3c1",
+  "generated": 175,
+  "dropped": 0,
+  "inapplicable": 0,
+  "explored": [],
+  "sources": true,
+  "runtime": {
+    "program": "go",
+    "version": "go version go1.27.5 darwin/arm64"
+  },
+  "invocation": {
+    "args": [
+      "record",
+      "rust/ghupdate-rs",
+      "--inputs",
+      "rust/ghupdate-rs/test-inputs.jsonl",
+      "--count",
+      "50"
+    ],
+    "cwd": "../.."
+  }
+}

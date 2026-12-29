@@ -1,0 +1,65 @@
+{
+  "unit": "agent/zfs/",
+  "files": 11,
+  "fingerprint": "18c9fbde3561dd08",
+  "file_sha256": {
+    "agent/zfs/zfs.go": "b608ddfb529ef8653db6960a17a0a0803cb0f2a59faacbb0cdfa3f4234665178",
+    "agent/zfs/zfs_freebsd.go": "12d1be42765ab0a6360c6a297408de372da712e4f57bc076b0c0c3d8e75a7970",
+    "agent/zfs/zfs_linux.go": "6227e78b20a0f4a7a67e3cd27902083ea361b6c68b3022fe64adadd78f22c3e3",
+    "agent/zfs/zfs_linux_test.go": "4c2db64a3009d192a0b749424b008e0fb2dd133990fa0a9d737738b8f8b1bae3",
+    "agent/zfs/zfs_nonlinux.go": "0a1ee051b7171e65a310cccd5c76db2f759a6c2a772658fca7dcae8fd2bd69b9",
+    "agent/zfs/zfs_nonlinux_test.go": "e2bf82cdc21d0737309e74cfc30b4c9f05b22dd2903a0eb72129adc781055cce",
+    "agent/zfs/zfs_status.go": "ecf902639abdca7ac00a868892b26927485cf1851d9cb131f88acc6867bc166b",
+    "agent/zfs/zfs_test.go": "39b920a3c0480e96f8449814a70e71b1237453ea486262bceba4772022f1d542",
+    "agent/zfs/zfs_unsupported.go": "232ba103902022bd0e96246b4ae6e1ea84a49c9f61c8c783ddf051b1f473882d",
+    "go.mod": "20e7c15a036061afca1de98b29491b86510a71ffcc058bc4fb4f4dd21c7ec79f",
+    "go.sum": "00d07756de1cb419f6132d6be01e13261f2897fb7fb2c3771e535f8248eaa982"
+  },
+  "closure": 2,
+  "producer": {
+    "version": "6.4.0",
+    "sha256": "f5b81639af78f719accc38ed2ad4f6a6ed48dcaa8aec4b92099d8f1ff0cd95af",
+    "target": "aarch64-macos"
+  },
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": false,
+    "no_messages": false
+  },
+  "time_zone": {
+    "TZ": null,
+    "localtime": "Europe/Berlin"
+  },
+  "locale": {
+    "LC_ALL": "en_US.UTF-8",
+    "LC_CTYPE": null,
+    "LC_MESSAGES": null,
+    "LANG": "de_DE.UTF-8"
+  },
+  "cases": 7,
+  "cases_hash": "3f8c49c502bc6288",
+  "generated": 7,
+  "dropped": 0,
+  "inapplicable": 0,
+  "explored": [],
+  "sources": true,
+  "runtime": {
+    "program": "go",
+    "version": "go version go1.27.5 darwin/arm64"
+  },
+  "invocation": {
+    "args": [
+      "record",
+      "rust/agent-zfs-rs",
+      "--from-tests",
+      "--",
+      "go",
+      "test",
+      "-tags",
+      "testing",
+      "./agent/zfs"
+    ],
+    "cwd": "../.."
+  }
+}

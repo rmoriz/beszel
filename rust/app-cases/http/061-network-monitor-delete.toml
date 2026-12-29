@@ -1,0 +1,22 @@
+recorded_path = "/api/collections/network_monitors/records/be83a937"
+[request]
+method = "DELETE"
+path = "/api/collections/network_monitors/records/{{monitor_id}}"
+
+[request.headers]
+Authorization = "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb2xsZWN0aW9uSWQiOiJfcGJfdXNlcnNfYXV0aF8iLCJleHAiOjQ5NTE5MzA1NjQsImlkIjoidmo4MHhjMHJ6anhscWxjIiwicmVmcmVzaGFibGUiOmZhbHNlLCJ0eXBlIjoiYXV0aCJ9.DJ4hFOkUCLfJPRHhOVJYtpBr_SaGSum1JLJLxgAGkpI"
+
+[response]
+status = 204
+literal = ["effects"]
+optional_headers = []
+
+[response.headers]
+cross-origin-opener-policy = "same-origin"
+vary = "Origin"
+x-content-type-options = "nosniff"
+x-frame-options = "SAMEORIGIN"
+x-xss-protection = "1; mode=block"
+
+[flow]
+expect_status = 204

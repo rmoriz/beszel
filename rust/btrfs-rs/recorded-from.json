@@ -1,0 +1,55 @@
+{
+  "unit": "agent/btrfs/",
+  "files": 8,
+  "fingerprint": "31e9e81419a7cd07",
+  "file_sha256": {
+    "agent/btrfs/btrfs.go": "984d84bdd7f139f9bcdbff2301828dc3f84d763864f0d3412875217238b3c0b5",
+    "agent/btrfs/btrfs_linux.go": "14375e3457e5ed29480591903ca5d89b45cff0c69b159a2c944eb4354b6bdad9",
+    "agent/btrfs/btrfs_linux_test.go": "1db74bdc25aa100bc9814240201c973ef10882bc5ef97355f22e323ed16a7e42",
+    "agent/btrfs/btrfs_unsupported.go": "d328a5fc448869c06e3c94d27d98b1f3b94f57b9f909508612f28b2c12958300",
+    "agent/utils/cgroup_linux.go": "4a70f1ba675edfcba0c2723731edec36acb1d4cb0b853242ec1220baaaf582f4",
+    "agent/utils/utils.go": "ab1747173c219a41610f306d2706145bb5330d2d2059be375f9ed9b815c57baf",
+    "go.mod": "20e7c15a036061afca1de98b29491b86510a71ffcc058bc4fb4f4dd21c7ec79f",
+    "go.sum": "00d07756de1cb419f6132d6be01e13261f2897fb7fb2c3771e535f8248eaa982"
+  },
+  "closure": 2,
+  "producer": {
+    "version": "6.4.0",
+    "sha256": "f5b81639af78f719accc38ed2ad4f6a6ed48dcaa8aec4b92099d8f1ff0cd95af",
+    "target": "aarch64-macos"
+  },
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": false,
+    "no_messages": false
+  },
+  "time_zone": {
+    "TZ": null,
+    "localtime": "Europe/Berlin"
+  },
+  "locale": {
+    "LC_ALL": "en_US.UTF-8",
+    "LC_CTYPE": null,
+    "LC_MESSAGES": null,
+    "LANG": "de_DE.UTF-8"
+  },
+  "cases": 212,
+  "cases_hash": "d7a088b0603e595f",
+  "generated": 212,
+  "dropped": 0,
+  "inapplicable": 0,
+  "explored": [],
+  "sources": true,
+  "runtime": {
+    "program": "go",
+    "version": "go version go1.27.5 darwin/arm64"
+  },
+  "invocation": {
+    "args": [
+      "record",
+      "rust/btrfs-rs"
+    ],
+    "cwd": "../.."
+  }
+}

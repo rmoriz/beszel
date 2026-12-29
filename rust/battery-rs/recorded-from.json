@@ -1,0 +1,65 @@
+{
+  "unit": "agent/battery/",
+  "files": 11,
+  "fingerprint": "891c0bb6ce26350a",
+  "file_sha256": {
+    "agent/battery/battery.go": "c914ce398763f12369bfcb306edb9e237991c37b3763e2ec26df3b1bf87414a4",
+    "agent/battery/battery_darwin.go": "c2549610fd16b5b35784c63ffc3fdeca0c4a5113d16ac29deaf734ebbbdee644",
+    "agent/battery/battery_linux.go": "5358b7510b65f46e4705fe695a3774acaf1edf871b55dd008c966daab48e5331",
+    "agent/battery/battery_linux_test.go": "f05749d3007463db5c7bf12adbb7da8afed27c5e254965bbda19013bffa18b33",
+    "agent/battery/battery_stub.go": "a9acfb383e38d8d448d9cba56d15e32701be500dc34efe44dd50bb834db0804f",
+    "agent/battery/battery_test.go": "a8ba23ad06f0e8d8e417de11a13c0cb3750194246695c5653c99253b9501bb73",
+    "agent/battery/battery_windows.go": "5c88ca46ba06c9307547c9ecabafe0bf3741521e680a8eeb7ac2369ba3194ba2",
+    "agent/utils/cgroup_linux.go": "4a70f1ba675edfcba0c2723731edec36acb1d4cb0b853242ec1220baaaf582f4",
+    "agent/utils/utils.go": "ab1747173c219a41610f306d2706145bb5330d2d2059be375f9ed9b815c57baf",
+    "go.mod": "20e7c15a036061afca1de98b29491b86510a71ffcc058bc4fb4f4dd21c7ec79f",
+    "go.sum": "00d07756de1cb419f6132d6be01e13261f2897fb7fb2c3771e535f8248eaa982"
+  },
+  "closure": 2,
+  "producer": {
+    "version": "6.4.0",
+    "sha256": "f5b81639af78f719accc38ed2ad4f6a6ed48dcaa8aec4b92099d8f1ff0cd95af",
+    "target": "aarch64-macos"
+  },
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": false,
+    "no_messages": false
+  },
+  "time_zone": {
+    "TZ": null,
+    "localtime": "Europe/Berlin"
+  },
+  "locale": {
+    "LC_ALL": "en_US.UTF-8",
+    "LC_CTYPE": null,
+    "LC_MESSAGES": null,
+    "LANG": "de_DE.UTF-8"
+  },
+  "cases": 25,
+  "cases_hash": "2bdf1893e6bb78c1",
+  "generated": 207,
+  "dropped": 0,
+  "inapplicable": 182,
+  "explored": [],
+  "sources": true,
+  "runtime": {
+    "program": "go",
+    "version": "go version go1.27.5 darwin/arm64"
+  },
+  "invocation": {
+    "args": [
+      "record",
+      "rust/battery-rs",
+      "--from-tests",
+      "--",
+      "go",
+      "test",
+      "-tags",
+      "testing",
+      "./agent/battery"
+    ],
+    "cwd": "../.."
+  }
+}

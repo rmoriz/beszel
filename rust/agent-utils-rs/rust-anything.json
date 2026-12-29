@@ -1,0 +1,216 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "agent/utils/",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "agent-utils-rs",
+  "exports": [
+    {
+      "name": "BytesToMegabytes",
+      "file": "agent/utils/utils.go",
+      "line": 25,
+      "params": [
+        {
+          "name": "b",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "float64"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(float64)",
+      "prototype": "func BytesToMegabytes(b float64) float64"
+    },
+    {
+      "name": "BytesToGigabytes",
+      "file": "agent/utils/utils.go",
+      "line": 30,
+      "params": [
+        {
+          "name": "b",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "uint64"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(float64)",
+      "prototype": "func BytesToGigabytes(b uint64) float64"
+    },
+    {
+      "name": "TwoDecimals",
+      "file": "agent/utils/utils.go",
+      "line": 35,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "float64"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(float64)",
+      "prototype": "func TwoDecimals(value float64) float64"
+    },
+    {
+      "name": "ReadStringFile",
+      "file": "agent/utils/utils.go",
+      "line": 45,
+      "params": [
+        {
+          "name": "path",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string)",
+      "prototype": "func ReadStringFile(path string) string"
+    },
+    {
+      "name": "ReadStringFileOK",
+      "file": "agent/utils/utils.go",
+      "line": 51,
+      "params": [
+        {
+          "name": "path",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "[string, boolean]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string, bool)",
+      "prototype": "func ReadStringFileOK(path string) (string, bool)"
+    },
+    {
+      "name": "ReadStringFileLimited",
+      "file": "agent/utils/utils.go",
+      "line": 61,
+      "params": [
+        {
+          "name": "path",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "maxSize",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false,
+          "native_type": "int"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string, error)",
+      "prototype": "func ReadStringFileLimited(path string, maxSize int) (string, error)"
+    },
+    {
+      "name": "FileExists",
+      "file": "agent/utils/utils.go",
+      "line": 80,
+      "params": [
+        {
+          "name": "path",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func FileExists(path string) bool"
+    },
+    {
+      "name": "ReadUintFile",
+      "file": "agent/utils/utils.go",
+      "line": 86,
+      "params": [
+        {
+          "name": "path",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "[int, boolean]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(uint64, bool)",
+      "prototype": "func ReadUintFile(path string) (uint64, bool)"
+    },
+    {
+      "name": "LookPathHomebrew",
+      "file": "agent/utils/utils.go",
+      "line": 99,
+      "params": [
+        {
+          "name": "file",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string, error)",
+      "prototype": "func LookPathHomebrew(file string) (string, error)"
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "GetEnv",
+      "file": "agent/utils/utils.go",
+      "line": 17,
+      "reason": "reads the environment (`os.LookupEnv`): the recording would hold this machine's value"
+    }
+  ],
+  "end_state": "scaffold"
+}

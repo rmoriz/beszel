@@ -1,0 +1,13 @@
+# Native Rust Beszel agent image (built from repository root).
+FROM --platform=$BUILDPLATFORM rust:1.101-alpine AS builder
+RUN apk add --no-cache musl-dev gcc g++ cmake make perl
+ENV CARGO_PROFILE_RELEASE_LTO=false CARGO_PROFILE_RELEASE_CODEGEN_UNITS=16
+WORKDIR /src
+COPY rust ./rust
+RUN cargo build --release --manifest-path rust/agent/Cargo.toml
+
+FROM alpine:3.22
+RUN apk add --no-cache ca-certificates libgcc
+COPY --from=builder /src/rust/agent/target/release/beszel-agent /agent
+VOLUME ["/var/lib/beszel-agent"]
+ENTRYPOINT ["/agent"]

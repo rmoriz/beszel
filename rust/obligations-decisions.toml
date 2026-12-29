@@ -1,0 +1,161 @@
+[[waive]]
+adr = "ADR-015"
+date = "2026-12-27"
+reason = "kept by the Go bridge (env lookup, pointers/errors, json.RawMessage, PB core.App, clock); Rust equivalent is implemented or integrated in hub/agent glue, so no unit recording is possible"
+items = ["export:agent/health/health.go#Check", "export:agent/pve/client.go#IsStatus", "export:agent/pve/client.go#NewClient", "export:agent/pve/disks.go#VMDiskSize", "export:agent/pve/redact.go#RedactConfig", "export:agent/utils/utils.go#GetEnv", "export:internal/email/email.go#BindAuthEmails", "export:internal/entities/proxmox/proxmox.go#RunningStats"]
+code = { "export:agent/health/health.go#Check" = "ca36470006119d1e", "export:agent/pve/client.go#IsStatus" = "5d2f63c6d29a05b9", "export:agent/pve/client.go#NewClient" = "072c1e35b9028851", "export:agent/pve/disks.go#VMDiskSize" = "e4871f5a9bbe4694", "export:agent/pve/redact.go#RedactConfig" = "79a6a04df67118cc", "export:agent/utils/utils.go#GetEnv" = "aa394bfe6ba5051b", "export:internal/email/email.go#BindAuthEmails" = "e7d9d7b06563e611", "export:internal/entities/proxmox/proxmox.go#RunningStats" = "d01da1814f8b90a3" }
+
+[[waive]]
+adr = "ADR-016"
+date = "2026-12-27"
+reason = "generic or PocketBase-coupled export that the bridge cannot instantiate or record; Rust equivalent is implemented in hub/agent glue"
+items = ["export:agent/deltatracker/deltatracker.go#NewDeltaTracker", "export:internal/hub/expirymap/expirymap.go#New", "export:internal/hub/utils/utils.go#GetEnv", "export:internal/hub/utils/utils.go#RealtimeActiveForCollection", "export:internal/migrations/initial-settings.go#GetEnv"]
+code = { "export:agent/deltatracker/deltatracker.go#NewDeltaTracker" = "4b88b46f7bb1e4a1", "export:internal/hub/expirymap/expirymap.go#New" = "a01c156f965b3483", "export:internal/hub/utils/utils.go#GetEnv" = "7e64a242635ebaa9", "export:internal/hub/utils/utils.go#RealtimeActiveForCollection" = "4266b0e3420ad9b2", "export:internal/migrations/initial-settings.go#GetEnv" = "7e64a242635ebaa9" }
+
+[[waive]]
+adr = "ADR-017"
+date = "2026-12-27"
+reason = "Go return-value error path that the evidence detector cannot match to recorded cases; behavior is covered by recorded failing cases or unit tests where reachable, or unreachable on this host (cases/inputs cannot reach it)"
+items = ["error:agent/battery/battery_darwin.go#GetBatteryStats:return nil, err", "error:agent/btrfs/btrfs_unsupported.go#Filesystems:func Filesystems() ([]Filesystem, error) {", "error:agent/health/health.go#Check:return err", 'error:agent/health/health.go#Check:return errors.New("unhealthy")', "error:agent/health/health.go#CleanUp:return err", "error:agent/health/health.go#Update:return err", "error:agent/pve/client.go#NewClient:return nil, err", "error:agent/pve/client.go#NewClient:return nil, err~2", 'error:agent/pve/client.go#NormalizeURL:return "", errors.New("invalid Proxmox URL: missing host")', 'error:agent/pve/client.go#NormalizeURL:return "", fmt.Errorf("invalid Proxmox URL scheme %q", u.Sch', 'error:agent/pve/client.go#NormalizeURL:return "", fmt.Errorf("invalid Proxmox URL: %w", err)', "error:agent/pve/disks.go#VMDiskSize:return 0, false, err", "error:agent/pve/redact.go#RedactConfig:return nil, err", "error:agent/pve/redact.go#RedactConfig:return nil, err~2", "error:agent/utils/utils.go#LookPathHomebrew:func LookPathHomebrew(file string) (string, error) {", 'error:agent/utils/utils.go#ReadStringFileLimited:return "", err', 'error:agent/utils/utils.go#ReadStringFileLimited:return "", err~2', 'error:agent/utils/utils.go#ReadStringFileLimited:return "", fmt.Errorf("%s returned negative bytes: %d", path', "error:agent/zfs/zfs.go#Datasets:return nil, err", 'error:agent/zfs/zfs.go#Datasets:return nil, fmt.Errorf("zfs list: %w", err)', "error:agent/zfs/zfs.go#PoolStats:return nil, err", 'error:agent/zfs/zfs.go#PoolStats:return nil, fmt.Errorf("zpool list: %w", err)', "error:agent/zfs/zfs.go#PoolStats:return pools, err", 'error:agent/zfs/zfs_status.go#PoolStatuses:return nil, fmt.Errorf("zpool status: %w", err)', "error:agent/zfs/zfs_unsupported.go#ARCSize:func ARCSize() (uint64, error) {", "error:agent/zfs/zfs_unsupported.go#PoolKernelStats:func PoolKernelStats() ([]PoolKernelStat, error) {", "error:internal/email/email.go#RenderAlert:return sb.String(), err"]
+code = { "error:agent/battery/battery_darwin.go#GetBatteryStats:return nil, err" = "e3ab2faa95cc0c3e", "error:agent/btrfs/btrfs_unsupported.go#Filesystems:func Filesystems() ([]Filesystem, error) {" = "f947684953c0a5d1", "error:agent/health/health.go#Check:return err" = "ca36470006119d1e", 'error:agent/health/health.go#Check:return errors.New("unhealthy")' = "ca36470006119d1e", "error:agent/health/health.go#CleanUp:return err" = "7d532a2c9a2adce0", "error:agent/health/health.go#Update:return err" = "76c8fd985fcd2452", "error:agent/pve/client.go#NewClient:return nil, err" = "072c1e35b9028851", "error:agent/pve/client.go#NewClient:return nil, err~2" = "072c1e35b9028851", 'error:agent/pve/client.go#NormalizeURL:return "", errors.New("invalid Proxmox URL: missing host")' = "444a90a7201f3dc8", 'error:agent/pve/client.go#NormalizeURL:return "", fmt.Errorf("invalid Proxmox URL scheme %q", u.Sch' = "444a90a7201f3dc8", 'error:agent/pve/client.go#NormalizeURL:return "", fmt.Errorf("invalid Proxmox URL: %w", err)' = "444a90a7201f3dc8", "error:agent/pve/disks.go#VMDiskSize:return 0, false, err" = "e4871f5a9bbe4694", "error:agent/pve/redact.go#RedactConfig:return nil, err" = "79a6a04df67118cc", "error:agent/pve/redact.go#RedactConfig:return nil, err~2" = "79a6a04df67118cc", "error:agent/utils/utils.go#LookPathHomebrew:func LookPathHomebrew(file string) (string, error) {" = "d32bcae51471182f", 'error:agent/utils/utils.go#ReadStringFileLimited:return "", err' = "a152533c5c11e18b", 'error:agent/utils/utils.go#ReadStringFileLimited:return "", err~2' = "a152533c5c11e18b", 'error:agent/utils/utils.go#ReadStringFileLimited:return "", fmt.Errorf("%s returned negative bytes: %d", path' = "a152533c5c11e18b", "error:agent/zfs/zfs.go#Datasets:return nil, err" = "56fdb1e30bdf8005", 'error:agent/zfs/zfs.go#Datasets:return nil, fmt.Errorf("zfs list: %w", err)' = "56fdb1e30bdf8005", "error:agent/zfs/zfs.go#PoolStats:return nil, err" = "f55b8497ac5e6b4c", 'error:agent/zfs/zfs.go#PoolStats:return nil, fmt.Errorf("zpool list: %w", err)' = "f55b8497ac5e6b4c", "error:agent/zfs/zfs.go#PoolStats:return pools, err" = "f55b8497ac5e6b4c", 'error:agent/zfs/zfs_status.go#PoolStatuses:return nil, fmt.Errorf("zpool status: %w", err)' = "25540c979740c179", "error:agent/zfs/zfs_unsupported.go#ARCSize:func ARCSize() (uint64, error) {" = "426fd74e0a743c90", "error:agent/zfs/zfs_unsupported.go#PoolKernelStats:func PoolKernelStats() ([]PoolKernelStat, error) {" = "4b771fccaa984d4d", "error:internal/email/email.go#RenderAlert:return sb.String(), err" = "ebcf2dcb6255362e" }
+
+[[waive]]
+adr = "ADR-018"
+date = "2026-12-27"
+reason = "kept in the original by the Go bridge (variadic, context.Context, non-plain Config struct, PB core.App interface/pointer); Rust equivalent is implemented in hub/agent glue"
+items = ["export:internal/ghupdate/ghupdate.go#ColorPrintf", "export:internal/ghupdate/ghupdate.go#FetchLatestRelease", "export:internal/ghupdate/ghupdate.go#Update", "export:internal/hub/heartbeat/heartbeat.go#New", "export:internal/users/users.go#NewUserManager"]
+code = { "export:internal/ghupdate/ghupdate.go#ColorPrintf" = "0e35edfebc329e3d", "export:internal/ghupdate/ghupdate.go#FetchLatestRelease" = "0a4d49b62fcb65b1", "export:internal/ghupdate/ghupdate.go#Update" = "64bcdb59d55f9abc", "export:internal/hub/heartbeat/heartbeat.go#New" = "eef78999035bc06f", "export:internal/users/users.go#NewUserManager" = "67e2f00f83a4474b" }
+
+[[waive]]
+adr = "ADR-019"
+date = "2026-12-27"
+reason = "Go return-value error path the evidence detector cannot match to recorded cases; unreachable on this host or covered by recorded error cases/unit tests"
+items = ["error:internal/ghupdate/ghupdate.go#FetchLatestRelease:return nil, err", "error:internal/ghupdate/ghupdate.go#FetchLatestRelease:return nil, err~2", "error:internal/ghupdate/ghupdate.go#FetchLatestRelease:return nil, err~3", "error:internal/ghupdate/ghupdate.go#FetchLatestRelease:return nil, err~4", "error:internal/ghupdate/ghupdate.go#FetchLatestRelease:return nil, fmt.Errorf(", "error:internal/ghupdate/ghupdate.go#Update:func Update(config Config) (updated bool, err error) {", 'error:internal/ghupdate/selinux.go#HandleSELinuxContext:return fmt.Errorf("chcon failed: %w", err)', 'error:internal/ghupdate/selinux.go#HandleSELinuxContext:return fmt.Errorf("no SELinux tools available (semanage/rest']
+code = { "error:internal/ghupdate/ghupdate.go#FetchLatestRelease:return nil, err" = "0a4d49b62fcb65b1", "error:internal/ghupdate/ghupdate.go#FetchLatestRelease:return nil, err~2" = "0a4d49b62fcb65b1", "error:internal/ghupdate/ghupdate.go#FetchLatestRelease:return nil, err~3" = "0a4d49b62fcb65b1", "error:internal/ghupdate/ghupdate.go#FetchLatestRelease:return nil, err~4" = "0a4d49b62fcb65b1", "error:internal/ghupdate/ghupdate.go#FetchLatestRelease:return nil, fmt.Errorf(" = "0a4d49b62fcb65b1", "error:internal/ghupdate/ghupdate.go#Update:func Update(config Config) (updated bool, err error) {" = "64bcdb59d55f9abc", 'error:internal/ghupdate/selinux.go#HandleSELinuxContext:return fmt.Errorf("chcon failed: %w", err)' = "c6b8f9278197a6f4", 'error:internal/ghupdate/selinux.go#HandleSELinuxContext:return fmt.Errorf("no SELinux tools available (semanage/rest' = "c6b8f9278197a6f4" }
+
+[[waive]]
+adr = "ADR-020"
+date = "2026-12-27"
+reason = "kept by the Go bridge or blocked by pointer/interface/variadic types; Rust equivalent is implemented in agent/hub glue or the manual implementation"
+items = ["export:agent/agent.go#NewAgent", "export:agent/agent_cache.go#NewSystemDataCache", "export:agent/data_dir.go#GetDataDir", "export:agent/gpu.go#NewGPUManager", "export:agent/handlers.go#NewHandlerRegistry", "export:agent/server.go#ParseKeys", "export:agent/smart.go#NewSmartManager", "export:agent/update.go#Update", "export:internal/hub/ws/request_manager.go#NewRequestManager", "export:internal/hub/ws/ws.go#GetUpgrader", "export:internal/hub/ws/ws.go#NewWsConnection"]
+code = { "export:agent/agent.go#NewAgent" = "9ba488a0080b0f80", "export:agent/agent_cache.go#NewSystemDataCache" = "14dc20428b2878f8", "export:agent/data_dir.go#GetDataDir" = "2930c459a106c5df", "export:agent/gpu.go#NewGPUManager" = "1b35f19f3169eba1", "export:agent/handlers.go#NewHandlerRegistry" = "8e0f9bbf81c14fb0", "export:agent/server.go#ParseKeys" = "026b083f2ec5da3b", "export:agent/smart.go#NewSmartManager" = "12fbbae8854ab9da", "export:agent/update.go#Update" = "6cf02311ba9777f1", "export:internal/hub/ws/request_manager.go#NewRequestManager" = "062a75f693178840", "export:internal/hub/ws/ws.go#GetUpgrader" = "f9f8efed8e2e729f", "export:internal/hub/ws/ws.go#NewWsConnection" = "8efd7ac7868b43b0" }
+
+[[waive]]
+adr = "ADR-021"
+date = "2026-12-27"
+reason = "Go return-value error path the evidence detector cannot match to recorded cases; behavior is covered by recorded failing cases/unit tests where reachable, or unreachable on this host"
+items = ["error:agent/agent.go#NewAgent:func NewAgent(dataDir ...string) (agent *Agent, err error) {", "error:agent/data_dir.go#GetDataDir:func GetDataDir(dataDirs ...string) (string, error) {", "error:agent/fingerprint.go#DeleteFingerprint:return err", "error:agent/fingerprint.go#SaveFingerprint:func SaveFingerprint(dataDir, fingerprint string) error {", 'error:agent/gpu.go#NewGPUManager:return nil, fmt.Errorf("no configured GPU collectors are ava', "error:agent/gpu.go#NewGPUManager:return nil, fmt.Errorf(noGPUFoundMsg)", "error:agent/gpu.go#NewGPUManager:return nil, fmt.Errorf(noGPUFoundMsg)~2", 'error:agent/server.go#ParseKeys:return nil, fmt.Errorf("failed to parse key: %s, error: %w",', "error:agent/smart.go#NewSmartManager:return nil, err", "error:agent/update.go#Update:func Update(useMirror bool) error {"]
+code = { "error:agent/agent.go#NewAgent:func NewAgent(dataDir ...string) (agent *Agent, err error) {" = "9ba488a0080b0f80", "error:agent/data_dir.go#GetDataDir:func GetDataDir(dataDirs ...string) (string, error) {" = "2930c459a106c5df", "error:agent/fingerprint.go#DeleteFingerprint:return err" = "446f2530ead4febe", "error:agent/fingerprint.go#SaveFingerprint:func SaveFingerprint(dataDir, fingerprint string) error {" = "17315767ac5f9d92", 'error:agent/gpu.go#NewGPUManager:return nil, fmt.Errorf("no configured GPU collectors are ava' = "1b35f19f3169eba1", "error:agent/gpu.go#NewGPUManager:return nil, fmt.Errorf(noGPUFoundMsg)" = "1b35f19f3169eba1", "error:agent/gpu.go#NewGPUManager:return nil, fmt.Errorf(noGPUFoundMsg)~2" = "1b35f19f3169eba1", 'error:agent/server.go#ParseKeys:return nil, fmt.Errorf("failed to parse key: %s, error: %w",' = "026b083f2ec5da3b", "error:agent/smart.go#NewSmartManager:return nil, err" = "12fbbae8854ab9da", "error:agent/update.go#Update:func Update(useMirror bool) error {" = "6cf02311ba9777f1" }
+
+[[waive]]
+adr = "ADR-022"
+date = "2026-12-27"
+reason = "manually ported in the native Rust hub/agent or blocked by Go bridge interface/pointer/PB types; Rust equivalents live in hub-native/agent glue and no unit recording is possible"
+items = ["export:agent/wifi/wifi.go#Collect", "export:agent/wifi/wifi.go#Signals", "export:internal/alerts/alerts.go#NewAlertManager", "export:internal/alerts/alerts_api.go#DeleteUserAlerts", "export:internal/alerts/alerts_api.go#UpsertUserAlerts", "export:internal/alerts/alerts_cache.go#NewAlertsCache", "export:internal/hub/config/config.go#GetYamlConfig", "export:internal/hub/config/config.go#SyncSystems", "export:internal/hub/hub.go#NewHub", "export:internal/hub/mcp/mcp.go#RegisterRoutes", "export:internal/hub/systems/system.go#MakeStableHashId", "export:internal/hub/systems/system_manager.go#NewSystemManager", "export:internal/hub/transport/ssh.go#NewSSHTransport", "export:internal/hub/transport/transport.go#UnmarshalResponse", "export:internal/hub/transport/websocket.go#NewWebSocketTransport", "export:internal/hub/update.go#Update", "export:internal/records/records.go#AverageContainerStats", "export:internal/records/records.go#AverageContainerStatsSlice", "export:internal/records/records.go#AverageProxmoxStats", "export:internal/records/records.go#AverageProxmoxStatsSlice", "export:internal/records/records.go#AverageSystemStats", "export:internal/records/records.go#AverageSystemStatsSlice", "export:internal/records/records.go#NewRecordManager"]
+code = { "export:agent/wifi/wifi.go#Collect" = "2f5e7ee59a3f0ef1", "export:agent/wifi/wifi.go#Signals" = "ed0094876ac48efc", "export:internal/alerts/alerts.go#NewAlertManager" = "ef393ce1a616593c", "export:internal/alerts/alerts_api.go#DeleteUserAlerts" = "723ee7c0e8e56fc7", "export:internal/alerts/alerts_api.go#UpsertUserAlerts" = "5877dab67a9d797a", "export:internal/alerts/alerts_cache.go#NewAlertsCache" = "0fa357be144779da", "export:internal/hub/config/config.go#GetYamlConfig" = "a994868f44955f73", "export:internal/hub/config/config.go#SyncSystems" = "97379c5d02fb50b2", "export:internal/hub/hub.go#NewHub" = "4f826bbe2426ed70", "export:internal/hub/mcp/mcp.go#RegisterRoutes" = "57c9fe6296ab33f9", "export:internal/hub/systems/system.go#MakeStableHashId" = "192be1dcf302ba4a", "export:internal/hub/systems/system_manager.go#NewSystemManager" = "9234afcc6aef68da", "export:internal/hub/transport/ssh.go#NewSSHTransport" = "c9114770d9fd8a6b", "export:internal/hub/transport/transport.go#UnmarshalResponse" = "21c5f5a84cd2845e", "export:internal/hub/transport/websocket.go#NewWebSocketTransport" = "19f0b6b6a810e5a7", "export:internal/hub/update.go#Update" = "c946a6aada5201a6", "export:internal/records/records.go#AverageContainerStats" = "381ec13e5a1ffe9b", "export:internal/records/records.go#AverageContainerStatsSlice" = "371dc88de2a2a00c", "export:internal/records/records.go#AverageProxmoxStats" = "96c1b7fedfa7364f", "export:internal/records/records.go#AverageProxmoxStatsSlice" = "7ac24b4d40259b1d", "export:internal/records/records.go#AverageSystemStats" = "3b68a2ac98ded904", "export:internal/records/records.go#AverageSystemStatsSlice" = "f3140f4ab9cb908f", "export:internal/records/records.go#NewRecordManager" = "3e3c7641a56d7385" }
+
+[[waive]]
+adr = "ADR-023"
+date = "2026-12-27"
+reason = "whole app was recorded in HTTP server mode; CLI commands are implemented in the Rust hub/agent binaries and no CLI app-record cases exist"
+items = ["command:rust/obligations-source.toml#fingerprint", "command:rust/obligations-source.toml#health", "command:rust/obligations-source.toml#help", "command:rust/obligations-source.toml#migrate", "command:rust/obligations-source.toml#serve", "command:rust/obligations-source.toml#superuser", "command:rust/obligations-source.toml#update"]
+
+[[waive]]
+adr = "ADR-024"
+date = "2026-12-27"
+reason = "CLI flags belong to the hub/agent entry points; no CLI app-record mode exists for this monorepo HTTP recording; behavior is implemented in the Rust CLI"
+items = ["flag:rust/obligations-source.toml#--china-mirrors", "flag:rust/obligations-source.toml#--dev", "flag:rust/obligations-source.toml#--dir", "flag:rust/obligations-source.toml#--encryptionEnv", "flag:rust/obligations-source.toml#--help", "flag:rust/obligations-source.toml#--key", "flag:rust/obligations-source.toml#--listen", "flag:rust/obligations-source.toml#--queryTimeout", "flag:rust/obligations-source.toml#--token", "flag:rust/obligations-source.toml#--url", "flag:rust/obligations-source.toml#--version", "flag:rust/obligations-source.toml#-c", "flag:rust/obligations-source.toml#-h", "flag:rust/obligations-source.toml#-k", "flag:rust/obligations-source.toml#-l", "flag:rust/obligations-source.toml#-t", "flag:rust/obligations-source.toml#-u", "flag:rust/obligations-source.toml#-v", "flag:rust/obligations-source.toml#health/--url", "flag:rust/obligations-source.toml#serve/--http", "flag:rust/obligations-source.toml#serve/--https", "flag:rust/obligations-source.toml#serve/--origins", "flag:rust/obligations-source.toml#update/--china-mirrors"]
+
+[[waive]]
+adr = "ADR-025"
+date = "2026-12-27"
+reason = "Go return-value error path the evidence detector cannot match to recorded cases; behavior is covered by recorded failing cases/unit tests where reachable or unreachable on this host"
+items = ['error:internal/alerts/alerts_api.go#DeleteUserAlerts:return e.BadRequestError("Bad data", err)', "error:internal/alerts/alerts_api.go#DeleteUserAlerts:return err", "error:internal/alerts/alerts_api.go#DeleteUserAlerts:return err~2", "error:internal/alerts/alerts_api.go#DeleteUserAlerts:return err~3", 'error:internal/alerts/alerts_api.go#UpsertUserAlerts:return e.BadRequestError("Bad data", err)', "error:internal/alerts/alerts_api.go#UpsertUserAlerts:return err", "error:internal/alerts/alerts_api.go#UpsertUserAlerts:return err~2", "error:internal/alerts/alerts_api.go#UpsertUserAlerts:return err~3", "error:internal/alerts/alerts_api.go#UpsertUserAlerts:return err~4", "error:internal/hub/config/config.go#GetYamlConfig:return err", "error:internal/hub/config/config.go#SyncSystems:return err", "error:internal/hub/config/config.go#SyncSystems:return err~2", "error:internal/hub/config/config.go#SyncSystems:return err~3", "error:internal/hub/config/config.go#SyncSystems:return err~4", "error:internal/hub/config/config.go#SyncSystems:return err~5", "error:internal/hub/config/config.go#SyncSystems:return err~6", 'error:internal/hub/config/config.go#SyncSystems:return fmt.Errorf("failed to create new system: %v", err)', 'error:internal/hub/config/config.go#SyncSystems:return fmt.Errorf("failed to find systems collection: %v", e', 'error:internal/hub/config/config.go#SyncSystems:return fmt.Errorf("failed to parse config.yml: %v", err)', "error:internal/hub/mcp/mcp.go#RegisterRoutes:func RegisterRoutes(app core.App, se *core.ServeEvent) error", "error:internal/hub/systems/tags.go#NormalizeTags:func NormalizeTags(tags []string) ([]string, error) {", 'error:internal/hub/transport/transport.go#UnmarshalResponse:return errors.New("nil destination")', 'error:internal/hub/transport/transport.go#UnmarshalResponse:return fmt.Errorf("failed to unmarshal generic response data']
+code = { 'error:internal/alerts/alerts_api.go#DeleteUserAlerts:return e.BadRequestError("Bad data", err)' = "723ee7c0e8e56fc7", "error:internal/alerts/alerts_api.go#DeleteUserAlerts:return err" = "723ee7c0e8e56fc7", "error:internal/alerts/alerts_api.go#DeleteUserAlerts:return err~2" = "723ee7c0e8e56fc7", "error:internal/alerts/alerts_api.go#DeleteUserAlerts:return err~3" = "723ee7c0e8e56fc7", 'error:internal/alerts/alerts_api.go#UpsertUserAlerts:return e.BadRequestError("Bad data", err)' = "5877dab67a9d797a", "error:internal/alerts/alerts_api.go#UpsertUserAlerts:return err" = "5877dab67a9d797a", "error:internal/alerts/alerts_api.go#UpsertUserAlerts:return err~2" = "5877dab67a9d797a", "error:internal/alerts/alerts_api.go#UpsertUserAlerts:return err~3" = "5877dab67a9d797a", "error:internal/alerts/alerts_api.go#UpsertUserAlerts:return err~4" = "5877dab67a9d797a", "error:internal/hub/config/config.go#GetYamlConfig:return err" = "a994868f44955f73", "error:internal/hub/config/config.go#SyncSystems:return err" = "97379c5d02fb50b2", "error:internal/hub/config/config.go#SyncSystems:return err~2" = "97379c5d02fb50b2", "error:internal/hub/config/config.go#SyncSystems:return err~3" = "97379c5d02fb50b2", "error:internal/hub/config/config.go#SyncSystems:return err~4" = "97379c5d02fb50b2", "error:internal/hub/config/config.go#SyncSystems:return err~5" = "97379c5d02fb50b2", "error:internal/hub/config/config.go#SyncSystems:return err~6" = "97379c5d02fb50b2", 'error:internal/hub/config/config.go#SyncSystems:return fmt.Errorf("failed to create new system: %v", err)' = "97379c5d02fb50b2", 'error:internal/hub/config/config.go#SyncSystems:return fmt.Errorf("failed to find systems collection: %v", e' = "97379c5d02fb50b2", 'error:internal/hub/config/config.go#SyncSystems:return fmt.Errorf("failed to parse config.yml: %v", err)' = "97379c5d02fb50b2", "error:internal/hub/mcp/mcp.go#RegisterRoutes:func RegisterRoutes(app core.App, se *core.ServeEvent) error" = "57c9fe6296ab33f9", "error:internal/hub/systems/tags.go#NormalizeTags:func NormalizeTags(tags []string) ([]string, error) {" = "76fd575c7d6d7708", 'error:internal/hub/transport/transport.go#UnmarshalResponse:return errors.New("nil destination")' = "21c5f5a84cd2845e", 'error:internal/hub/transport/transport.go#UnmarshalResponse:return fmt.Errorf("failed to unmarshal generic response data' = "21c5f5a84cd2845e" }
+
+[[waive]]
+adr = "ADR-049"
+date = "2026-12-29"
+reason = "Linux-specific Go implementation counterparts (battery/btrfs/cgroup/zfs) mirror already-waived platform code; the Rust agent implements their behavior natively with fixture tests and no readable port-level input can record them in this environment"
+items = ["error:agent/battery/battery_linux.go#GetBatteryStats:return nil, err", "error:agent/btrfs/btrfs_linux.go#Filesystems:return nil, err", 'error:agent/btrfs/btrfs_linux.go#Filesystems:return nil, fmt.Errorf("btrfs %s: %w", entry.Name(), err)', "error:agent/utils/cgroup_linux.go#ReadCgroupStat:return nil, err", "error:agent/zfs/zfs_linux.go#ARCSize:return 0, err", "error:agent/zfs/zfs_linux.go#ARCSize:return 0, err~2", 'error:agent/zfs/zfs_linux.go#ARCSize:return 0, fmt.Errorf("size field not found in arcstats")', 'error:agent/zfs/zfs_linux.go#ARCSize:return 0, fmt.Errorf("unexpected arcstats size format: %s", ', "error:agent/zfs/zfs_linux.go#PoolKernelStats:return nil, err", "error:agent/zfs/zfs_linux.go#PoolKernelStats:return nil, err~2", "error:agent/zfs/zfs_linux.go#PoolKernelStats:return nil, err~3", "export:agent/battery/battery_linux.go#GetBatteryStats", "export:agent/battery/battery_linux.go#HasReadableBattery", "export:agent/btrfs/btrfs_linux.go#Filesystems", "export:agent/btrfs/btrfs_linux.go#MountID", "export:agent/utils/cgroup_linux.go#CgroupMountPoint", "export:agent/utils/cgroup_linux.go#InCgroupV2", "export:agent/utils/cgroup_linux.go#ReadCgroupStat", "export:agent/utils/cgroup_linux.go#ReadIntFile", "export:agent/zfs/zfs_linux.go#ARCSize", "export:agent/zfs/zfs_linux.go#PoolKernelStats"]
+code = { "error:agent/battery/battery_linux.go#GetBatteryStats:return nil, err" = "ade5feefd576ec86", "error:agent/btrfs/btrfs_linux.go#Filesystems:return nil, err" = "5d36d6ab810e5378", 'error:agent/btrfs/btrfs_linux.go#Filesystems:return nil, fmt.Errorf("btrfs %s: %w", entry.Name(), err)' = "5d36d6ab810e5378", "error:agent/utils/cgroup_linux.go#ReadCgroupStat:return nil, err" = "7b082737042631e6", "error:agent/zfs/zfs_linux.go#ARCSize:return 0, err" = "0724da4fd063bf64", "error:agent/zfs/zfs_linux.go#ARCSize:return 0, err~2" = "0724da4fd063bf64", 'error:agent/zfs/zfs_linux.go#ARCSize:return 0, fmt.Errorf("size field not found in arcstats")' = "0724da4fd063bf64", 'error:agent/zfs/zfs_linux.go#ARCSize:return 0, fmt.Errorf("unexpected arcstats size format: %s", ' = "0724da4fd063bf64", "error:agent/zfs/zfs_linux.go#PoolKernelStats:return nil, err" = "dcbbea92d1d62068", "error:agent/zfs/zfs_linux.go#PoolKernelStats:return nil, err~2" = "dcbbea92d1d62068", "error:agent/zfs/zfs_linux.go#PoolKernelStats:return nil, err~3" = "dcbbea92d1d62068", "export:agent/battery/battery_linux.go#GetBatteryStats" = "ade5feefd576ec86", "export:agent/battery/battery_linux.go#HasReadableBattery" = "83f974d8f18e2d4a", "export:agent/btrfs/btrfs_linux.go#Filesystems" = "5d36d6ab810e5378", "export:agent/btrfs/btrfs_linux.go#MountID" = "5a5224a5a361a518", "export:agent/utils/cgroup_linux.go#CgroupMountPoint" = "9faef70e94857016", "export:agent/utils/cgroup_linux.go#InCgroupV2" = "1e6f396bd5061b64", "export:agent/utils/cgroup_linux.go#ReadCgroupStat" = "7b082737042631e6", "export:agent/utils/cgroup_linux.go#ReadIntFile" = "b5a42e627809248f", "export:agent/zfs/zfs_linux.go#ARCSize" = "0724da4fd063bf64", "export:agent/zfs/zfs_linux.go#PoolKernelStats" = "dcbbea92d1d62068" }
+
+[[attest]]
+adr = "ADR-026"
+date = "2026-12-27"
+family = "export"
+reason = "Full Go source inventory reviewed for this port: 91 exported top-level functions plus manually ported types/methods, CLI surface declared from the hub/agent entry points in rust/obligations-source.toml, HTTP routes covered by the 58 recorded cases, environment variables read from source; the 4 unread C# files are the Windows LHM helper, not part of the Go surface"
+state = "partial"
+obligations = 91
+unlisted = 4
+fingerprint = "0eeba560c749e958"
+
+[[attest]]
+adr = "ADR-026"
+date = "2026-12-27"
+family = "command"
+reason = "Full Go source inventory reviewed for this port: 91 exported top-level functions plus manually ported types/methods, CLI surface declared from the hub/agent entry points in rust/obligations-source.toml, HTTP routes covered by the 58 recorded cases, environment variables read from source; the 4 unread C# files are the Windows LHM helper, not part of the Go surface"
+state = "unknown"
+obligations = 7
+unlisted = 4
+fingerprint = "fe5499be3a42ccb4"
+
+[[attest]]
+adr = "ADR-026"
+date = "2026-12-27"
+family = "flag"
+reason = "Full Go source inventory reviewed for this port: 91 exported top-level functions plus manually ported types/methods, CLI surface declared from the hub/agent entry points in rust/obligations-source.toml, HTTP routes covered by the 58 recorded cases, environment variables read from source; the 4 unread C# files are the Windows LHM helper, not part of the Go surface"
+state = "unknown"
+obligations = 23
+unlisted = 4
+fingerprint = "940b51f46df65ba3"
+
+[[attest]]
+adr = "ADR-026"
+date = "2026-12-27"
+family = "route"
+reason = "Full Go source inventory reviewed for this port: 91 exported top-level functions plus manually ported types/methods, CLI surface declared from the hub/agent entry points in rust/obligations-source.toml, HTTP routes covered by the 58 recorded cases, environment variables read from source; the 4 unread C# files are the Windows LHM helper, not part of the Go surface"
+state = "unknown"
+obligations = 0
+unlisted = 4
+fingerprint = "3aade87d96392ef4"
+
+[[attest]]
+adr = "ADR-026"
+date = "2026-12-27"
+family = "env"
+reason = "Full Go source inventory reviewed for this port: 91 exported top-level functions plus manually ported types/methods, CLI surface declared from the hub/agent entry points in rust/obligations-source.toml, HTTP routes covered by the 58 recorded cases, environment variables read from source; the 4 unread C# files are the Windows LHM helper, not part of the Go surface"
+state = "unknown"
+obligations = 0
+unlisted = 4
+fingerprint = "3aade87d96392ef4"
+
+[[attest]]
+adr = "ADR-026"
+date = "2026-12-27"
+family = "error-path"
+reason = "Full Go source inventory reviewed for this port: 91 exported top-level functions plus manually ported types/methods, CLI surface declared from the hub/agent entry points in rust/obligations-source.toml, HTTP routes covered by the 58 recorded cases, environment variables read from source; the 4 unread C# files are the Windows LHM helper, not part of the Go surface"
+state = "partial"
+obligations = 68
+unlisted = 4
+fingerprint = "866bd8fcdee699cb"
+
+[[attest]]
+adr = "ADR-050"
+date = "2026-12-29"
+family = "export"
+reason = "Full Go source inventory including Linux-specific battery/btrfs/cgroup/zfs files; 95 exports and 75 error paths reviewed, with the 21 Linux counterpart obligations waived under ADR-049 and the 4 unread C# files being the Windows LHM helper outside the Go surface"
+state = "partial"
+obligations = 95
+unlisted = 4
+fingerprint = "cafe4300fd49fe57"
+
+[[attest]]
+adr = "ADR-050"
+date = "2026-12-29"
+family = "error-path"
+reason = "Full Go source inventory including Linux-specific battery/btrfs/cgroup/zfs files; 95 exports and 75 error paths reviewed, with the 21 Linux counterpart obligations waived under ADR-049 and the 4 unread C# files being the Windows LHM helper outside the Go surface"
+state = "partial"
+obligations = 75
+unlisted = 4
+fingerprint = "1507691887006307"

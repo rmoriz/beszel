@@ -1,0 +1,41 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "internal/email/",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "email-rs",
+  "exports": [
+    {
+      "name": "RenderAlert",
+      "file": "internal/email/email.go",
+      "line": 41,
+      "params": [
+        {
+          "name": "a",
+          "ts_type": "{ Title: string; Message: string; Link: string; LinkText: string; SettingsLink: string }",
+          "optional": false,
+          "rest": false,
+          "native_type": "Alert"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(string, error)",
+      "prototype": "func RenderAlert(a Alert) (string, error)"
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "BindAuthEmails",
+      "file": "internal/email/email.go",
+      "line": 82,
+      "reason": "uses `core.App` from another package"
+    }
+  ],
+  "end_state": "scaffold"
+}

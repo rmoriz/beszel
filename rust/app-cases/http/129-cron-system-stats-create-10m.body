@@ -1,0 +1,1 @@
+{"collectionId":"ej9oowivz8b2mht","collectionName":"system_stats","created":"[..]","id":"cronstat0000001","stats":{"b":[1000,2000],"cpu":12.5,"d":50,"du":20,"it":1000,"iu":100,"la":[0.5,0.25,0.1],"mem":4.2,"mp":31.4},"system":"testsystem00001","type":"10m","updated":"[..]"}

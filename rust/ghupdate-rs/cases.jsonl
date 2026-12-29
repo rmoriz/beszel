@@ -1,0 +1,175 @@
+{"args":["éé","hello world"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"ééhello world\u001b[0m\n"}
+{"args":["é","abc"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"éabc\u001b[0m\n"}
+{"args":["Hello World","Hello WorldΣΊΣΥΦΟΣ"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"Hello WorldHello WorldΣΊΣΥΦΟΣ\u001b[0m\n"}
+{"args":[".leadinghello","ns:key.path"],"fn":"ColorPrint","ok":null,"post":true,"stdout":".leadinghellons:key.path\u001b[0m\n"}
+{"args":["ns:key.pathns:key.path","emoji 👍🏽 mix"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"ns:key.pathns:key.pathemoji 👍🏽 mix\u001b[0m\n"}
+{"args":["./x/**/*.json","/**"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"./x/**/*.json/**\u001b[0m\n"}
+{"args":[":ns:key.path","ΣΊΣΥΦΟΣ"],"fn":"ColorPrint","ok":null,"post":true,"stdout":":ns:key.pathΣΊΣΥΦΟΣ\u001b[0m\n"}
+{"args":["{name} has {count} itemskey_name-1","a😀b😀c"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"{name} has {count} itemskey_name-1a😀b😀c\u001b[0m\n"}
+{"args":["src/a/b.tsab","{name} has {count} items"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"src/a/b.tsab{name} has {count} items\u001b[0m\n"}
+{"args":["é",".leading"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"é.leading\u001b[0m\n"}
+{"args":["ns:key.path","😀"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"ns:key.path😀\u001b[0m\n"}
+{"args":["é","{name} has {count} itemsa..b"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"é{name} has {count} itemsa..b\u001b[0m\n"}
+{"args":["straße","a😀b😀c"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"straßea😀b😀c\u001b[0m\n"}
+{"args":["Hello World","hello"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"Hello Worldhello\u001b[0m\n"}
+{"args":["a😀b😀c",""],"fn":"ColorPrint","ok":null,"post":true,"stdout":"a😀b😀c\u001b[0m\n"}
+{"args":[".leadingkey_name-1","a:b:c"],"fn":"ColorPrint","ok":null,"post":true,"stdout":".leadingkey_name-1a:b:c\u001b[0m\n"}
+{"args":["{name} has {count} items","hello world"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"{name} has {count} itemshello world\u001b[0m\n"}
+{"args":["ns:key.path","y."],"fn":"ColorPrint","ok":null,"post":true,"stdout":"ns:key.pathy.\u001b[0m\n"}
+{"args":["{name} has {count} itemsline1\nline2","trailing."],"fn":"ColorPrint","ok":null,"post":true,"stdout":"{name} has {count} itemsline1\nline2trailing.\u001b[0m\n"}
+{"args":["hello","E"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"helloE\u001b[0m\n"}
+{"args":["ünïcödé","src/a/b.ts"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"ünïcödésrc/a/b.ts\u001b[0m\n"}
+{"args":["b.","a.b.c"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"b.a.b.c\u001b[0m\n"}
+{"args":["ΣΊΣΥΦΟΣ","日本語のテキスト"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"ΣΊΣΥΦΟΣ日本語のテキスト\u001b[0m\n"}
+{"args":["a..b日本語のテキスト","abc"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"a..b日本語のテキストabc\u001b[0m\n"}
+{"args":["ünïcödé","straße"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"ünïcödéstraße\u001b[0m\n"}
+{"args":["ünïcödéa..b","ünïcödé"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"ünïcödéa..bünïcödé\u001b[0m\n"}
+{"args":["abc","ünïcödéa😀b😀c"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"abcünïcödéa😀b😀c\u001b[0m\n"}
+{"args":["hello world","line1\nline2"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"hello worldline1\nline2\u001b[0m\n"}
+{"args":["﻿bom","😀"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"﻿bom😀\u001b[0m\n"}
+{"args":["İstanbul","tab\tseparated"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"İstanbultab\tseparated\u001b[0m\n"}
+{"args":["straße","ab"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"straßeab\u001b[0m\n"}
+{"args":["a..b","ünïcödétrailing."],"fn":"ColorPrint","ok":null,"post":true,"stdout":"a..bünïcödétrailing.\u001b[0m\n"}
+{"args":[".c","a.b.c"],"fn":"ColorPrint","ok":null,"post":true,"stdout":".ca.b.c\u001b[0m\n"}
+{"args":["a","ns:key.path"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"ans:key.path\u001b[0m\n"}
+{"args":["a..b","..B"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"a..b..B\u001b[0m\n"}
+{"args":[":",":"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"::\u001b[0m\n"}
+{"args":["key_name-1","é:"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"key_name-1é:\u001b[0m\n"}
+{"args":["ns:key.path","ns:key.path"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"ns:key.pathns:key.path\u001b[0m\n"}
+{"args":["ΣΊΣΥΦΟΣ","a:b:c"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"ΣΊΣΥΦΟΣa:b:c\u001b[0m\n"}
+{"args":["  padded  ","ΣΊΣΥΦΟΣhello world"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"  padded  ΣΊΣΥΦΟΣhello world\u001b[0m\n"}
+{"args":["日本語のテキスト","trailing."],"fn":"ColorPrint","ok":null,"post":true,"stdout":"日本語のテキストtrailing.\u001b[0m\n"}
+{"args":["line1\nline2a:b:c","helloΣΊΣΥΦΟΣ"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"line1\nline2a:b:chelloΣΊΣΥΦΟΣ\u001b[0m\n"}
+{"args":["straße","a..b"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"straßea..b\u001b[0m\n"}
+{"args":["hello worlda😀b😀c","a:b:c"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"hello worlda😀b😀ca:b:c\u001b[0m\n"}
+{"args":[":","src/a/b.tsünïcödé"],"fn":"ColorPrint","ok":null,"post":true,"stdout":":src/a/b.tsünïcödé\u001b[0m\n"}
+{"args":["./x/**/*.json","./x/**/*"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"./x/**/*.json./x/**/*\u001b[0m\n"}
+{"args":["src/a/b.ts",".leading"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"src/a/b.ts.leading\u001b[0m\n"}
+{"args":[":","a.b.c"],"fn":"ColorPrint","ok":null,"post":true,"stdout":":a.b.c\u001b[0m\n"}
+{"args":["rated","tab\tseparated"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"ratedtab\tseparated\u001b[0m\n"}
+{"args":["日本語のテキストab","İstanbul"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"日本語のテキストabİstanbul\u001b[0m\n"}
+{"args":["héllo wörld","hello world"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"héllo wörldhello world\u001b[0m\n"}
+{"args":["👍🏽 thumbs","hello world"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"👍🏽 thumbshello world\u001b[0m\n"}
+{"args":["日本語","hello world"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"日本語hello world\u001b[0m\n"}
+{"args":["","hello world"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"hello world\u001b[0m\n"}
+{"args":["é","hello world"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"éhello world\u001b[0m\n"}
+{"args":["İstanbul","hello world"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"İstanbulhello world\u001b[0m\n"}
+{"args":["straße","hello world"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"straßehello world\u001b[0m\n"}
+{"args":["ılık ırmak","hello world"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"ılık ırmakhello world\u001b[0m\n"}
+{"args":["👨‍👩‍👧 family","hello world"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"👨‍👩‍👧 familyhello world\u001b[0m\n"}
+{"args":["a b","hello world"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"a bhello world\u001b[0m\n"}
+{"args":["ΣΊΣΥΦΟΣ","hello world"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"ΣΊΣΥΦΟΣhello world\u001b[0m\n"}
+{"args":["a😀b","hello world"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"a😀bhello world\u001b[0m\n"}
+{"args":["﻿bom","hello world"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"﻿bomhello world\u001b[0m\n"}
+{"args":["a²b x½ y①","hello world"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"a²b x½ y①hello world\u001b[0m\n"}
+{"args":["aⅠb Ⅻ","hello world"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"aⅠb Ⅻhello world\u001b[0m\n"}
+{"args":["a𐐀b 𝐀bc","hello world"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"a𐐀b 𝐀bchello world\u001b[0m\n"}
+{"args":["कि ٣٤","hello world"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"कि ٣٤hello world\u001b[0m\n"}
+{"args":["éé","héllo wörld"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"ééhéllo wörld\u001b[0m\n"}
+{"args":["éé","👍🏽 thumbs"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"éé👍🏽 thumbs\u001b[0m\n"}
+{"args":["éé","日本語"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"éé日本語\u001b[0m\n"}
+{"args":["éé",""],"fn":"ColorPrint","ok":null,"post":true,"stdout":"éé\u001b[0m\n"}
+{"args":["éé","é"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"ééé\u001b[0m\n"}
+{"args":["éé","İstanbul"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"ééİstanbul\u001b[0m\n"}
+{"args":["éé","straße"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"ééstraße\u001b[0m\n"}
+{"args":["éé","ılık ırmak"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"ééılık ırmak\u001b[0m\n"}
+{"args":["éé","👨‍👩‍👧 family"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"éé👨‍👩‍👧 family\u001b[0m\n"}
+{"args":["éé","a b"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"ééa b\u001b[0m\n"}
+{"args":["éé","ΣΊΣΥΦΟΣ"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"ééΣΊΣΥΦΟΣ\u001b[0m\n"}
+{"args":["éé","a😀b"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"ééa😀b\u001b[0m\n"}
+{"args":["éé","﻿bom"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"éé﻿bom\u001b[0m\n"}
+{"args":["éé","a²b x½ y①"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"ééa²b x½ y①\u001b[0m\n"}
+{"args":["éé","aⅠb Ⅻ"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"ééaⅠb Ⅻ\u001b[0m\n"}
+{"args":["éé","a𐐀b 𝐀bc"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"ééa𐐀b 𝐀bc\u001b[0m\n"}
+{"args":["éé","कि ٣٤"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"ééकि ٣٤\u001b[0m\n"}
+{"args":["abc"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["  padded  "],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":[":"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["a:b:c﻿bom"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["a:b:ca"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["line1\nline2"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["HELLO"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["Hello World"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["emoji 👍🏽 mix"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["a😀b😀c"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["İstanbul"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["hello world"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["key_name-1"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["./x/**/*.json"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["ns:key.path"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["a"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["hello"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":[".leading"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["﻿bomsrc/a/b.ts"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["trailing."],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["ünïcödéé"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["src/a/b.ts"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["日本語のテキスト"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["Hello WorldΣΊΣΥΦΟΣ"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["a:b:c"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["{name} has {count} items"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["é"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["日本語のテキスト./x/**/*.json"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["a:b:csrc/a/b.ts"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["straße"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["atab\tseparated"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["ΣΊΣΥΦΟΣ"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["straßeİstanbul"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":[".leadingstraße"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["hellosrc/a/b.ts"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["﻿bom"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["emoji 👍🏽 mixhello"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["hello worldline1\nline2"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["ab"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["ünïcödé  padded  "],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["tab\tseparated"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["tab\tseparated./x/**/*.json"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["İstanbul{name} has {count} items"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["étrailing."],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["ns:key.patha.b.c"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["tab\tseparateda"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["tab\tseparatedkey_name-1"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["aab"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["😀"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["hellotab\tseparated"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["héllo wörld"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["👍🏽 thumbs"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["日本語"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":[""],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["ılık ırmak"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["👨‍👩‍👧 family"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["a b"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["a😀b"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["a²b x½ y①"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["aⅠb Ⅻ"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["a𐐀b 𝐀bc"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["कि ٣٤"],"fn":"HandleSELinuxContext","ok":null,"post":true}
+{"args":["\u001b[33m","hello"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"\u001b[33mhello\u001b[0m\n","from":{"source":"inputs","line":1,"file":"rust/ghupdate-rs/test-inputs.jsonl"}}
+{"args":["\u001b[32m","Update completed successfully!"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"\u001b[32mUpdate completed successfully!\u001b[0m\n","from":{"source":"inputs","line":2,"file":"rust/ghupdate-rs/test-inputs.jsonl"}}
+{"args":["\u001b[90m","---"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"\u001b[90m---\u001b[0m\n","from":{"source":"inputs","line":3,"file":"rust/ghupdate-rs/test-inputs.jsonl"}}
+{"args":["","empty color"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"empty color\u001b[0m\n","from":{"source":"inputs","line":4,"file":"rust/ghupdate-rs/test-inputs.jsonl"}}
+{"args":["\u001b[36m",""],"fn":"ColorPrint","ok":null,"post":true,"stdout":"\u001b[36m\u001b[0m\n","from":{"source":"inputs","line":5,"file":"rust/ghupdate-rs/test-inputs.jsonl"}}
+{"args":["",""],"fn":"ColorPrint","ok":null,"post":true,"stdout":"\u001b[0m\n","from":{"source":"inputs","line":6,"file":"rust/ghupdate-rs/test-inputs.jsonl"}}
+{"args":["\u001b[33m","héllo… ünicode"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"\u001b[33mhéllo… ünicode\u001b[0m\n","from":{"source":"inputs","line":7,"file":"rust/ghupdate-rs/test-inputs.jsonl"}}
+{"args":["color","line1\nline2"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"colorline1\nline2\u001b[0m\n","from":{"source":"inputs","line":8,"file":"rust/ghupdate-rs/test-inputs.jsonl"}}
+{"args":["\u001b[33m","quote \" and ' and \\ backslash"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"\u001b[33mquote \" and ' and \\ backslash\u001b[0m\n","from":{"source":"inputs","line":9,"file":"rust/ghupdate-rs/test-inputs.jsonl"}}
+{"args":["\u001b[33m","\u001b[0m reset already\u001b[0m"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"\u001b[33m\u001b[0m reset already\u001b[0m\u001b[0m\n","from":{"source":"inputs","line":10,"file":"rust/ghupdate-rs/test-inputs.jsonl"}}
+{"args":["\u001b[33m","tab\tand\rreturn"],"fn":"ColorPrint","ok":null,"post":true,"stdout":"\u001b[33mtab\tand\rreturn\u001b[0m\n","from":{"source":"inputs","line":11,"file":"rust/ghupdate-rs/test-inputs.jsonl"}}
+{"args":[""],"fn":"HandleSELinuxContext","ok":null,"post":true,"from":{"source":"inputs","line":12,"file":"rust/ghupdate-rs/test-inputs.jsonl"}}
+{"args":["/"],"fn":"HandleSELinuxContext","ok":null,"post":true,"from":{"source":"inputs","line":13,"file":"rust/ghupdate-rs/test-inputs.jsonl"}}
+{"args":["/usr/local/bin/beszel"],"fn":"HandleSELinuxContext","ok":null,"post":true,"from":{"source":"inputs","line":14,"file":"rust/ghupdate-rs/test-inputs.jsonl"}}
+{"args":["/nonexistent/path/binary"],"fn":"HandleSELinuxContext","ok":null,"post":true,"from":{"source":"inputs","line":15,"file":"rust/ghupdate-rs/test-inputs.jsonl"}}
+{"args":["/tmp/path with spaces/beszel agent"],"fn":"HandleSELinuxContext","ok":null,"post":true,"from":{"source":"inputs","line":16,"file":"rust/ghupdate-rs/test-inputs.jsonl"}}
+{"args":["/tmp/quotes'\"$path/beszel"],"fn":"HandleSELinuxContext","ok":null,"post":true,"from":{"source":"inputs","line":17,"file":"rust/ghupdate-rs/test-inputs.jsonl"}}
+{"args":["/tmp/ünicode-路径/二进制"],"fn":"HandleSELinuxContext","ok":null,"post":true,"from":{"source":"inputs","line":18,"file":"rust/ghupdate-rs/test-inputs.jsonl"}}
+{"args":["relative/path/binary"],"fn":"HandleSELinuxContext","ok":null,"post":true,"from":{"source":"inputs","line":19,"file":"rust/ghupdate-rs/test-inputs.jsonl"}}
+{"args":["./beszel"],"fn":"HandleSELinuxContext","ok":null,"post":true,"from":{"source":"inputs","line":20,"file":"rust/ghupdate-rs/test-inputs.jsonl"}}
+{"args":["../beszel"],"fn":"HandleSELinuxContext","ok":null,"post":true,"from":{"source":"inputs","line":21,"file":"rust/ghupdate-rs/test-inputs.jsonl"}}
+{"args":["getenforce"],"fn":"HandleSELinuxContext","ok":null,"post":true,"from":{"source":"inputs","line":22,"file":"rust/ghupdate-rs/test-inputs.jsonl"}}
+{"args":["semanage"],"fn":"HandleSELinuxContext","ok":null,"post":true,"from":{"source":"inputs","line":23,"file":"rust/ghupdate-rs/test-inputs.jsonl"}}
+{"args":["restorecon"],"fn":"HandleSELinuxContext","ok":null,"post":true,"from":{"source":"inputs","line":24,"file":"rust/ghupdate-rs/test-inputs.jsonl"}}
+{"args":["chcon"],"fn":"HandleSELinuxContext","ok":null,"post":true,"from":{"source":"inputs","line":25,"file":"rust/ghupdate-rs/test-inputs.jsonl"}}
+{"args":["/usr/sbin/semanage"],"fn":"HandleSELinuxContext","ok":null,"post":true,"from":{"source":"inputs","line":26,"file":"rust/ghupdate-rs/test-inputs.jsonl"}}
+{"args":["/usr/sbin/restorecon"],"fn":"HandleSELinuxContext","ok":null,"post":true,"from":{"source":"inputs","line":27,"file":"rust/ghupdate-rs/test-inputs.jsonl"}}
+{"args":["/usr/bin/chcon"],"fn":"HandleSELinuxContext","ok":null,"post":true,"from":{"source":"inputs","line":28,"file":"rust/ghupdate-rs/test-inputs.jsonl"}}
+{"args":["line\nbreak\tpath"],"fn":"HandleSELinuxContext","ok":null,"post":true,"from":{"source":"inputs","line":29,"file":"rust/ghupdate-rs/test-inputs.jsonl"}}

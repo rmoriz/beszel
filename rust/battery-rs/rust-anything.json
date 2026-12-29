@@ -1,0 +1,60 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "agent/battery/",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "battery-rs",
+  "exports": [
+    {
+      "name": "Primary",
+      "file": "agent/battery/battery.go",
+      "line": 56,
+      "params": [
+        {
+          "name": "batteries",
+          "ts_type": "({ Name: string; Percent: int; State: int; FullChargeCapacity: int; HasFullChargeCapacity: boolean; System: boolean })[]",
+          "optional": false,
+          "rest": false,
+          "native_type": "[]Battery"
+        }
+      ],
+      "returns": "[{ Name: string; Percent: int; State: int; FullChargeCapacity: int; HasFullChargeCapacity: boolean; System: boolean }, boolean]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(Battery, bool)",
+      "prototype": "func Primary(batteries []Battery) (Battery, bool)"
+    },
+    {
+      "name": "HasReadableBattery",
+      "file": "agent/battery/battery_darwin.go",
+      "line": 34,
+      "params": [],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func HasReadableBattery() bool"
+    },
+    {
+      "name": "GetBatteryStats",
+      "file": "agent/battery/battery_darwin.go",
+      "line": 40,
+      "params": [],
+      "returns": "({ Name: string; Percent: int; State: int; FullChargeCapacity: int; HasFullChargeCapacity: boolean; System: boolean })[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "([]Battery, error)",
+      "prototype": "func GetBatteryStats() ([]Battery, error)"
+    }
+  ],
+  "classes": [],
+  "js_only": [],
+  "end_state": "scaffold"
+}

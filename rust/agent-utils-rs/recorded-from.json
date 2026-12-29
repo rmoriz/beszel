@@ -1,0 +1,62 @@
+{
+  "unit": "agent/utils/",
+  "files": 6,
+  "fingerprint": "140692bbb7b4fe67",
+  "file_sha256": {
+    "agent/utils/cgroup_linux.go": "4a70f1ba675edfcba0c2723731edec36acb1d4cb0b853242ec1220baaaf582f4",
+    "agent/utils/cgroup_linux_test.go": "cd8f2e6a9e8bb7d854fc474921573d5b2e45b7fbba26d7816489c12aae635552",
+    "agent/utils/utils.go": "ab1747173c219a41610f306d2706145bb5330d2d2059be375f9ed9b815c57baf",
+    "agent/utils/utils_test.go": "baf264775d3af8c2780cddd57d0a022afc043457d090295e7ef82a12fa79440a",
+    "go.mod": "20e7c15a036061afca1de98b29491b86510a71ffcc058bc4fb4f4dd21c7ec79f",
+    "go.sum": "00d07756de1cb419f6132d6be01e13261f2897fb7fb2c3771e535f8248eaa982"
+  },
+  "closure": 2,
+  "producer": {
+    "version": "6.4.0",
+    "sha256": "f5b81639af78f719accc38ed2ad4f6a6ed48dcaa8aec4b92099d8f1ff0cd95af",
+    "target": "aarch64-macos"
+  },
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": false,
+    "no_messages": false
+  },
+  "time_zone": {
+    "TZ": null,
+    "localtime": "Europe/Berlin"
+  },
+  "locale": {
+    "LC_ALL": "en_US.UTF-8",
+    "LC_CTYPE": null,
+    "LC_MESSAGES": null,
+    "LANG": "de_DE.UTF-8"
+  },
+  "cases": 1373,
+  "cases_hash": "fa0bf8165987f21a",
+  "generated": 1379,
+  "dropped": 0,
+  "inapplicable": 6,
+  "explored": [],
+  "sources": true,
+  "runtime": {
+    "program": "go",
+    "version": "go version go1.27.5 darwin/arm64"
+  },
+  "invocation": {
+    "args": [
+      "record",
+      "rust/agent-utils-rs",
+      "--inputs",
+      "rust/agent-utils-rs/followup-inputs.jsonl",
+      "--from-tests",
+      "--",
+      "go",
+      "test",
+      "-tags",
+      "testing",
+      "./agent/utils"
+    ],
+    "cwd": "../.."
+  }
+}

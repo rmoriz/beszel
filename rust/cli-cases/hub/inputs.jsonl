@@ -1,0 +1,5 @@
+{"name":"version","args":["--version"]}
+{"name":"superuser-create","args":["--dir","data","superuser","create","third@example.com","password123"]}
+{"name":"superuser-update","args":["--dir","data","superuser","update","admin@example.com","newpassword456"]}
+{"name":"superuser-upsert","args":["--dir","data","superuser","upsert","fourth@example.com","password789"]}
+{"name":"superuser-delete","args":["--dir","data","superuser","delete","second@example.com"]}

@@ -1,0 +1,34 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "internal/entities/smart/",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "entities-smart-rs",
+  "exports": [
+    {
+      "name": "ParseSmartRawValueString",
+      "file": "internal/entities/smart/smart.go",
+      "line": 242,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "[int, boolean]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(uint64, bool)",
+      "prototype": "func ParseSmartRawValueString(value string) (uint64, bool)"
+    }
+  ],
+  "classes": [],
+  "js_only": [],
+  "end_state": "scaffold"
+}

@@ -1,0 +1,8 @@
+db
+system|Test Server|[]|127.0.0.1|45876
+alert|CPU|0|50|testsystem00001|vj80xc0rzjxlqlc|0
+quiet|vj80xc0rzjxlqlc|testsystem00001|daily|[..]|[..]
+monitor|testsystem00001|10.0.0.1|tcp|443|60|1|Tcp Monitor
+monitor|testsystem00001|https://example.com|http|0|60|1|Example
+user|admin@example.com||admin|1
+settings|vj80xc0rzjxlqlc|{"chartTime":"1h","emails":["admin@example.com"]}

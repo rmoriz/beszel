@@ -1,0 +1,12 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "internal/entities/zfs/",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "entities-zfs-rs",
+  "exports": [],
+  "classes": [],
+  "js_only": [],
+  "end_state": "scaffold"
+}

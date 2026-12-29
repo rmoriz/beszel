@@ -1,0 +1,4 @@
+bin.name = "go-hub"
+args = ["--version"]
+status.code = 0
+fs.sandbox = true

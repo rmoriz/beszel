@@ -1,0 +1,4 @@
+bin.name = "go-hub"
+args = ["--dir", "data", "superuser", "delete", "second@example.com"]
+status.code = 0
+fs.sandbox = true

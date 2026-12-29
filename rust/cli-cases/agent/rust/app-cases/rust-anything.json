@@ -1,0 +1,11 @@
+{
+  "schema": "rust-anything/app-cases@1",
+  "name": "go-agent",
+  "run": [
+    "../../record/go-agent.sh"
+  ],
+  "timeout_secs": 30,
+  "recorded": [
+    "version"
+  ]
+}

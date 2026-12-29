@@ -1,0 +1,50 @@
+diff --git i/src/not_compared.rs w/src/not_compared.rs
+index 71226e0..0512e77 100644
+--- i/src/not_compared.rs
++++ w/src/not_compared.rs
+@@ -23,10 +23,8 @@ pub(crate) fn checks(crate_dir: &Path, manifest: &Manifest, error_cases: Check)
+     let sources = unit_sources::read(manifest);
+     let cases = recorded(crate_dir);
+     let error_cases = match &cases {
+-        Some(cases) if error_cases.passed => {
+-            error_paths(crate_dir, manifest, &sources, cases, error_cases)
+-        }
+-        _ => error_cases,
++        Some(cases) => error_paths(crate_dir, manifest, &sources, cases, error_cases),
++        None => error_cases,
+     };
+     let side_effects = side_effects(manifest, &sources);
+     let results = cases
+@@ -76,7 +74,7 @@ fn error_paths(
+         missed.retain(|(o, _)| !decided.contains(&o.id));
+         unknown.retain(|(o, _)| !decided.contains(&o.id));
+     }
+-    let mut detail = check.detail.clone();
++    let mut detail = if check.passed { check.detail.clone() } else { String::new() };
+     let owner = missed.first().map(|(first, candidate)| {
+         detail.push_str(&format!(
+             "\nno recorded call reached {}, so nothing compared the port there:\n{}\nadd an input that gets there to a file, such as {candidate}, and run `rust-anything record {} --inputs <file>`",
+@@ -597,6 +595,23 @@ mod tests {
+         std::fs::remove_dir_all(&root).unwrap();
+     }
+ 
++    #[test]
++    fn a_waived_error_path_with_no_failing_case_is_quiet() {
++        let ok = [json!({ "fn": "levy", "args": [100], "ok": 2 })];
++        let (root, manifest) = unit("waived-unreached", "levy.ts", LEVY, &ok);
++        std::fs::write(root.join("package.json"), "{ \"name\": \"levy\" }").unwrap();
++        let ids = [
++            "error:levy.ts#levy:throw new RangeError('negative')".to_string(),
++            "error:levy.ts#levy:throw new TypeError('blocked amount')".to_string(),
++        ];
++        crate::obligations::standing::waive(&root, &ids, "unreachable from inputs").unwrap();
++        let before = Check::new("error cases", false, String::new());
++        let out = checks(&root.join("crate"), &manifest, before);
++        let check = named(&out, "error cases");
++        assert_eq!(check.outcome(), Outcome::Passed, "{check:?}");
++        std::fs::remove_dir_all(&root).unwrap();
++    }
++
+     #[test]
+     fn a_file_write_is_named_and_a_local_open_or_a_comment_is_not() {
+         let out = run("quiet", "levy.ts", LEVY, &[]);

@@ -1,0 +1,19 @@
+{"args":[null],"fn":"NormalizeTags","from":{"file":"tags_test.go","line":35,"source":"tests","test":"TestNormalizeTags"}}
+{"args":[["  prod ","eu   west"]],"fn":"NormalizeTags","from":{"file":"tags_test.go","line":35,"source":"tests","test":"TestNormalizeTags"}}
+{"args":[["","  ","db"]],"fn":"NormalizeTags","from":{"file":"tags_test.go","line":35,"source":"tests","test":"TestNormalizeTags"}}
+{"args":[["Prod","prod","PROD "]],"fn":"NormalizeTags","from":{"file":"tags_test.go","line":35,"source":"tests","test":"TestNormalizeTags"}}
+{"args":[["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"]],"fn":"NormalizeTags","from":{"file":"tags_test.go","line":35,"source":"tests","test":"TestNormalizeTags"}}
+{"args":[["éééééééééééééééééééééééééééééééé"]],"fn":"NormalizeTags","from":{"file":"tags_test.go","line":35,"source":"tests","test":"TestNormalizeTags"}}
+{"args":[["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"]],"fn":"NormalizeTags","from":{"file":"tags_test.go","line":35,"source":"tests","test":"TestNormalizeTags"}}
+{"args":[["a,b"]],"fn":"NormalizeTags","from":{"file":"tags_test.go","line":35,"source":"tests","test":"TestNormalizeTags"}}
+{"args":[["t","tt","ttt","tttt","ttttt","tttttt","ttttttt","tttttttt","ttttttttt","tttttttttt","ttttttttttt","tttttttttttt","ttttttttttttt","tttttttttttttt","ttttttttttttttt","tttttttttttttttt","ttttttttttttttttt","tttttttttttttttttt","ttttttttttttttttttt","tttttttttttttttttttt","ttttttttttttttttttttt"]],"fn":"NormalizeTags","from":{"file":"tags_test.go","line":35,"source":"tests","test":"TestNormalizeTags"}}
+{"args":[[" web ","Web","prod"]],"fn":"NormalizeTags","from":{"file":"/Users/rmoriz/sync/Projekte/go/pkg/mod/ganigeorgiev.com/pocketbase/pocketbase@v0.43.1/tools/hook/tagged.go","line":79,"source":"tests"}}
+{"args":[["web"]],"fn":"NormalizeTags","from":{"file":"/Users/rmoriz/sync/Projekte/go/pkg/mod/ganigeorgiev.com/pocketbase/pocketbase@v0.43.1/tools/hook/tagged.go","line":79,"source":"tests"}}
+{"args":[[]],"fn":"NormalizeTags","from":{"file":"/Users/rmoriz/sync/Projekte/go/pkg/mod/ganigeorgiev.com/pocketbase/pocketbase@v0.43.1/tools/hook/tagged.go","line":79,"source":"tests"}}
+{"args":["vfizkyprt3wvu6b",100],"fn":"ProxmoxGuestId","from":{"file":"system.go","line":333,"source":"tests","test":"TestCreateRecordsProxmox"}}
+{"args":["vfizkyprt3wvu6b",101],"fn":"ProxmoxGuestId","from":{"file":"system.go","line":333,"source":"tests","test":"TestCreateRecordsProxmox"}}
+{"args":["vfizkyprt3wvu6b",102],"fn":"ProxmoxGuestId","from":{"file":"system.go","line":333,"source":"tests","test":"TestCreateRecordsProxmox"}}
+{"args":["vfizkyprt3wvu6b",200],"fn":"ProxmoxGuestId","from":{"file":"system.go","line":333,"source":"tests","test":"TestCreateRecordsProxmox"}}
+{"args":["hrmevdr10izdto5",200],"fn":"ProxmoxGuestId","from":{"file":"system.go","line":333,"source":"tests","test":"TestCreateRecordsProxmox"}}
+{"args":["vfizkyprt3wvu6b",300],"fn":"ProxmoxGuestId","from":{"file":"proxmox_records_test.go","line":182,"source":"tests","test":"TestCreateRecordsProxmox"}}
+{"args":["vfizkyprt3wvu6b",301],"fn":"ProxmoxGuestId","from":{"file":"system.go","line":333,"source":"tests","test":"TestCreateRecordsProxmox"}}

@@ -1,0 +1,1373 @@
+{"args":[42.0],"fn":"BytesToMegabytes","ok":0,"post":true}
+{"args":[3.0],"fn":"BytesToMegabytes","ok":0,"post":true}
+{"args":[10.0],"fn":"BytesToMegabytes","ok":0,"post":true}
+{"args":[2.0],"fn":"BytesToMegabytes","ok":0,"post":true}
+{"args":[{"$num":"-Infinity"}],"fn":"BytesToMegabytes","ok":{"$num":"-Infinity"},"post":true}
+{"args":[1.0],"fn":"BytesToMegabytes","ok":0,"post":true}
+{"args":[{"$num":"-0"}],"fn":"BytesToMegabytes","ok":{"$num":"-0"},"post":true}
+{"args":[0.5],"fn":"BytesToMegabytes","ok":0,"post":true}
+{"args":[1000.0],"fn":"BytesToMegabytes","ok":0,"post":true}
+{"args":[-1.0],"fn":"BytesToMegabytes","ok":{"$num":"-0"},"post":true}
+{"args":[1000000.0],"fn":"BytesToMegabytes","ok":0.95,"post":true}
+{"args":[9007199254740992.0],"fn":"BytesToMegabytes","ok":8589934592,"post":true}
+{"args":[100.0],"fn":"BytesToMegabytes","ok":0,"post":true}
+{"args":[2147483648.0],"fn":"BytesToMegabytes","ok":2048,"post":true}
+{"args":[0.0],"fn":"BytesToMegabytes","ok":0,"post":true}
+{"args":[-2.5],"fn":"BytesToMegabytes","ok":{"$num":"-0"},"post":true}
+{"args":[{"$num":"Infinity"}],"fn":"BytesToMegabytes","ok":{"$num":"Infinity"},"post":true}
+{"args":[{"$num":"NaN"}],"fn":"BytesToMegabytes","ok":{"$num":"NaN"},"post":true}
+{"args":[-7.5],"fn":"BytesToMegabytes","ok":{"$num":"-0"},"post":true}
+{"args":[0.1],"fn":"BytesToMegabytes","ok":0,"post":true}
+{"args":[0.30000000000000004],"fn":"BytesToMegabytes","ok":0,"post":true}
+{"args":[1e+21],"fn":"BytesToMegabytes","ok":953674316406249.9,"post":true}
+{"args":[1e-7],"fn":"BytesToMegabytes","ok":0,"post":true}
+{"args":[5e-324],"fn":"BytesToMegabytes","ok":0,"post":true}
+{"args":[1.7976931348623157e+308],"fn":"BytesToMegabytes","ok":1.7144137714980275e+302,"post":true}
+{"args":[255],"fn":"BytesToGigabytes","ok":0,"post":true}
+{"args":[2],"fn":"BytesToGigabytes","ok":0,"post":true}
+{"args":[42],"fn":"BytesToGigabytes","ok":0,"post":true}
+{"args":[0],"fn":"BytesToGigabytes","ok":0,"post":true}
+{"args":[2147483647],"fn":"BytesToGigabytes","ok":2,"post":true}
+{"args":[7],"fn":"BytesToGigabytes","ok":0,"post":true}
+{"args":[100],"fn":"BytesToGigabytes","ok":0,"post":true}
+{"args":[1],"fn":"BytesToGigabytes","ok":0,"post":true}
+{"args":[9223372036854775807],"fn":"BytesToGigabytes","ok":8589934592,"post":true}
+{"args":[2147483648],"fn":"BytesToGigabytes","ok":2,"post":true}
+{"args":[9007199254740993],"fn":"BytesToGigabytes","ok":8388608,"post":true}
+{"args":[3.0],"fn":"TwoDecimals","ok":3,"post":true}
+{"args":[{"$num":"NaN"}],"fn":"TwoDecimals","ok":{"$num":"NaN"},"post":true}
+{"args":[10.0],"fn":"TwoDecimals","ok":10,"post":true}
+{"args":[0.5],"fn":"TwoDecimals","ok":0.5,"post":true}
+{"args":[2.0],"fn":"TwoDecimals","ok":2,"post":true}
+{"args":[42.0],"fn":"TwoDecimals","ok":42,"post":true}
+{"args":[0.0],"fn":"TwoDecimals","ok":0,"post":true}
+{"args":[{"$num":"-0"}],"fn":"TwoDecimals","ok":{"$num":"-0"},"post":true}
+{"args":[1.0],"fn":"TwoDecimals","ok":1,"post":true}
+{"args":[-2.5],"fn":"TwoDecimals","ok":-2.5,"post":true}
+{"args":[-1.0],"fn":"TwoDecimals","ok":-1,"post":true}
+{"args":[1000.0],"fn":"TwoDecimals","ok":1000,"post":true}
+{"args":[2147483648.0],"fn":"TwoDecimals","ok":2147483648,"post":true}
+{"args":[9007199254740992.0],"fn":"TwoDecimals","ok":9007199254740992,"post":true}
+{"args":[100.0],"fn":"TwoDecimals","ok":100,"post":true}
+{"args":[{"$num":"-Infinity"}],"fn":"TwoDecimals","ok":{"$num":"-Infinity"},"post":true}
+{"args":[1000000.0],"fn":"TwoDecimals","ok":1000000,"post":true}
+{"args":[{"$num":"Infinity"}],"fn":"TwoDecimals","ok":{"$num":"Infinity"},"post":true}
+{"args":[-7.5],"fn":"TwoDecimals","ok":-7.5,"post":true}
+{"args":[0.1],"fn":"TwoDecimals","ok":0.1,"post":true}
+{"args":[0.30000000000000004],"fn":"TwoDecimals","ok":0.3,"post":true}
+{"args":[1e+21],"fn":"TwoDecimals","ok":999999999999999900000,"post":true}
+{"args":[1e-7],"fn":"TwoDecimals","ok":0,"post":true}
+{"args":[5e-324],"fn":"TwoDecimals","ok":0,"post":true}
+{"args":[1.7976931348623157e+308],"fn":"TwoDecimals","ok":{"$num":"Infinity"},"post":true}
+{"args":["ΣΊΣΥΦΟΣ"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["straße.leading"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["straße"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["hello"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":[""],"fn":"ReadStringFile","ok":"","post":true}
+{"args":[":"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["  padded  "],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["a..b"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["line1\nline2"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["İstanbul"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["{name} has {count} items"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["tab\tseparated"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["HELLO"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["emoji 👍🏽 mix"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["a"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["./x/**/*.json"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["  padded  😀"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["{name} has {count} itemsé"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["Hello World{name} has {count} items"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["é"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["src/a/b.ts"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["a.b.c"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["trailing."],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["﻿bom"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["ns:key.path"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["Hello World"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["hello world"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["😀"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["a:b:c"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["ab"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["日本語のテキスト"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["./x/**/*.jsonemoji 👍🏽 mix"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":[".leading"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["abc"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["日本語のテキスト  padded  "],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["key_name-1straße"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["ünïcödé"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["emoji 👍🏽 mix{name} has {count} items"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["a😀b😀c  padded  "],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["./x/**/*.jsonhello"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["日本語のテキストhello"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["a😀b😀c"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["ΣΊΣΥΦΟΣ{name} has {count} items"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["key_name-1Hello World"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["﻿bomünïcödé"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["İstanbula:b:c"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["a😀b😀c﻿bom"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":[":HELLO"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["ΣΊΣΥΦΟΣ😀"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["İstanbula.b.c"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["HELLOsrc/a/b.ts"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["key_name-1"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["﻿bomHELLO"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["日本語のテキストΣΊΣΥΦΟΣ"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["HELLO😀"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["a..b  padded  "],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["ΣΊΣΥΦΟΣ:"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["Hello Worldİstanbul"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["tab\tseparated  padded  "],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["  padded  :"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["src/a/b.tssrc/a/b.ts"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["a😀b😀c:"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["ns:key.path.leading"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["😀a"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["日本語のテキストİstanbul"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["trailing.:"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["éé"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["trailing.straße"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["straßea"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["trailing.Hello World"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["a./x/**/*.json"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["日本語のテキストHELLO"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["  padded  ﻿bom"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["ns:key.pathtab\tseparated"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["ünïcödéİstanbul"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["trailing.line1\nline2"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":[".leadingtrailing."],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["ünïcödé./x/**/*.json"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["a.b.c  padded  "],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["trailing.HELLO"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["{name} has {count} items./x/**/*.json"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["abc:"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["  padded  a"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["emoji 👍🏽 mixa😀b😀c"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["a..ba:b:c"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["line1\nline2ΣΊΣΥΦΟΣ"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["ns:key.pathhello world"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["hello worlda.b.c"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["{name} has {count} itemsab"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["./x/**/*.jsona.b.c"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["key_name-1HELLO"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["a😀b😀cİstanbul"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["hello worldemoji 👍🏽 mix"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["helloa.b.c"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["İstanbulsrc/a/b.ts"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["abc日本語のテキスト"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["😀straße"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["Hello World.leading"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["emoji 👍🏽 mixHello World"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["İstanbul./x/**/*.json"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["﻿bomstraße"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["日本語のテキストline1\nline2"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["Hello Worldtab\tseparated"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["a:b:ca"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["ans:key.path"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["a..ba😀b😀c"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["{name} has {count} items日本語のテキスト"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["line1\nline2é"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["tab\tseparatedkey_name-1"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["abtrailing."],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["line1\nline2ns:key.path"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["ababc"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["﻿boma..b"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["line1\nline2İstanbul"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["Hello Worldhello world"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["src/a/b.tsİstanbul"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["﻿boma"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["src/a/b.ts😀"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["日本語のテキストa..b"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["﻿boma:b:c"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["é{name} has {count} items"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["tab\tseparatedHello World"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["a..bhello"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["tab\tseparatedns:key.path"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["{name} has {count} itemstab\tseparated"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["tab\tseparated😀"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["ünïcödéline1\nline2"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["a.b.ctab\tseparated"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["a:b:chello world"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["a.b.chello world"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["line1\nline2a😀b😀c"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["trailing.src/a/b.ts"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["key_name-1a:b:c"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["src/a/b.tstrailing."],"fn":"ReadStringFile","ok":"","post":true}
+{"args":[".leadinghello world"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["﻿bom  padded  "],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["tab\tseparateda"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["a..b.leading"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["﻿bomtab\tseparated"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["😀日本語のテキスト"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["hello worldİstanbul"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":[".leadingΣΊΣΥΦΟΣ"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["src/a/b.ts﻿bom"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["key_name-1hello"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["hello{name} has {count} items"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["line1\nline2HELLO"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["HELLOa😀b😀c"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["﻿bom﻿bom"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["straßetrailing."],"fn":"ReadStringFile","ok":"","post":true}
+{"args":[".leading😀"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["a:b:cemoji 👍🏽 mix"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["./x/**/*.jsontab\tseparated"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["{name} has {count} itemsa"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["hello world  padded  "],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["line1\nline2line1\nline2"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["a😀b😀cab"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["aba..b"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["ns:key.path:"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["ns:key.pathns:key.path"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["emoji 👍🏽 mix:"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["😀:"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["ns:key.pathΣΊΣΥΦΟΣ"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":[":src/a/b.ts"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["﻿bomhello"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["a:b:ctab\tseparated"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["helloİstanbul"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["ünïcödé😀"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["hellosrc/a/b.ts"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":[":é"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["trailing.a..b"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["src/a/b.ts.leading"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["ab  padded  "],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["src/a/b.tsa😀b😀c"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["straßehello"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["ahello"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["日本語のテキストtab\tseparated"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["ns:key.pathünïcödé"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["İstanbula..b"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["trailing.a:b:c"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["HELLOhello"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["a😀b😀cünïcödé"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["ünïcödéemoji 👍🏽 mix"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["a.b.cstraße"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["a:b:cé"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["  padded  .leading"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["src/a/b.tstab\tseparated"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["a.b.cHello World"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["./x/**/*.jsona"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":[".leadingHELLO"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["emoji 👍🏽 mixab"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["İstanbultab\tseparated"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["日本語のテキストtrailing."],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["a😀b😀cHELLO"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["éab"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["tab\tseparatedhello"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["./x/**/*.jsonHELLO"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["tab\tseparated:"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["ns:key.pathline1\nline2"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["ahello world"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["a😀b😀chello"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["héllo wörld"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["👍🏽 thumbs"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["日本語"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["ılık ırmak"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["👨‍👩‍👧 family"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["a b"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["a😀b"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["a²b x½ y①"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["aⅠb Ⅻ"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["a𐐀b 𝐀bc"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["कि ٣٤"],"fn":"ReadStringFile","ok":"","post":true}
+{"args":["ab"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["ΣΊΣΥΦΟΣsrc/a/b.ts"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["ünïcödé"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["a:b:c"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["a.b.c"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["trailing.key_name-1"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["a"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["emoji 👍🏽 mix"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["😀"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["./x/**/*.jsona😀b😀c"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["trailing../x/**/*.json"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["ΣΊΣΥΦΟΣ"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["a..b"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["straße./x/**/*.json"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":[".leading"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["key_name-1"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["./x/**/*.json"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["a😀b😀c"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["emoji 👍🏽 mixtab\tseparated"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["﻿bomé"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["ns:key.path"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":[""],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["hello world"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["line1\nline2"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["straße"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["  padded  "],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["hello"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["İstanbul"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["emoji 👍🏽 mix{name} has {count} items"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["src/a/b.ts"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["Hello World"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["{name} has {count} items"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["trailing."],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["abc"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["İstanbulkey_name-1"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["tab\tseparated"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["é"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["./x/**/*.jsonünïcödé"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["日本語のテキストabc"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["﻿bomünïcödé"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["﻿bom"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["HELLO"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["日本語のテキスト"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["absrc/a/b.ts"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":[":"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["ésrc/a/b.ts"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["Hello World﻿bom"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["日本語のテキストHELLO"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["abc./x/**/*.json"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["trailing.{name} has {count} items"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["trailing.emoji 👍🏽 mix"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["abcabc"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["{name} has {count} items  padded  "],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["a:b:chello"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["a😀b😀cstraße"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["ΣΊΣΥΦΟΣtab\tseparated"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["src/a/b.tstrailing."],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["line1\nline2  padded  "],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["emoji 👍🏽 mixé"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["éab"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["abİstanbul"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["a.b.ctrailing."],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["HELLO{name} has {count} items"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["helloİstanbul"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["astraße"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["a.b.ctab\tseparated"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["İstanbul./x/**/*.json"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["a:b:ca..b"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["HELLOns:key.path"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["src/a/b.tsabc"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["{name} has {count} itemsline1\nline2"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["abns:key.path"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["::"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["src/a/b.tshello"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["aab"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["a😀b😀ca.b.c"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["line1\nline2straße"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["{name} has {count} itemsa"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["emoji 👍🏽 mixemoji 👍🏽 mix"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":[":straße"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["HELLO./x/**/*.json"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["😀a😀b😀c"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["﻿bomHELLO"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["ünïcödékey_name-1"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["trailing.a😀b😀c"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["ΣΊΣΥΦΟΣemoji 👍🏽 mix"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["src/a/b.ts﻿bom"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["a..b.leading"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["src/a/b.tsab"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["Hello Worldİstanbul"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["HELLOemoji 👍🏽 mix"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["HELLOtab\tseparated"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["a..ba..b"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["key_name-1a😀b😀c"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["a..bé"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["ünïcödésrc/a/b.ts"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["{name} has {count} itemsa😀b😀c"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["aabc"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["😀Hello World"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["tab\tseparated  padded  "],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["😀emoji 👍🏽 mix"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["line1\nline2ab"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["a.b.c./x/**/*.json"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["﻿boma:b:c"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["{name} has {count} itemshello"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["key_name-1日本語のテキスト"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":[".leadingé"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["étrailing."],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["﻿bomabc"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":[".leadingtrailing."],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["tab\tseparatedΣΊΣΥΦΟΣ"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["HELLO😀"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["a😀b😀ca..b"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["line1\nline2﻿bom"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["src/a/b.tsns:key.path"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["ab😀"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["aa"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["  padded  a"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["ünïcödéHello World"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["key_name-1key_name-1"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["﻿bom:"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["emoji 👍🏽 mixline1\nline2"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["ünïcödéabc"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["line1\nline2abc"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["tab\tseparatedtab\tseparated"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["trailing.Hello World"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["{name} has {count} items:"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["a.b.cline1\nline2"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["ΣΊΣΥΦΟΣhello"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["abcab"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["HELLOé"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["line1\nline2İstanbul"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["emoji 👍🏽 mixstraße"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["HELLOa:b:c"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["Hello Worldab"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["﻿bomİstanbul"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["ns:key.pathİstanbul"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["ns:key.path😀"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["ns:key.path:"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["abctab\tseparated"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["a:b:cabc"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["emoji 👍🏽 mix.leading"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["src/a/b.tstab\tseparated"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["line1\nline2hello"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["ns:key.patha"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["tab\tseparatedstraße"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["helloa..b"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["{name} has {count} items.leading"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["﻿bomemoji 👍🏽 mix"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["a😀b😀cé"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["straßeİstanbul"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["İstanbulline1\nline2"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["./x/**/*.json日本語のテキスト"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["aa.b.c"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["tab\tseparateda"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["hello worldtab\tseparated"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["tab\tseparated{name} has {count} items"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["a:"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["a😀b😀c日本語のテキスト"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["trailing.a"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["{name} has {count} items﻿bom"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":[".leadinghello"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":[".leadingstraße"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["a..bab"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["日本語のテキストhello world"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["a.b.cns:key.path"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":[":tab\tseparated"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["a.b.c﻿bom"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["İstanbulé"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["a.b.chello"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":[":.leading"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["a:b:cHELLO"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["key_name-1{name} has {count} items"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["HELLO.leading"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["ab.leading"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["ΣΊΣΥΦΟΣ  padded  "],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["ünïcödétrailing."],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["straßea:b:c"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["aba"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["key_name-1ünïcödé"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["emoji 👍🏽 mix:"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["ab./x/**/*.json"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["é日本語のテキスト"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["﻿bom日本語のテキスト"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["İstanbula:b:c"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":[".leading:"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["src/a/b.tssrc/a/b.ts"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["trailing.  padded  "],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["straße{name} has {count} items"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["ΣΊΣΥΦΟΣΣΊΣΥΦΟΣ"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["日本語のテキストsrc/a/b.ts"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["ahello world"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["emoji 👍🏽 mixabc"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":[":a.b.c"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["line1\nline2😀"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["a..bstraße"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["a😀b😀c﻿bom"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["ns:key.path.leading"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["éa😀b😀c"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["ΣΊΣΥΦΟΣ﻿bom"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["héllo wörld"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["👍🏽 thumbs"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["日本語"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["ılık ırmak"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["👨‍👩‍👧 family"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["a b"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["a😀b"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["a²b x½ y①"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["aⅠb Ⅻ"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["a𐐀b 𝐀bc"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["कि ٣٤"],"fn":"ReadStringFileOK","ok":["",false],"post":true}
+{"args":["a:b:c",0],"error":"open a:b:c: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a.b.c",100],"error":"open a.b.c: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a..b",-1],"error":"open a..b: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":[":",100],"error":"open :: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["﻿bom./x/**/*.json",2147483647],"error":"open ﻿bom./x/**/*.json: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["  padded  ",2],"error":"open   padded  : no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["./x/**/*.json",9223372036854775807],"error":"open ./x/**/*.json: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["{name} has {count} items",255],"error":"open {name} has {count} items: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["日本語のテキスト",100],"error":"open 日本語のテキスト: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["emoji 👍🏽 mix",-100],"error":"open emoji 👍🏽 mix: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["hello world",42],"error":"open hello world: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["line1\nline2",0],"error":"open line1\nline2: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["trailing.",255],"error":"open trailing.: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["./x/**/*.json:",255],"error":"open ./x/**/*.json:: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["ns:key.path",-2147483648],"error":"open ns:key.path: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["ünïcödé",255],"error":"open ünïcödé: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["é",-2147483648],"error":"open é: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["ns:key.path",-100],"error":"open ns:key.path: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["line1\nline2",100],"error":"open line1\nline2: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["src/a/b.tshello world",-100],"error":"open src/a/b.tshello world: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["trailing.a:b:c",-1],"error":"open trailing.a:b:c: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["﻿bom",2147483647],"error":"open ﻿bom: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["é",100],"error":"open é: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["",1],"error":"open : no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["src/a/b.ts",42],"error":"open src/a/b.ts: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["ns:key.patha..b",7],"error":"open ns:key.patha..b: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["İstanbul",42],"error":"open İstanbul: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["﻿bom",100],"error":"open ﻿bom: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":[":",255],"error":"open :: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["trailing.tab\tseparated",0],"error":"open trailing.tab\tseparated: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a..b",-2147483648],"error":"open a..b: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["é",7],"error":"open é: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["line1\nline2",-1],"error":"open line1\nline2: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a.b.ckey_name-1",100],"error":"open a.b.ckey_name-1: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":[":",2],"error":"open :: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":[":Hello World",7],"error":"open :Hello World: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["key_name-1",0],"error":"open key_name-1: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["hello world",255],"error":"open hello world: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["straße",-1],"error":"open straße: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["Hello World",-1],"error":"open Hello World: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["{name} has {count} items",2],"error":"open {name} has {count} items: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["  padded  ",-2147483648],"error":"open   padded  : no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["tab\tseparated",9223372036854775807],"error":"open tab\tseparated: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["﻿bomtab\tseparated",-100],"error":"open ﻿bomtab\tseparated: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a.b.c",2147483647],"error":"open a.b.c: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["  padded  a😀b😀c",9223372036854775807],"error":"open   padded  a😀b😀c: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a:b:c",100],"error":"open a:b:c: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["ΣΊΣΥΦΟΣ",1],"error":"open ΣΊΣΥΦΟΣ: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":[".leadingemoji 👍🏽 mix",9223372036854775807],"error":"open .leadingemoji 👍🏽 mix: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["",7],"error":"open : no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a😀b😀c",-1],"error":"open a😀b😀c: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["日本語のテキスト",2],"error":"open 日本語のテキスト: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["😀src/a/b.ts",7],"error":"open 😀src/a/b.ts: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["﻿bom",42],"error":"open ﻿bom: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["hello world",9223372036854775807],"error":"open hello world: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["tab\tseparated",-1],"error":"open tab\tseparated: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":[".leading",-100],"error":"open .leading: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["abc./x/**/*.json",2147483647],"error":"open abc./x/**/*.json: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["./x/**/*.json",42],"error":"open ./x/**/*.json: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a:b:c",255],"error":"open a:b:c: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a😀b😀cabc",42],"error":"open a😀b😀cabc: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["😀",255],"error":"open 😀: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["﻿bom",7],"error":"open ﻿bom: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["日本語のテキスト",1],"error":"open 日本語のテキスト: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a..bstraße",42],"error":"open a..bstraße: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a:b:c",-2147483648],"error":"open a:b:c: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["HELLO",100],"error":"open HELLO: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a:b:c",2147483647],"error":"open a:b:c: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["straße",2147483647],"error":"open straße: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["key_name-1",7],"error":"open key_name-1: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["key_name-1",-100],"error":"open key_name-1: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["key_name-1",2],"error":"open key_name-1: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a..b.leading",7],"error":"open a..b.leading: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":[".leading",9223372036854775807],"error":"open .leading: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["hello world",-1],"error":"open hello world: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["abc",1],"error":"open abc: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["é.leading",2147483647],"error":"open é.leading: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["line1\nline2",42],"error":"open line1\nline2: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a.b.c",1],"error":"open a.b.c: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["ünïcödé",1],"error":"open ünïcödé: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a😀b😀c",-2147483648],"error":"open a😀b😀c: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["日本語のテキスト",-1],"error":"open 日本語のテキスト: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["emoji 👍🏽 mixa😀b😀c",0],"error":"open emoji 👍🏽 mixa😀b😀c: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["ab",-1],"error":"open ab: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["line1\nline2src/a/b.ts",0],"error":"open line1\nline2src/a/b.ts: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["ünïcödé",9223372036854775807],"error":"open ünïcödé: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["{name} has {count} items",1],"error":"open {name} has {count} items: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a:b:cns:key.path",7],"error":"open a:b:cns:key.path: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["😀",2],"error":"open 😀: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["trailing.",-2147483648],"error":"open trailing.: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["hello worldtab\tseparated",255],"error":"open hello worldtab\tseparated: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["HELLO",42],"error":"open HELLO: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["",-100],"error":"open : no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["ab",1],"error":"open ab: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["İstanbul",-100],"error":"open İstanbul: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["tab\tseparated",1],"error":"open tab\tseparated: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a..b",2147483647],"error":"open a..b: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["line1\nline2",2147483647],"error":"open line1\nline2: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["straße",0],"error":"open straße: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["﻿bom日本語のテキスト",-100],"error":"open ﻿bom日本語のテキスト: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":[":",-1],"error":"open :: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["😀",42],"error":"open 😀: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["",0],"error":"open : no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["abc",0],"error":"open abc: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["src/a/b.ts",7],"error":"open src/a/b.ts: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["abc",9223372036854775807],"error":"open abc: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["  padded  ",9223372036854775807],"error":"open   padded  : no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["  padded  😀",9223372036854775807],"error":"open   padded  😀: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["日本語のテキスト",-2147483648],"error":"open 日本語のテキスト: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["{name} has {count} items.leading",42],"error":"open {name} has {count} items.leading: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["ünïcödé",-1],"error":"open ünïcödé: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["ns:key.path",0],"error":"open ns:key.path: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a😀b😀c",2147483647],"error":"open a😀b😀c: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["abcHELLO",2],"error":"open abcHELLO: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["😀",-2147483648],"error":"open 😀: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":[".leading",2],"error":"open .leading: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["straße",7],"error":"open straße: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["./x/**/*.json",-100],"error":"open ./x/**/*.json: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a.b.c",255],"error":"open a.b.c: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["İstanbul",0],"error":"open İstanbul: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":[".leading",-2147483648],"error":"open .leading: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a.b.c",-1],"error":"open a.b.c: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["é",0],"error":"open é: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a😀b😀c",42],"error":"open a😀b😀c: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a",42],"error":"open a: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["Hello World",-100],"error":"open Hello World: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["😀",-100],"error":"open 😀: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["src/a/b.ts",-1],"error":"open src/a/b.ts: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["hello world",-100],"error":"open hello world: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["key_name-1",9223372036854775807],"error":"open key_name-1: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["line1\nline2",-100],"error":"open line1\nline2: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["line1\nline2a😀b😀c",2147483647],"error":"open line1\nline2a😀b😀c: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a.b.c",0],"error":"open a.b.c: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["emoji 👍🏽 mixa.b.c",2],"error":"open emoji 👍🏽 mixa.b.c: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["İstanbul",1],"error":"open İstanbul: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["",255],"error":"open : no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["ns:key.path",2147483647],"error":"open ns:key.path: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["éa..b",100],"error":"open éa..b: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a..b",2],"error":"open a..b: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["src/a/b.ts",9223372036854775807],"error":"open src/a/b.ts: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["﻿bom",-100],"error":"open ﻿bom: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["hello world",2],"error":"open hello world: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["Hello World",-2147483648],"error":"open Hello World: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["日本語のテキスト",0],"error":"open 日本語のテキスト: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["src/a/b.ts:",7],"error":"open src/a/b.ts:: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["Hello Worldsrc/a/b.ts",0],"error":"open Hello Worldsrc/a/b.ts: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":[":",7],"error":"open :: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["é",2],"error":"open é: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":[".leading",7],"error":"open .leading: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["src/a/b.ts.leading",-2147483648],"error":"open src/a/b.ts.leading: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["hello worldünïcödé",1],"error":"open hello worldünïcödé: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["HELLO",-1],"error":"open HELLO: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["tab\tseparated",2],"error":"open tab\tseparated: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a.b.c",7],"error":"open a.b.c: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["key_name-1  padded  ",100],"error":"open key_name-1  padded  : no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["key_name-1",255],"error":"open key_name-1: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["Hello World",1],"error":"open Hello World: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["src/a/b.ts日本語のテキスト",2147483647],"error":"open src/a/b.ts日本語のテキスト: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["ΣΊΣΥΦΟΣ",-1],"error":"open ΣΊΣΥΦΟΣ: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a😀b😀chello world",255],"error":"open a😀b😀chello world: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a..b",-100],"error":"open a..b: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["ab",100],"error":"open ab: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["hello",0],"error":"open hello: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a.b.c",2],"error":"open a.b.c: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a..b",9223372036854775807],"error":"open a..b: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["aba😀b😀c",7],"error":"open aba😀b😀c: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["",100],"error":"open : no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["",2147483647],"error":"open : no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["line1\nline2",2],"error":"open line1\nline2: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a",0],"error":"open a: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["ΣΊΣΥΦΟΣa..b",-1],"error":"open ΣΊΣΥΦΟΣa..b: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["emoji 👍🏽 mix",9223372036854775807],"error":"open emoji 👍🏽 mix: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a",100],"error":"open a: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["key_name-1",-2147483648],"error":"open key_name-1: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["ΣΊΣΥΦΟΣ.leading",255],"error":"open ΣΊΣΥΦΟΣ.leading: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["  padded  ",2147483647],"error":"open   padded  : no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["hello",9223372036854775807],"error":"open hello: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["trailing.",2],"error":"open trailing.: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["﻿bom",9223372036854775807],"error":"open ﻿bom: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["straße",9223372036854775807],"error":"open straße: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["straße",-100],"error":"open straße: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["line1\nline2",-2147483648],"error":"open line1\nline2: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["./x/**/*.json",-1],"error":"open ./x/**/*.json: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":[":",9223372036854775807],"error":"open :: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["key_name-1",2147483647],"error":"open key_name-1: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a😀b😀cemoji 👍🏽 mix",2147483647],"error":"open a😀b😀cemoji 👍🏽 mix: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["日本語のテキストa",-2147483648],"error":"open 日本語のテキストa: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["İstanbul",7],"error":"open İstanbul: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["abc",-1],"error":"open abc: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["ΣΊΣΥΦΟΣ",42],"error":"open ΣΊΣΥΦΟΣ: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["ΣΊΣΥΦΟΣ",7],"error":"open ΣΊΣΥΦΟΣ: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["😀",7],"error":"open 😀: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["trailing.",0],"error":"open trailing.: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["hello world",100],"error":"open hello world: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["éé",255],"error":"open éé: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["./x/**/*.json",1],"error":"open ./x/**/*.json: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["ΣΊΣΥΦΟΣ",-2147483648],"error":"open ΣΊΣΥΦΟΣ: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["日本語のテキスト",255],"error":"open 日本語のテキスト: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a😀b😀c",2],"error":"open a😀b😀c: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["{name} has {count} itemsΣΊΣΥΦΟΣ",255],"error":"open {name} has {count} itemsΣΊΣΥΦΟΣ: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["héllo wörld",0],"error":"open héllo wörld: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["👍🏽 thumbs",0],"error":"open 👍🏽 thumbs: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["日本語",0],"error":"open 日本語: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["ılık ırmak",0],"error":"open ılık ırmak: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["👨‍👩‍👧 family",0],"error":"open 👨‍👩‍👧 family: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a b",0],"error":"open a b: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["ΣΊΣΥΦΟΣ",0],"error":"open ΣΊΣΥΦΟΣ: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a😀b",0],"error":"open a😀b: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["﻿bom",0],"error":"open ﻿bom: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a²b x½ y①",0],"error":"open a²b x½ y①: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["aⅠb Ⅻ",0],"error":"open aⅠb Ⅻ: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a𐐀b 𝐀bc",0],"error":"open a𐐀b 𝐀bc: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["कि ٣٤",0],"error":"open कि ٣٤: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a:b:c",-7],"error":"open a:b:c: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a:b:c",-1],"error":"open a:b:c: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a:b:c",2147483648],"error":"open a:b:c: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a:b:c",-2147483649],"error":"open a:b:c: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a:b:c",9007199254740993],"error":"open a:b:c: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a:b:c",9223372036854775807],"error":"open a:b:c: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["a:b:c",-9223372036854775808],"error":"open a:b:c: no such file or directory","fn":"ReadStringFileLimited","post":true}
+{"args":["asrc/a/b.ts"],"fn":"FileExists","ok":false,"post":true}
+{"args":["ünïcödé"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a..b  padded  "],"fn":"FileExists","ok":false,"post":true}
+{"args":["HELLO"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a😀b😀c"],"fn":"FileExists","ok":false,"post":true}
+{"args":["ns:key.path日本語のテキスト"],"fn":"FileExists","ok":false,"post":true}
+{"args":["trailing.﻿bom"],"fn":"FileExists","ok":false,"post":true}
+{"args":["abca..b"],"fn":"FileExists","ok":false,"post":true}
+{"args":[".leadinga😀b😀c"],"fn":"FileExists","ok":false,"post":true}
+{"args":["HELLOa"],"fn":"FileExists","ok":false,"post":true}
+{"args":[".leading"],"fn":"FileExists","ok":false,"post":true}
+{"args":["  padded  "],"fn":"FileExists","ok":false,"post":true}
+{"args":["日本語のテキスト"],"fn":"FileExists","ok":false,"post":true}
+{"args":["line1\nline2"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a:"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a:b:c"],"fn":"FileExists","ok":false,"post":true}
+{"args":["abc"],"fn":"FileExists","ok":false,"post":true}
+{"args":["😀"],"fn":"FileExists","ok":false,"post":true}
+{"args":["﻿bom"],"fn":"FileExists","ok":false,"post":true}
+{"args":["{name} has {count} items"],"fn":"FileExists","ok":false,"post":true}
+{"args":["key_name-1"],"fn":"FileExists","ok":false,"post":true}
+{"args":[":"],"fn":"FileExists","ok":false,"post":true}
+{"args":["ns:key.path"],"fn":"FileExists","ok":false,"post":true}
+{"args":[""],"fn":"FileExists","ok":false,"post":true}
+{"args":["İstanbulstraße"],"fn":"FileExists","ok":false,"post":true}
+{"args":["emoji 👍🏽 mix"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a😀b😀cé"],"fn":"FileExists","ok":false,"post":true}
+{"args":["HELLOa.b.c"],"fn":"FileExists","ok":false,"post":true}
+{"args":["./x/**/*.json"],"fn":"FileExists","ok":false,"post":true}
+{"args":["  padded  straße"],"fn":"FileExists","ok":false,"post":true}
+{"args":["straßeabc"],"fn":"FileExists","ok":false,"post":true}
+{"args":["é"],"fn":"FileExists","ok":false,"post":true}
+{"args":["line1\nline2:"],"fn":"FileExists","ok":false,"post":true}
+{"args":["ΣΊΣΥΦΟΣ"],"fn":"FileExists","ok":false,"post":true}
+{"args":["straße"],"fn":"FileExists","ok":false,"post":true}
+{"args":["Hello World"],"fn":"FileExists","ok":false,"post":true}
+{"args":[".leadinga:b:c"],"fn":"FileExists","ok":false,"post":true}
+{"args":["HELLOab"],"fn":"FileExists","ok":false,"post":true}
+{"args":["src/a/b.ts"],"fn":"FileExists","ok":false,"post":true}
+{"args":["ahello"],"fn":"FileExists","ok":false,"post":true}
+{"args":["trailing."],"fn":"FileExists","ok":false,"post":true}
+{"args":["a..bab"],"fn":"FileExists","ok":false,"post":true}
+{"args":["HELLOns:key.path"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a..bé"],"fn":"FileExists","ok":false,"post":true}
+{"args":["emoji 👍🏽 mixİstanbul"],"fn":"FileExists","ok":false,"post":true}
+{"args":["hello"],"fn":"FileExists","ok":false,"post":true}
+{"args":["ab"],"fn":"FileExists","ok":false,"post":true}
+{"args":["HELLOHELLO"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a.b.c"],"fn":"FileExists","ok":false,"post":true}
+{"args":["ns:key.pathab"],"fn":"FileExists","ok":false,"post":true}
+{"args":["helloa:b:c"],"fn":"FileExists","ok":false,"post":true}
+{"args":["İstanbul"],"fn":"FileExists","ok":false,"post":true}
+{"args":["tab\tseparatedΣΊΣΥΦΟΣ"],"fn":"FileExists","ok":false,"post":true}
+{"args":["key_name-1abc"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a😀b😀ckey_name-1"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a..b"],"fn":"FileExists","ok":false,"post":true}
+{"args":["hello world"],"fn":"FileExists","ok":false,"post":true}
+{"args":["trailing.emoji 👍🏽 mix"],"fn":"FileExists","ok":false,"post":true}
+{"args":["./x/**/*.jsonline1\nline2"],"fn":"FileExists","ok":false,"post":true}
+{"args":["ΣΊΣΥΦΟΣsrc/a/b.ts"],"fn":"FileExists","ok":false,"post":true}
+{"args":["HELLOa:b:c"],"fn":"FileExists","ok":false,"post":true}
+{"args":["{name} has {count} itemsa😀b😀c"],"fn":"FileExists","ok":false,"post":true}
+{"args":["éİstanbul"],"fn":"FileExists","ok":false,"post":true}
+{"args":["tab\tseparated日本語のテキスト"],"fn":"FileExists","ok":false,"post":true}
+{"args":["  padded  a.b.c"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a.b.cİstanbul"],"fn":"FileExists","ok":false,"post":true}
+{"args":["İstanbula.b.c"],"fn":"FileExists","ok":false,"post":true}
+{"args":[":line1\nline2"],"fn":"FileExists","ok":false,"post":true}
+{"args":["ünïcödétab\tseparated"],"fn":"FileExists","ok":false,"post":true}
+{"args":["tab\tseparatedkey_name-1"],"fn":"FileExists","ok":false,"post":true}
+{"args":["Hello Worldtrailing."],"fn":"FileExists","ok":false,"post":true}
+{"args":["src/a/b.tshello world"],"fn":"FileExists","ok":false,"post":true}
+{"args":["tab\tseparated"],"fn":"FileExists","ok":false,"post":true}
+{"args":["abHELLO"],"fn":"FileExists","ok":false,"post":true}
+{"args":["hello worldline1\nline2"],"fn":"FileExists","ok":false,"post":true}
+{"args":[":a😀b😀c"],"fn":"FileExists","ok":false,"post":true}
+{"args":["abc./x/**/*.json"],"fn":"FileExists","ok":false,"post":true}
+{"args":["{name} has {count} items.leading"],"fn":"FileExists","ok":false,"post":true}
+{"args":["﻿bomtrailing."],"fn":"FileExists","ok":false,"post":true}
+{"args":["éemoji 👍🏽 mix"],"fn":"FileExists","ok":false,"post":true}
+{"args":["{name} has {count} itemsabc"],"fn":"FileExists","ok":false,"post":true}
+{"args":["abctrailing."],"fn":"FileExists","ok":false,"post":true}
+{"args":["emoji 👍🏽 mixkey_name-1"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a..bHELLO"],"fn":"FileExists","ok":false,"post":true}
+{"args":["﻿bom:"],"fn":"FileExists","ok":false,"post":true}
+{"args":["./x/**/*.jsonstraße"],"fn":"FileExists","ok":false,"post":true}
+{"args":["helloab"],"fn":"FileExists","ok":false,"post":true}
+{"args":[".leadingkey_name-1"],"fn":"FileExists","ok":false,"post":true}
+{"args":["Hello Worldünïcödé"],"fn":"FileExists","ok":false,"post":true}
+{"args":["ésrc/a/b.ts"],"fn":"FileExists","ok":false,"post":true}
+{"args":["trailing.:"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a:b:ctrailing."],"fn":"FileExists","ok":false,"post":true}
+{"args":["tab\tseparatedünïcödé"],"fn":"FileExists","ok":false,"post":true}
+{"args":["😀trailing."],"fn":"FileExists","ok":false,"post":true}
+{"args":["ünïcödéa:b:c"],"fn":"FileExists","ok":false,"post":true}
+{"args":["ünïcödéab"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a.b.ca:b:c"],"fn":"FileExists","ok":false,"post":true}
+{"args":["ΣΊΣΥΦΟΣ:"],"fn":"FileExists","ok":false,"post":true}
+{"args":["ünïcödéHELLO"],"fn":"FileExists","ok":false,"post":true}
+{"args":["tab\tseparatedİstanbul"],"fn":"FileExists","ok":false,"post":true}
+{"args":["tab\tseparated﻿bom"],"fn":"FileExists","ok":false,"post":true}
+{"args":["  padded  key_name-1"],"fn":"FileExists","ok":false,"post":true}
+{"args":["Hello WorldΣΊΣΥΦΟΣ"],"fn":"FileExists","ok":false,"post":true}
+{"args":["./x/**/*.jsonemoji 👍🏽 mix"],"fn":"FileExists","ok":false,"post":true}
+{"args":["line1\nline2Hello World"],"fn":"FileExists","ok":false,"post":true}
+{"args":["./x/**/*.json日本語のテキスト"],"fn":"FileExists","ok":false,"post":true}
+{"args":["HELLO日本語のテキスト"],"fn":"FileExists","ok":false,"post":true}
+{"args":["aa.b.c"],"fn":"FileExists","ok":false,"post":true}
+{"args":["ünïcödéİstanbul"],"fn":"FileExists","ok":false,"post":true}
+{"args":["abstraße"],"fn":"FileExists","ok":false,"post":true}
+{"args":["İstanbul﻿bom"],"fn":"FileExists","ok":false,"post":true}
+{"args":["straßeİstanbul"],"fn":"FileExists","ok":false,"post":true}
+{"args":["abcstraße"],"fn":"FileExists","ok":false,"post":true}
+{"args":["hello worlda:b:c"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a:b:cstraße"],"fn":"FileExists","ok":false,"post":true}
+{"args":["helloHELLO"],"fn":"FileExists","ok":false,"post":true}
+{"args":["  padded  ./x/**/*.json"],"fn":"FileExists","ok":false,"post":true}
+{"args":["aba.b.c"],"fn":"FileExists","ok":false,"post":true}
+{"args":["ünïcödéhello world"],"fn":"FileExists","ok":false,"post":true}
+{"args":["straße./x/**/*.json"],"fn":"FileExists","ok":false,"post":true}
+{"args":["hello worldhello"],"fn":"FileExists","ok":false,"post":true}
+{"args":["abca"],"fn":"FileExists","ok":false,"post":true}
+{"args":["abcline1\nline2"],"fn":"FileExists","ok":false,"post":true}
+{"args":["éa:b:c"],"fn":"FileExists","ok":false,"post":true}
+{"args":["line1\nline2İstanbul"],"fn":"FileExists","ok":false,"post":true}
+{"args":["atab\tseparated"],"fn":"FileExists","ok":false,"post":true}
+{"args":["tab\tseparatedline1\nline2"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a:b:cΣΊΣΥΦΟΣ"],"fn":"FileExists","ok":false,"post":true}
+{"args":["😀a😀b😀c"],"fn":"FileExists","ok":false,"post":true}
+{"args":["😀emoji 👍🏽 mix"],"fn":"FileExists","ok":false,"post":true}
+{"args":[":emoji 👍🏽 mix"],"fn":"FileExists","ok":false,"post":true}
+{"args":["./x/**/*.json./x/**/*.json"],"fn":"FileExists","ok":false,"post":true}
+{"args":["ns:key.path./x/**/*.json"],"fn":"FileExists","ok":false,"post":true}
+{"args":["ünïcödéHello World"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a😀b😀ca😀b😀c"],"fn":"FileExists","ok":false,"post":true}
+{"args":["line1\nline2emoji 👍🏽 mix"],"fn":"FileExists","ok":false,"post":true}
+{"args":[":tab\tseparated"],"fn":"FileExists","ok":false,"post":true}
+{"args":["trailing..leading"],"fn":"FileExists","ok":false,"post":true}
+{"args":["key_name-1😀"],"fn":"FileExists","ok":false,"post":true}
+{"args":["Hello Worldstraße"],"fn":"FileExists","ok":false,"post":true}
+{"args":["İstanbul日本語のテキスト"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a:b:ca:b:c"],"fn":"FileExists","ok":false,"post":true}
+{"args":["😀日本語のテキスト"],"fn":"FileExists","ok":false,"post":true}
+{"args":[":ünïcödé"],"fn":"FileExists","ok":false,"post":true}
+{"args":["ab日本語のテキスト"],"fn":"FileExists","ok":false,"post":true}
+{"args":["  padded  :"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a:b:c😀"],"fn":"FileExists","ok":false,"post":true}
+{"args":["line1\nline2{name} has {count} items"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a..bhello world"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a😀"],"fn":"FileExists","ok":false,"post":true}
+{"args":["hello😀"],"fn":"FileExists","ok":false,"post":true}
+{"args":["straßeünïcödé"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a😀b😀ca.b.c"],"fn":"FileExists","ok":false,"post":true}
+{"args":["日本語のテキストHello World"],"fn":"FileExists","ok":false,"post":true}
+{"args":[":hello world"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a.b.ca😀b😀c"],"fn":"FileExists","ok":false,"post":true}
+{"args":[".leadingabc"],"fn":"FileExists","ok":false,"post":true}
+{"args":["tab\tseparatedtrailing."],"fn":"FileExists","ok":false,"post":true}
+{"args":["ΣΊΣΥΦΟΣtab\tseparated"],"fn":"FileExists","ok":false,"post":true}
+{"args":["  padded  line1\nline2"],"fn":"FileExists","ok":false,"post":true}
+{"args":["ΣΊΣΥΦΟΣa..b"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a..bhello"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a.b.c{name} has {count} items"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a日本語のテキスト"],"fn":"FileExists","ok":false,"post":true}
+{"args":["😀hello"],"fn":"FileExists","ok":false,"post":true}
+{"args":["日本語のテキストa..b"],"fn":"FileExists","ok":false,"post":true}
+{"args":["key_name-1{name} has {count} items"],"fn":"FileExists","ok":false,"post":true}
+{"args":["ns:key.pathΣΊΣΥΦΟΣ"],"fn":"FileExists","ok":false,"post":true}
+{"args":["straßea😀b😀c"],"fn":"FileExists","ok":false,"post":true}
+{"args":["﻿bomHELLO"],"fn":"FileExists","ok":false,"post":true}
+{"args":["line1\nline2straße"],"fn":"FileExists","ok":false,"post":true}
+{"args":["tab\tseparateda:b:c"],"fn":"FileExists","ok":false,"post":true}
+{"args":["abcé"],"fn":"FileExists","ok":false,"post":true}
+{"args":["İstanbulabc"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a.b.cabc"],"fn":"FileExists","ok":false,"post":true}
+{"args":["helloa..b"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a..b.leading"],"fn":"FileExists","ok":false,"post":true}
+{"args":["straße﻿bom"],"fn":"FileExists","ok":false,"post":true}
+{"args":["emoji 👍🏽 mixtab\tseparated"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a😀b😀c:"],"fn":"FileExists","ok":false,"post":true}
+{"args":[".leadingΣΊΣΥΦΟΣ"],"fn":"FileExists","ok":false,"post":true}
+{"args":["key_name-1key_name-1"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a..bstraße"],"fn":"FileExists","ok":false,"post":true}
+{"args":["hello world  padded  "],"fn":"FileExists","ok":false,"post":true}
+{"args":["src/a/b.tsstraße"],"fn":"FileExists","ok":false,"post":true}
+{"args":["éhello"],"fn":"FileExists","ok":false,"post":true}
+{"args":["😀é"],"fn":"FileExists","ok":false,"post":true}
+{"args":["src/a/b.tsa"],"fn":"FileExists","ok":false,"post":true}
+{"args":["  padded  é"],"fn":"FileExists","ok":false,"post":true}
+{"args":["trailing.İstanbul"],"fn":"FileExists","ok":false,"post":true}
+{"args":["abca.b.c"],"fn":"FileExists","ok":false,"post":true}
+{"args":["src/a/b.tsΣΊΣΥΦΟΣ"],"fn":"FileExists","ok":false,"post":true}
+{"args":["﻿bom./x/**/*.json"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a😀b😀ca..b"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a😀b😀ctab\tseparated"],"fn":"FileExists","ok":false,"post":true}
+{"args":["éabc"],"fn":"FileExists","ok":false,"post":true}
+{"args":["😀:"],"fn":"FileExists","ok":false,"post":true}
+{"args":["emoji 👍🏽 mixstraße"],"fn":"FileExists","ok":false,"post":true}
+{"args":["./x/**/*.jsonHELLO"],"fn":"FileExists","ok":false,"post":true}
+{"args":["héllo wörld"],"fn":"FileExists","ok":false,"post":true}
+{"args":["👍🏽 thumbs"],"fn":"FileExists","ok":false,"post":true}
+{"args":["日本語"],"fn":"FileExists","ok":false,"post":true}
+{"args":["ılık ırmak"],"fn":"FileExists","ok":false,"post":true}
+{"args":["👨‍👩‍👧 family"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a b"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a😀b"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a²b x½ y①"],"fn":"FileExists","ok":false,"post":true}
+{"args":["aⅠb Ⅻ"],"fn":"FileExists","ok":false,"post":true}
+{"args":["a𐐀b 𝐀bc"],"fn":"FileExists","ok":false,"post":true}
+{"args":["कि ٣٤"],"fn":"FileExists","ok":false,"post":true}
+{"args":["  padded  "],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":[":"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["line1\nline2"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["日本語のテキスト"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["Hello World"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["abc"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["a..b"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["😀"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["a:b:c"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["src/a/b.ts"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["é﻿bom"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":[""],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":[".leadingline1\nline2"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["ns:key.path"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["ΣΊΣΥΦΟΣ"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["é"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["straße"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["trailing.{name} has {count} items"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["hello world"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["src/a/b.tsstraße"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["﻿bom"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["a"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["İstanbul"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["emoji 👍🏽 mix"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["src/a/b.tsa"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["hello"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["key_name-1"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["./x/**/*.json"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["a.b.c"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["ünïcödé"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["tab\tseparated"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["a😀b😀c"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["{name} has {count} items"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["﻿bomé"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["ab"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["ünïcödéHello World"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["éstraße"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["astraße"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["İstanbulstraße"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":[".leading"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["HELLO"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["src/a/b.tshello world"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["trailing."],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["﻿bomHello World"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["İstanbulhello world"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["a😀b😀ca"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["a..bab"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["{name} has {count} itemsline1\nline2"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":[".leadingΣΊΣΥΦΟΣ"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["src/a/b.ts  padded  "],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["ünïcödéabc"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["a:b:ca"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["ΣΊΣΥΦΟΣstraße"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":[".leadingsrc/a/b.ts"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["{name} has {count} itemstab\tseparated"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["😀ΣΊΣΥΦΟΣ"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["a..ba😀b😀c"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["a..b日本語のテキスト"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["src/a/b.ts./x/**/*.json"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["İstanbulHELLO"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["trailing.hello world"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["a.b.ca.b.c"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["  padded  src/a/b.ts"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["ab{name} has {count} items"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["key_name-1ns:key.path"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["a.b.ca"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["trailing.a:b:c"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["helloline1\nline2"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["line1\nline2ΣΊΣΥΦΟΣ"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":[":  padded  "],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["İstanbulünïcödé"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["  padded  abc"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["a.b.ca😀b😀c"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["😀ns:key.path"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["line1\nline2a😀b😀c"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["a😀b😀cHELLO"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["ünïcödésrc/a/b.ts"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["hello worldkey_name-1"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":[".leadinga:b:c"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["abHELLO"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":[".leading日本語のテキスト"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["tab\tseparated😀"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["ünïcödéa.b.c"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["{name} has {count} itemskey_name-1"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["ns:key.path😀"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["straßea.b.c"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["éemoji 👍🏽 mix"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["trailing.a😀b😀c"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["  padded  ab"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["a.b.c:"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["a..ba:b:c"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["abcünïcödé"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["HELLOa.b.c"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["key_name-1ünïcödé"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["key_name-1straße"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["abab"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["😀a😀b😀c"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["HELLO{name} has {count} items"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["  padded  {name} has {count} items"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["﻿bom😀"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["abcİstanbul"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["ns:key.pathsrc/a/b.ts"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["ünïcödé😀"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["helloΣΊΣΥΦΟΣ"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["ns:key.path.leading"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":[".leadingHello World"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["ns:key.pathünïcödé"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["éhello world"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["straßeİstanbul"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["emoji 👍🏽 mixa..b"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["line1\nline2﻿bom"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["HELLOstraße"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["😀Hello World"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["straßeab"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["key_name-1:"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["éHELLO"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["tab\tseparatedsrc/a/b.ts"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["src/a/b.tsa:b:c"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["﻿bomΣΊΣΥΦΟΣ"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["日本語のテキスト日本語のテキスト"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["aa.b.c"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["﻿bomHELLO"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["emoji 👍🏽 mixHELLO"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["key_name-1tab\tseparated"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["a:b:ckey_name-1"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["HELLOab"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["HELLOHELLO"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["a:b:cHELLO"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["aa"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":[":.leading"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["é./x/**/*.json"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["日本語のテキストHELLO"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["hello😀"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["a..bİstanbul"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["ünïcödéhello world"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":[".leadingé"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["Hello Worlda..b"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["ΣΊΣΥΦΟΣtab\tseparated"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["﻿bom:"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["emoji 👍🏽 mixabc"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":[".leadinghello"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["key_name-1./x/**/*.json"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["日本語のテキストabc"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["src/a/b.tsline1\nline2"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["ns:key.pathkey_name-1"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["a.b.ca:b:c"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["日本語のテキストé"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["ns:key.pathtrailing."],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["a.b.cstraße"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["ünïcödé{name} has {count} items"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["key_name-1abc"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["trailing.key_name-1"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["ünïcödéa..b"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["ünïcödékey_name-1"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["a..b  padded  "],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["hellostraße"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["ahello"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["straßekey_name-1"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["a  padded  "],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["straßea..b"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["{name} has {count} items😀"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["./x/**/*.jsonünïcödé"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["./x/**/*.json:"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":[".leading{name} has {count} items"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["emoji 👍🏽 mixtab\tseparated"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["trailing..leading"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":[":./x/**/*.json"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["ΣΊΣΥΦΟΣab"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["İstanbul  padded  "],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["./x/**/*.json.leading"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["aabc"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["HELLOa😀b😀c"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["İstanbul:"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["HELLO./x/**/*.json"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["İstanbulns:key.path"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["tab\tseparated  padded  "],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["😀  padded  "],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":[":İstanbul"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["HELLOkey_name-1"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["ünïcödéemoji 👍🏽 mix"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["a😀b😀ca.b.c"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["ünïcödéHELLO"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["hello worldHello World"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["ns:key.patha.b.c"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["./x/**/*.jsonemoji 👍🏽 mix"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["key_name-1a:b:c"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["😀HELLO"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["Hello Worldé"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["İstanbulab"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["straße:"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["./x/**/*.jsonkey_name-1"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["a..bé"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":[":hello world"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["ns:key.patha😀b😀c"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["  padded  hello"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":[":src/a/b.ts"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["{name} has {count} itemsé"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["😀İstanbul"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":[".leadingns:key.path"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["emoji 👍🏽 mixa"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["héllo wörld"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["👍🏽 thumbs"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["日本語"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["ılık ırmak"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["👨‍👩‍👧 family"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["a b"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["a😀b"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["a²b x½ y①"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["aⅠb Ⅻ"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["a𐐀b 𝐀bc"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["कि ٣٤"],"fn":"ReadUintFile","ok":[0,false],"post":true}
+{"args":["ünïcödéa:b:c"],"error":"exec: \"ünïcödéa:b:c\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["a😀b😀c"],"error":"exec: \"a😀b😀c\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":[":a😀b😀c"],"error":"exec: \":a😀b😀c\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["straßehello"],"error":"exec: \"straßehello\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["﻿bomline1\nline2"],"error":"exec: \"\\ufeffbomline1\\nline2\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["a.b.c"],"error":"exec: \"a.b.c\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["Hello World"],"error":"exec: \"Hello World\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["é"],"error":"exec: \"é\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["日本語のテキストa😀b😀c"],"error":"exec: \"日本語のテキストa😀b😀c\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["tab\tseparated"],"error":"exec: \"tab\\tseparated\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":[":"],"error":"exec: \":\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["İstanbul"],"error":"exec: \"İstanbul\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["emoji 👍🏽 mix"],"error":"exec: \"emoji 👍🏽 mix\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["ΣΊΣΥΦΟΣ"],"error":"exec: \"ΣΊΣΥΦΟΣ\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["😀"],"error":"exec: \"😀\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["😀trailing."],"error":"exec: \"😀trailing.\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["ns:key.path"],"error":"exec: \"ns:key.path\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["emoji 👍🏽 mixsrc/a/b.ts"],"error":"exec: \"emoji 👍🏽 mixsrc/a/b.ts\": stat emoji 👍🏽 mixsrc/a/b.ts: no such file or directory","fn":"LookPathHomebrew","post":true}
+{"args":["😀😀"],"error":"exec: \"😀😀\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["line1\nline2İstanbul"],"error":"exec: \"line1\\nline2İstanbul\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":[".leading.leading"],"error":"exec: \".leading.leading\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["ünïcödéa😀b😀c"],"error":"exec: \"ünïcödéa😀b😀c\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["./x/**/*.jsona:b:c"],"error":"exec: \"./x/**/*.jsona:b:c\": stat ./x/**/*.jsona:b:c: no such file or directory","fn":"LookPathHomebrew","post":true}
+{"args":["  padded  "],"error":"exec: \"  padded  \": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["HELLO"],"error":"exec: \"HELLO\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["ünïcödéhello"],"error":"exec: \"ünïcödéhello\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["ünïcödé"],"error":"exec: \"ünïcödé\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["hello"],"error":"exec: \"hello\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["hello worlda😀b😀c"],"error":"exec: \"hello worlda😀b😀c\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["straße"],"error":"exec: \"straße\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["key_name-1"],"error":"exec: \"key_name-1\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":[".leading"],"error":"exec: \".leading\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["a"],"error":"exec: \"a\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["Hello Worldemoji 👍🏽 mix"],"error":"exec: \"Hello Worldemoji 👍🏽 mix\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":[""],"fn":"LookPathHomebrew","ok":"/opt/homebrew/bin","post":true}
+{"args":["line1\nline2"],"error":"exec: \"line1\\nline2\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["abc"],"error":"exec: \"abc\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["﻿bom"],"error":"exec: \"\\ufeffbom\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["ünïcödé.leading"],"error":"exec: \"ünïcödé.leading\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["key_name-1日本語のテキスト"],"error":"exec: \"key_name-1日本語のテキスト\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["src/a/b.ts"],"error":"exec: \"src/a/b.ts\": stat src/a/b.ts: no such file or directory","fn":"LookPathHomebrew","post":true}
+{"args":["a..b﻿bom"],"error":"exec: \"a..b\\ufeffbom\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["a..b"],"error":"exec: \"a..b\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["hello.leading"],"error":"exec: \"hello.leading\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["HELLOΣΊΣΥΦΟΣ"],"error":"exec: \"HELLOΣΊΣΥΦΟΣ\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["éabc"],"error":"exec: \"éabc\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["{name} has {count} items"],"error":"exec: \"{name} has {count} items\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["日本語のテキスト"],"error":"exec: \"日本語のテキスト\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["éns:key.path"],"error":"exec: \"éns:key.path\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["./x/**/*.json"],"error":"exec: \"./x/**/*.json\": stat ./x/**/*.json: no such file or directory","fn":"LookPathHomebrew","post":true}
+{"args":["a:b:c"],"error":"exec: \"a:b:c\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["abc./x/**/*.json"],"error":"exec: \"abc./x/**/*.json\": stat abc./x/**/*.json: no such file or directory","fn":"LookPathHomebrew","post":true}
+{"args":["hellohello"],"error":"exec: \"hellohello\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["line1\nline2  padded  "],"error":"exec: \"line1\\nline2  padded  \": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["a😀b😀ctab\tseparated"],"error":"exec: \"a😀b😀ctab\\tseparated\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["a:"],"error":"exec: \"a:\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["straße日本語のテキスト"],"error":"exec: \"straße日本語のテキスト\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["hello world"],"error":"exec: \"hello world\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["ns:key.pathns:key.path"],"error":"exec: \"ns:key.pathns:key.path\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["trailing."],"error":"exec: \"trailing.\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["ab"],"fn":"LookPathHomebrew","ok":"/usr/sbin/ab","post":true}
+{"args":["atab\tseparated"],"error":"exec: \"atab\\tseparated\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["日本語のテキストHello World"],"error":"exec: \"日本語のテキストHello World\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["a😀b😀cé"],"error":"exec: \"a😀b😀cé\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["ab.leading"],"error":"exec: \"ab.leading\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["ünïcödé日本語のテキスト"],"error":"exec: \"ünïcödé日本語のテキスト\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["hello world﻿bom"],"error":"exec: \"hello world\\ufeffbom\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["absrc/a/b.ts"],"error":"exec: \"absrc/a/b.ts\": stat absrc/a/b.ts: no such file or directory","fn":"LookPathHomebrew","post":true}
+{"args":["trailing.:"],"error":"exec: \"trailing.:\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["tab\tseparated./x/**/*.json"],"error":"exec: \"tab\\tseparated./x/**/*.json\": stat tab\tseparated./x/**/*.json: no such file or directory","fn":"LookPathHomebrew","post":true}
+{"args":["😀abc"],"error":"exec: \"😀abc\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["a..ba..b"],"error":"exec: \"a..ba..b\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["emoji 👍🏽 mixHELLO"],"error":"exec: \"emoji 👍🏽 mixHELLO\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["a..babc"],"error":"exec: \"a..babc\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["{name} has {count} itemsabc"],"error":"exec: \"{name} has {count} itemsabc\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["日本語のテキストa"],"error":"exec: \"日本語のテキストa\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["ünïcödéab"],"error":"exec: \"ünïcödéab\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["::"],"error":"exec: \"::\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["./x/**/*.jsona😀b😀c"],"error":"exec: \"./x/**/*.jsona😀b😀c\": stat ./x/**/*.jsona😀b😀c: no such file or directory","fn":"LookPathHomebrew","post":true}
+{"args":["😀é"],"error":"exec: \"😀é\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["straßeünïcödé"],"error":"exec: \"straßeünïcödé\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["İstanbulünïcödé"],"error":"exec: \"İstanbulünïcödé\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["éünïcödé"],"error":"exec: \"éünïcödé\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["{name} has {count} items.leading"],"error":"exec: \"{name} has {count} items.leading\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["😀.leading"],"error":"exec: \"😀.leading\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["a😀b😀cİstanbul"],"error":"exec: \"a😀b😀cİstanbul\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["a.b.chello"],"error":"exec: \"a.b.chello\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["line1\nline2straße"],"error":"exec: \"line1\\nline2straße\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["trailing.  padded  "],"error":"exec: \"trailing.  padded  \": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["日本語のテキスト{name} has {count} items"],"error":"exec: \"日本語のテキスト{name} has {count} items\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["line1\nline2abc"],"error":"exec: \"line1\\nline2abc\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["aa😀b😀c"],"error":"exec: \"aa😀b😀c\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["src/a/b.ts:"],"error":"exec: \"src/a/b.ts:\": stat src/a/b.ts:: no such file or directory","fn":"LookPathHomebrew","post":true}
+{"args":["hello{name} has {count} items"],"error":"exec: \"hello{name} has {count} items\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["HELLOİstanbul"],"error":"exec: \"HELLOİstanbul\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":[".leadingΣΊΣΥΦΟΣ"],"error":"exec: \".leadingΣΊΣΥΦΟΣ\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["日本語のテキストa..b"],"error":"exec: \"日本語のテキストa..b\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["İstanbul﻿bom"],"error":"exec: \"İstanbul\\ufeffbom\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":[".leading😀"],"error":"exec: \".leading😀\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["key_name-1a"],"error":"exec: \"key_name-1a\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["abc  padded  "],"error":"exec: \"abc  padded  \": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["a:b:csrc/a/b.ts"],"error":"exec: \"a:b:csrc/a/b.ts\": stat a:b:csrc/a/b.ts: no such file or directory","fn":"LookPathHomebrew","post":true}
+{"args":["abline1\nline2"],"error":"exec: \"abline1\\nline2\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["ns:key.path{name} has {count} items"],"error":"exec: \"ns:key.path{name} has {count} items\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["helloΣΊΣΥΦΟΣ"],"error":"exec: \"helloΣΊΣΥΦΟΣ\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["src/a/b.tsstraße"],"error":"exec: \"src/a/b.tsstraße\": stat src/a/b.tsstraße: no such file or directory","fn":"LookPathHomebrew","post":true}
+{"args":["日本語のテキスト:"],"error":"exec: \"日本語のテキスト:\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["hello worldé"],"error":"exec: \"hello worldé\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":[".leadingns:key.path"],"error":"exec: \".leadingns:key.path\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["ns:key.patha.b.c"],"error":"exec: \"ns:key.patha.b.c\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["straßeHello World"],"error":"exec: \"straßeHello World\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["﻿bom😀"],"error":"exec: \"\\ufeffbom😀\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["trailing.key_name-1"],"error":"exec: \"trailing.key_name-1\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["aa:b:c"],"error":"exec: \"aa:b:c\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["tab\tseparated  padded  "],"error":"exec: \"tab\\tseparated  padded  \": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["  padded  a"],"error":"exec: \"  padded  a\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["ns:key.patha..b"],"error":"exec: \"ns:key.patha..b\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["a😀b😀c﻿bom"],"error":"exec: \"a😀b😀c\\ufeffbom\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["a.b.c日本語のテキスト"],"error":"exec: \"a.b.c日本語のテキスト\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["./x/**/*.jsonünïcödé"],"error":"exec: \"./x/**/*.jsonünïcödé\": stat ./x/**/*.jsonünïcödé: no such file or directory","fn":"LookPathHomebrew","post":true}
+{"args":["a.b.cstraße"],"error":"exec: \"a.b.cstraße\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["a:b:cns:key.path"],"error":"exec: \"a:b:cns:key.path\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["İstanbulΣΊΣΥΦΟΣ"],"error":"exec: \"İstanbulΣΊΣΥΦΟΣ\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["line1\nline2HELLO"],"error":"exec: \"line1\\nline2HELLO\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["İstanbul:"],"error":"exec: \"İstanbul:\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["key_name-1a.b.c"],"error":"exec: \"key_name-1a.b.c\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["ns:key.path./x/**/*.json"],"error":"exec: \"ns:key.path./x/**/*.json\": stat ns:key.path./x/**/*.json: no such file or directory","fn":"LookPathHomebrew","post":true}
+{"args":["😀a:b:c"],"error":"exec: \"😀a:b:c\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["key_name-1é"],"error":"exec: \"key_name-1é\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["a.b.cé"],"error":"exec: \"a.b.cé\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["emoji 👍🏽 mixkey_name-1"],"error":"exec: \"emoji 👍🏽 mixkey_name-1\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["{name} has {count} itemssrc/a/b.ts"],"error":"exec: \"{name} has {count} itemssrc/a/b.ts\": stat {name} has {count} itemssrc/a/b.ts: no such file or directory","fn":"LookPathHomebrew","post":true}
+{"args":[".leadinghello world"],"error":"exec: \".leadinghello world\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["日本語のテキスト😀"],"error":"exec: \"日本語のテキスト😀\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["  padded  ﻿bom"],"error":"exec: \"  padded  \\ufeffbom\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["trailing.HELLO"],"error":"exec: \"trailing.HELLO\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["Hello WorldHELLO"],"error":"exec: \"Hello WorldHELLO\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["emoji 👍🏽 mixΣΊΣΥΦΟΣ"],"error":"exec: \"emoji 👍🏽 mixΣΊΣΥΦΟΣ\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["a:b:c./x/**/*.json"],"error":"exec: \"a:b:c./x/**/*.json\": stat a:b:c./x/**/*.json: no such file or directory","fn":"LookPathHomebrew","post":true}
+{"args":["日本語のテキストstraße"],"error":"exec: \"日本語のテキストstraße\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["hello worldab"],"error":"exec: \"hello worldab\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["﻿boma..b"],"error":"exec: \"\\ufeffboma..b\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["abcΣΊΣΥΦΟΣ"],"error":"exec: \"abcΣΊΣΥΦΟΣ\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["line1\nline2a"],"error":"exec: \"line1\\nline2a\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["trailing.a.b.c"],"error":"exec: \"trailing.a.b.c\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["Hello World./x/**/*.json"],"error":"exec: \"Hello World./x/**/*.json\": stat Hello World./x/**/*.json: no such file or directory","fn":"LookPathHomebrew","post":true}
+{"args":["straßea:b:c"],"error":"exec: \"straßea:b:c\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["HELLO:"],"error":"exec: \"HELLO:\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["a  padded  "],"error":"exec: \"a  padded  \": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["﻿bomab"],"error":"exec: \"\\ufeffbomab\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["abca:b:c"],"error":"exec: \"abca:b:c\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["src/a/b.ts﻿bom"],"error":"exec: \"src/a/b.ts\\ufeffbom\": stat src/a/b.ts﻿bom: no such file or directory","fn":"LookPathHomebrew","post":true}
+{"args":["ΣΊΣΥΦΟΣline1\nline2"],"error":"exec: \"ΣΊΣΥΦΟΣline1\\nline2\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["hello world./x/**/*.json"],"error":"exec: \"hello world./x/**/*.json\": stat hello world./x/**/*.json: no such file or directory","fn":"LookPathHomebrew","post":true}
+{"args":["straßehello world"],"error":"exec: \"straßehello world\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["{name} has {count} itemsΣΊΣΥΦΟΣ"],"error":"exec: \"{name} has {count} itemsΣΊΣΥΦΟΣ\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["﻿bomtrailing."],"error":"exec: \"\\ufeffbomtrailing.\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["a😀b😀cns:key.path"],"error":"exec: \"a😀b😀cns:key.path\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["éa"],"error":"exec: \"éa\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["ns:key.path﻿bom"],"error":"exec: \"ns:key.path\\ufeffbom\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["key_name-1abc"],"error":"exec: \"key_name-1abc\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":[":a:b:c"],"error":"exec: \":a:b:c\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["HELLOhello world"],"error":"exec: \"HELLOhello world\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["src/a/b.tshello"],"error":"exec: \"src/a/b.tshello\": stat src/a/b.tshello: no such file or directory","fn":"LookPathHomebrew","post":true}
+{"args":["a:b:cHELLO"],"error":"exec: \"a:b:cHELLO\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["straßetrailing."],"error":"exec: \"straßetrailing.\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":[":.leading"],"error":"exec: \":.leading\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["straßea"],"error":"exec: \"straßea\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["a.b.ca"],"error":"exec: \"a.b.ca\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["a:b:cemoji 👍🏽 mix"],"error":"exec: \"a:b:cemoji 👍🏽 mix\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["ns:key.pathΣΊΣΥΦΟΣ"],"error":"exec: \"ns:key.pathΣΊΣΥΦΟΣ\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["  padded  a😀b😀c"],"error":"exec: \"  padded  a😀b😀c\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["abcHello World"],"error":"exec: \"abcHello World\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["é.leading"],"error":"exec: \"é.leading\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["src/a/b.tssrc/a/b.ts"],"error":"exec: \"src/a/b.tssrc/a/b.ts\": stat src/a/b.tssrc/a/b.ts: no such file or directory","fn":"LookPathHomebrew","post":true}
+{"args":["ünïcödéHELLO"],"error":"exec: \"ünïcödéHELLO\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["emoji 👍🏽 mixabc"],"error":"exec: \"emoji 👍🏽 mixabc\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["tab\tseparatedİstanbul"],"error":"exec: \"tab\\tseparatedİstanbul\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["Hello Worldab"],"error":"exec: \"Hello Worldab\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":[".leadingab"],"error":"exec: \".leadingab\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["emoji 👍🏽 mixHello World"],"error":"exec: \"emoji 👍🏽 mixHello World\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["{name} has {count} itemsİstanbul"],"error":"exec: \"{name} has {count} itemsİstanbul\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["emoji 👍🏽 mixemoji 👍🏽 mix"],"error":"exec: \"emoji 👍🏽 mixemoji 👍🏽 mix\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":[".leadingline1\nline2"],"error":"exec: \".leadingline1\\nline2\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["HELLO./x/**/*.json"],"error":"exec: \"HELLO./x/**/*.json\": stat HELLO./x/**/*.json: no such file or directory","fn":"LookPathHomebrew","post":true}
+{"args":["emoji 👍🏽 mixstraße"],"error":"exec: \"emoji 👍🏽 mixstraße\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["ünïcödékey_name-1"],"error":"exec: \"ünïcödékey_name-1\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["straße﻿bom"],"error":"exec: \"straße\\ufeffbom\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["😀a.b.c"],"error":"exec: \"😀a.b.c\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["İstanbul😀"],"error":"exec: \"İstanbul😀\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["./x/**/*.jsonhello"],"error":"exec: \"./x/**/*.jsonhello\": stat ./x/**/*.jsonhello: no such file or directory","fn":"LookPathHomebrew","post":true}
+{"args":["Hello Worlda..b"],"error":"exec: \"Hello Worlda..b\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["straßeHELLO"],"error":"exec: \"straßeHELLO\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["a.b.cHello World"],"error":"exec: \"a.b.cHello World\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["日本語のテキストab"],"error":"exec: \"日本語のテキストab\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["key_name-1İstanbul"],"error":"exec: \"key_name-1İstanbul\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["ΣΊΣΥΦΟΣa😀b😀c"],"error":"exec: \"ΣΊΣΥΦΟΣa😀b😀c\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["straße😀"],"error":"exec: \"straße😀\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["ns:key.pathİstanbul"],"error":"exec: \"ns:key.pathİstanbul\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["  padded  ns:key.path"],"error":"exec: \"  padded  ns:key.path\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["héllo wörld"],"error":"exec: \"héllo wörld\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["👍🏽 thumbs"],"error":"exec: \"👍🏽 thumbs\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["日本語"],"error":"exec: \"日本語\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["ılık ırmak"],"error":"exec: \"ılık ırmak\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["👨‍👩‍👧 family"],"error":"exec: \"👨\\u200d👩\\u200d👧 family\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["a b"],"error":"exec: \"a\\u00a0b\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["a😀b"],"error":"exec: \"a😀b\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["a²b x½ y①"],"error":"exec: \"a²b x½ y①\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["aⅠb Ⅻ"],"error":"exec: \"aⅠb Ⅻ\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["a𐐀b 𝐀bc"],"error":"exec: \"a𐐀b 𝐀bc\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["कि ٣٤"],"error":"exec: \"कि ٣٤\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true}
+{"args":["/usr/libexec/cups/backend/http"],"error":"exec: \"/usr/libexec/cups/backend/http\": permission denied","fn":"LookPathHomebrew","post":true,"from":{"source":"inputs","file":"rust/agent-utils-rs/followup-inputs.jsonl","line":1}}
+{"args":["/usr/libexec/cups/backend/ipp"],"error":"exec: \"/usr/libexec/cups/backend/ipp\": permission denied","fn":"LookPathHomebrew","post":true,"from":{"source":"inputs","file":"rust/agent-utils-rs/followup-inputs.jsonl","line":2}}
+{"args":["/bin/ls"],"fn":"LookPathHomebrew","ok":"/bin/ls","post":true,"from":{"source":"inputs","file":"rust/agent-utils-rs/followup-inputs.jsonl","line":3}}
+{"args":["/usr/bin/env"],"fn":"LookPathHomebrew","ok":"/usr/bin/env","post":true,"from":{"source":"inputs","file":"rust/agent-utils-rs/followup-inputs.jsonl","line":4}}
+{"args":["/usr/libexec/cups/backend"],"error":"exec: \"/usr/libexec/cups/backend\": is a directory","fn":"LookPathHomebrew","post":true,"from":{"source":"inputs","file":"rust/agent-utils-rs/followup-inputs.jsonl","line":5}}
+{"args":["͸"],"error":"exec: \"\\u0378\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true,"from":{"source":"inputs","file":"rust/agent-utils-rs/followup-inputs.jsonl","line":6}}
+{"args":["a͸b"],"error":"exec: \"a\\u0378b\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true,"from":{"source":"inputs","file":"rust/agent-utils-rs/followup-inputs.jsonl","line":7}}
+{"args":["/͸"],"error":"exec: \"/\\u0378\": stat /͸: no such file or directory","fn":"LookPathHomebrew","post":true,"from":{"source":"inputs","file":"rust/agent-utils-rs/followup-inputs.jsonl","line":8}}
+{"args":["/tmp/͸"],"error":"exec: \"/tmp/\\u0378\": stat /tmp/͸: no such file or directory","fn":"LookPathHomebrew","post":true,"from":{"source":"inputs","file":"rust/agent-utils-rs/followup-inputs.jsonl","line":9}}
+{"args":["΀"],"error":"exec: \"\\u0380\": executable file not found in $PATH","fn":"LookPathHomebrew","post":true,"from":{"source":"inputs","file":"rust/agent-utils-rs/followup-inputs.jsonl","line":10}}
+{"args":[1073741824],"fn":"BytesToGigabytes","ok":1,"post":true,"from":{"file":"utils_test.go","line":67,"source":"tests","test":"TestBytesToGigabytes"}}
+{"args":[536870912],"fn":"BytesToGigabytes","ok":0.5,"post":true,"from":{"file":"utils_test.go","line":67,"source":"tests","test":"TestBytesToGigabytes"}}
+{"args":[0],"fn":"BytesToGigabytes","ok":0,"post":true,"from":{"file":"utils_test.go","line":67,"source":"tests","test":"TestBytesToGigabytes"}}
+{"args":[2147483648],"fn":"BytesToGigabytes","ok":2,"post":true,"from":{"file":"utils_test.go","line":67,"source":"tests","test":"TestBytesToGigabytes"}}
+{"args":[1048576],"fn":"BytesToMegabytes","ok":1,"post":true,"from":{"file":"utils_test.go","line":47,"source":"tests","test":"TestBytesToMegabytes"}}
+{"args":[524288],"fn":"BytesToMegabytes","ok":0.5,"post":true,"from":{"file":"utils_test.go","line":47,"source":"tests","test":"TestBytesToMegabytes"}}
+{"args":[0],"fn":"BytesToMegabytes","ok":0,"post":true,"from":{"file":"utils_test.go","line":47,"source":"tests","test":"TestBytesToMegabytes"}}
+{"args":[1073741824],"fn":"BytesToMegabytes","ok":1024,"post":true,"from":{"file":"utils_test.go","line":47,"source":"tests","test":"TestBytesToMegabytes"}}
+{"args":["/var/folders/yv/wmw_npmn7y5c2lwxjywt_f800000gn/T/TestFileFunctions706383125/001/test.txt"],"fn":"FileExists","ok":false,"post":true,"from":{"file":"utils_test.go","line":79,"source":"tests","test":"TestFileFunctions"}}
+{"args":["/var/folders/yv/wmw_npmn7y5c2lwxjywt_f800000gn/T/TestFileFunctions706383125/001/test.txt"],"fn":"ReadStringFile","ok":"","post":true,"from":{"file":"utils_test.go","line":87,"source":"tests","test":"TestFileFunctions"}}
+{"args":["/var/folders/yv/wmw_npmn7y5c2lwxjywt_f800000gn/T/TestFileFunctions706383125/001/test.txt"],"fn":"ReadStringFileOK","ok":["",false],"post":true,"from":{"file":"utils_test.go","line":82,"source":"tests","test":"TestFileFunctions"}}
+{"args":["/var/folders/yv/wmw_npmn7y5c2lwxjywt_f800000gn/T/TestReadUintFile1097351443/001/uint.txt"],"fn":"ReadStringFileOK","ok":["",false],"post":true,"from":{"file":"utils_test.go","line":111,"source":"tests","test":"TestReadUintFile"}}
+{"args":["/var/folders/yv/wmw_npmn7y5c2lwxjywt_f800000gn/T/TestReadUintFile1097351443/001/invalid.txt"],"fn":"ReadStringFileOK","ok":["",false],"post":true,"from":{"file":"utils_test.go","line":119,"source":"tests","test":"TestReadUintFile"}}
+{"args":["/var/folders/yv/wmw_npmn7y5c2lwxjywt_f800000gn/T/TestReadUintFile1097351443/001/missing.txt"],"fn":"ReadStringFileOK","ok":["",false],"post":true,"from":{"file":"utils_test.go","line":126,"source":"tests","test":"TestReadUintFile"}}
+{"args":["/var/folders/yv/wmw_npmn7y5c2lwxjywt_f800000gn/T/TestReadUintFile1097351443/001/uint.txt"],"fn":"ReadUintFile","ok":[0,false],"post":true,"from":{"file":"utils_test.go","line":111,"source":"tests","test":"TestReadUintFile"}}
+{"args":["/var/folders/yv/wmw_npmn7y5c2lwxjywt_f800000gn/T/TestReadUintFile1097351443/001/invalid.txt"],"fn":"ReadUintFile","ok":[0,false],"post":true,"from":{"file":"utils_test.go","line":119,"source":"tests","test":"TestReadUintFile"}}
+{"args":["/var/folders/yv/wmw_npmn7y5c2lwxjywt_f800000gn/T/TestReadUintFile1097351443/001/missing.txt"],"fn":"ReadUintFile","ok":[0,false],"post":true,"from":{"file":"utils_test.go","line":126,"source":"tests","test":"TestReadUintFile"}}
+{"args":[1.234],"fn":"TwoDecimals","ok":1.23,"post":true,"from":{"file":"utils_test.go","line":27,"source":"tests","test":"TestTwoDecimals"}}
+{"args":[1.235],"fn":"TwoDecimals","ok":1.24,"post":true,"from":{"file":"utils_test.go","line":27,"source":"tests","test":"TestTwoDecimals"}}
+{"args":[1.23],"fn":"TwoDecimals","ok":1.23,"post":true,"from":{"file":"utils_test.go","line":27,"source":"tests","test":"TestTwoDecimals"}}
+{"args":[-1.235],"fn":"TwoDecimals","ok":-1.24,"post":true,"from":{"file":"utils_test.go","line":27,"source":"tests","test":"TestTwoDecimals"}}
+{"args":[0],"fn":"TwoDecimals","ok":0,"post":true,"from":{"file":"utils_test.go","line":27,"source":"tests","test":"TestTwoDecimals"}}
+{"args":[123.456],"fn":"TwoDecimals","ok":123.46,"post":true,"from":{"file":"utils_test.go","line":27,"source":"tests","test":"TestTwoDecimals"}}
+{"args":[1],"fn":"TwoDecimals","ok":1,"post":true,"from":{"file":"utils_test.go","line":47,"source":"tests","test":"TestBytesToMegabytes"}}
+{"args":[0.5],"fn":"TwoDecimals","ok":0.5,"post":true,"from":{"file":"utils_test.go","line":47,"source":"tests","test":"TestBytesToMegabytes"}}
+{"args":[1024],"fn":"TwoDecimals","ok":1024,"post":true,"from":{"file":"utils_test.go","line":47,"source":"tests","test":"TestBytesToMegabytes"}}
+{"args":[2],"fn":"TwoDecimals","ok":2,"post":true,"from":{"file":"utils_test.go","line":67,"source":"tests","test":"TestBytesToGigabytes"}}

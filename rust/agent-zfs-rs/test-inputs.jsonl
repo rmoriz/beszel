@@ -1,0 +1,2 @@
+{"args":[],"fn":"Datasets","from":{"file":"zfs_nonlinux_test.go","line":34,"source":"tests","test":"TestCollectorsUseUtilitiesOnNonLinux"}}
+{"args":[],"fn":"PoolStats","from":{"file":"zfs_nonlinux_test.go","line":31,"source":"tests","test":"TestCollectorsUseUtilitiesOnNonLinux"}}

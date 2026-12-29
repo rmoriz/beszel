@@ -1,0 +1,18 @@
+{"args":[""],"fn":"NormalizeURL","from":{"file":"client_test.go","line":45,"source":"tests","test":"TestNormalizeURL"}}
+{"args":["https://10.0.0.2:8006"],"fn":"NormalizeURL","from":{"file":"client_test.go","line":45,"source":"tests","test":"TestNormalizeURL"}}
+{"args":["https://10.0.0.2:8006/"],"fn":"NormalizeURL","from":{"file":"client_test.go","line":45,"source":"tests","test":"TestNormalizeURL"}}
+{"args":["https://10.0.0.2:8006/api2/json"],"fn":"NormalizeURL","from":{"file":"client_test.go","line":45,"source":"tests","test":"TestNormalizeURL"}}
+{"args":["https://10.0.0.2:8006/api2/json/"],"fn":"NormalizeURL","from":{"file":"client_test.go","line":45,"source":"tests","test":"TestNormalizeURL"}}
+{"args":["pve.lan:8006"],"fn":"NormalizeURL","from":{"file":"client_test.go","line":45,"source":"tests","test":"TestNormalizeURL"}}
+{"args":["https://proxy.lan/pve"],"fn":"NormalizeURL","from":{"file":"client_test.go","line":45,"source":"tests","test":"TestNormalizeURL"}}
+{"args":["  http://pve:8006  "],"fn":"NormalizeURL","from":{"file":"client_test.go","line":45,"source":"tests","test":"TestNormalizeURL"}}
+{"args":["ftp://pve:8006"],"fn":"NormalizeURL","from":{"file":"client_test.go","line":45,"source":"tests","test":"TestNormalizeURL"}}
+{"args":["https://"],"fn":"NormalizeURL","from":{"file":"client_test.go","line":45,"source":"tests","test":"TestNormalizeURL"}}
+{"args":["https://127.0.0.1:51390"],"fn":"NormalizeURL","from":{"file":"client_test.go","line":22,"source":"tests","test":"TestResources"}}
+{"args":["https://127.0.0.1:51392"],"fn":"NormalizeURL","from":{"file":"client_test.go","line":22,"source":"tests","test":"TestAPIErrors"}}
+{"args":["https://127.0.0.1:51394"],"fn":"NormalizeURL","from":{"file":"client_test.go","line":22,"source":"tests","test":"TestAPIErrors"}}
+{"args":["https://127.0.0.1:51396"],"fn":"NormalizeURL","from":{"file":"client_test.go","line":22,"source":"tests","test":"TestAPIErrors"}}
+{"args":["https://127.0.0.1:51398"],"fn":"NormalizeURL","from":{"file":"client_test.go","line":22,"source":"tests","test":"TestAPIErrors"}}
+{"args":["https://127.0.0.1:51400"],"fn":"NormalizeURL","from":{"file":"client_test.go","line":22,"source":"tests","test":"TestLocalNode"}}
+{"args":["https://127.0.0.1:51402"],"fn":"NormalizeURL","from":{"file":"client_test.go","line":22,"source":"tests","test":"TestLocalNode"}}
+{"args":["https://127.0.0.1:51404"],"fn":"NormalizeURL","from":{"file":"client_test.go","line":22,"source":"tests","test":"TestGuestStatusAndConfig"}}

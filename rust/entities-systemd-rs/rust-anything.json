@@ -1,0 +1,55 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "internal/entities/systemd/",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "entities-systemd-rs",
+  "exports": [
+    {
+      "name": "ParseServiceStatus",
+      "file": "internal/entities/systemd/systemd.go",
+      "line": 35,
+      "params": [
+        {
+          "name": "status",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(ServiceState)",
+      "prototype": "func ParseServiceStatus(status string) ServiceState"
+    },
+    {
+      "name": "ParseServiceSubState",
+      "file": "internal/entities/systemd/systemd.go",
+      "line": 55,
+      "params": [
+        {
+          "name": "subState",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(ServiceSubState)",
+      "prototype": "func ParseServiceSubState(subState string) ServiceSubState"
+    }
+  ],
+  "classes": [],
+  "js_only": [],
+  "end_state": "scaffold"
+}

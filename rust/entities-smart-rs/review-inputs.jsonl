@@ -1,0 +1,135 @@
+{"fn":"ParseSmartRawValueString","args":[" 42 "]}
+{"fn":"ParseSmartRawValueString","args":["\t42\n"]}
+{"fn":"ParseSmartRawValueString","args":["\n  123  \t"]}
+{"fn":"ParseSmartRawValueString","args":["  \t\r\n  "]}
+{"fn":"ParseSmartRawValueString","args":["\u00a0"]}
+{"fn":"ParseSmartRawValueString","args":["\u3000"]}
+{"fn":"ParseSmartRawValueString","args":["\u2028"]}
+{"fn":"ParseSmartRawValueString","args":["\u0085"]}
+{"fn":"ParseSmartRawValueString","args":["\u180e"]}
+{"fn":"ParseSmartRawValueString","args":["\u00a00x10"]}
+{"fn":"ParseSmartRawValueString","args":["  0x1f  "]}
+{"fn":"ParseSmartRawValueString","args":["\t0755\n"]}
+{"fn":"ParseSmartRawValueString","args":["  1_000 "]}
+{"fn":"ParseSmartRawValueString","args":["\u3000 42 \u3000"]}
+{"fn":"ParseSmartRawValueString","args":["\u202842\u2029"]}
+{"fn":"ParseSmartRawValueString","args":["\u008542\u0085"]}
+{"fn":"ParseSmartRawValueString","args":["42\u00a0"]}
+{"fn":"ParseSmartRawValueString","args":["\u200b42"]}
+{"fn":"ParseSmartRawValueString","args":["\ufeff42"]}
+{"fn":"ParseSmartRawValueString","args":["\u00a042h"]}
+{"fn":"ParseSmartRawValueString","args":["42h\u00a0"]}
+{"fn":"ParseSmartRawValueString","args":["1_000"]}
+{"fn":"ParseSmartRawValueString","args":["1__000"]}
+{"fn":"ParseSmartRawValueString","args":["_100"]}
+{"fn":"ParseSmartRawValueString","args":["100_"]}
+{"fn":"ParseSmartRawValueString","args":["0_1"]}
+{"fn":"ParseSmartRawValueString","args":["0_755"]}
+{"fn":"ParseSmartRawValueString","args":["0x_1"]}
+{"fn":"ParseSmartRawValueString","args":["0x1_2"]}
+{"fn":"ParseSmartRawValueString","args":["0X_ff"]}
+{"fn":"ParseSmartRawValueString","args":["0b1_01"]}
+{"fn":"ParseSmartRawValueString","args":["0o1_7"]}
+{"fn":"ParseSmartRawValueString","args":["1_0h"]}
+{"fn":"ParseSmartRawValueString","args":["1_0.5h"]}
+{"fn":"ParseSmartRawValueString","args":["0x1_0p0h"]}
+{"fn":"ParseSmartRawValueString","args":["0x1__0p0h"]}
+{"fn":"ParseSmartRawValueString","args":["0x1f"]}
+{"fn":"ParseSmartRawValueString","args":["0X1F"]}
+{"fn":"ParseSmartRawValueString","args":["0x10"]}
+{"fn":"ParseSmartRawValueString","args":["0x"]}
+{"fn":"ParseSmartRawValueString","args":["0x0"]}
+{"fn":"ParseSmartRawValueString","args":["0x10000000000000000"]}
+{"fn":"ParseSmartRawValueString","args":["0xffffffffffffffff"]}
+{"fn":"ParseSmartRawValueString","args":["0755"]}
+{"fn":"ParseSmartRawValueString","args":["0755 "]}
+{"fn":"ParseSmartRawValueString","args":["08"]}
+{"fn":"ParseSmartRawValueString","args":["09"]}
+{"fn":"ParseSmartRawValueString","args":["00"]}
+{"fn":"ParseSmartRawValueString","args":["0b101"]}
+{"fn":"ParseSmartRawValueString","args":["0B101"]}
+{"fn":"ParseSmartRawValueString","args":["0b2"]}
+{"fn":"ParseSmartRawValueString","args":["0b"]}
+{"fn":"ParseSmartRawValueString","args":["0o17"]}
+{"fn":"ParseSmartRawValueString","args":["0O17"]}
+{"fn":"ParseSmartRawValueString","args":["0o8"]}
+{"fn":"ParseSmartRawValueString","args":["010"]}
+{"fn":"ParseSmartRawValueString","args":["+42"]}
+{"fn":"ParseSmartRawValueString","args":["-42"]}
+{"fn":"ParseSmartRawValueString","args":["+0x1f"]}
+{"fn":"ParseSmartRawValueString","args":["-0x1f"]}
+{"fn":"ParseSmartRawValueString","args":["+ 42"]}
+{"fn":"ParseSmartRawValueString","args":["- 42"]}
+{"fn":"ParseSmartRawValueString","args":["+"]}
+{"fn":"ParseSmartRawValueString","args":["-"]}
+{"fn":"ParseSmartRawValueString","args":["--7"]}
+{"fn":"ParseSmartRawValueString","args":["+-7"]}
+{"fn":"ParseSmartRawValueString","args":["-123"]}
+{"fn":"ParseSmartRawValueString","args":["-18446744073709551615"]}
+{"fn":"ParseSmartRawValueString","args":["-0"]}
+{"fn":"ParseSmartRawValueString","args":["-5h"]}
+{"fn":"ParseSmartRawValueString","args":["-0.5h"]}
+{"fn":"ParseSmartRawValueString","args":["-1.9h"]}
+{"fn":"ParseSmartRawValueString","args":["+5h"]}
+{"fn":"ParseSmartRawValueString","args":["-5xh"]}
+{"fn":"ParseSmartRawValueString","args":["5h"]}
+{"fn":"ParseSmartRawValueString","args":["18446744073709551615"]}
+{"fn":"ParseSmartRawValueString","args":["18446744073709551616"]}
+{"fn":"ParseSmartRawValueString","args":["18446744073709551616 7"]}
+{"fn":"ParseSmartRawValueString","args":["999999999999999999999999999999"]}
+{"fn":"ParseSmartRawValueString","args":["999999999999999999999 42"]}
+{"fn":"ParseSmartRawValueString","args":["18446744073709551616h"]}
+{"fn":"ParseSmartRawValueString","args":["1e400h"]}
+{"fn":"ParseSmartRawValueString","args":["1e-400h"]}
+{"fn":"ParseSmartRawValueString","args":["123abc"]}
+{"fn":"ParseSmartRawValueString","args":["123h"]}
+{"fn":"ParseSmartRawValueString","args":["123h45m"]}
+{"fn":"ParseSmartRawValueString","args":["123h45m6s"]}
+{"fn":"ParseSmartRawValueString","args":["0h+0m+0.000s"]}
+{"fn":"ParseSmartRawValueString","args":["123H"]}
+{"fn":"ParseSmartRawValueString","args":["h123"]}
+{"fn":"ParseSmartRawValueString","args":["abc123def"]}
+{"fn":"ParseSmartRawValueString","args":["12.34"]}
+{"fn":"ParseSmartRawValueString","args":["12.34h"]}
+{"fn":"ParseSmartRawValueString","args":["0x1p4h"]}
+{"fn":"ParseSmartRawValueString","args":["0x1.8p1h"]}
+{"fn":"ParseSmartRawValueString","args":["0x1p-1074h"]}
+{"fn":"ParseSmartRawValueString","args":["1e3h"]}
+{"fn":"ParseSmartRawValueString","args":["1.5h"]}
+{"fn":"ParseSmartRawValueString","args":["1.9h"]}
+{"fn":"ParseSmartRawValueString","args":["1.h"]}
+{"fn":"ParseSmartRawValueString","args":[".5h"]}
+{"fn":"ParseSmartRawValueString","args":["Infh"]}
+{"fn":"ParseSmartRawValueString","args":["+Infh"]}
+{"fn":"ParseSmartRawValueString","args":["-Infh"]}
+{"fn":"ParseSmartRawValueString","args":["infinityh"]}
+{"fn":"ParseSmartRawValueString","args":["+infinityh"]}
+{"fn":"ParseSmartRawValueString","args":["NaNh"]}
+{"fn":"ParseSmartRawValueString","args":["nanh"]}
+{"fn":"ParseSmartRawValueString","args":["-NaNh"]}
+{"fn":"ParseSmartRawValueString","args":["+NaNh"]}
+{"fn":"ParseSmartRawValueString","args":["Infinity"]}
+{"fn":"ParseSmartRawValueString","args":["NaN"]}
+{"fn":"ParseSmartRawValueString","args":["Inf"]}
+{"fn":"ParseSmartRawValueString","args":["1e999h"]}
+{"fn":"ParseSmartRawValueString","args":["0x1p1024h"]}
+{"fn":"ParseSmartRawValueString","args":["0x0p999999h"]}
+{"fn":"ParseSmartRawValueString","args":["-0x0p0h"]}
+{"fn":"ParseSmartRawValueString","args":["0x1.fffffffffffffp1023h"]}
+{"fn":"ParseSmartRawValueString","args":["１２３"]}
+{"fn":"ParseSmartRawValueString","args":["١٢٣"]}
+{"fn":"ParseSmartRawValueString","args":["१२३"]}
+{"fn":"ParseSmartRawValueString","args":["𝟜𝟝𝟞"]}
+{"fn":"ParseSmartRawValueString","args":["٣٤ 42"]}
+{"fn":"ParseSmartRawValueString","args":["42\u00a043"]}
+{"fn":"ParseSmartRawValueString","args":["123\u3000456"]}
+{"fn":"ParseSmartRawValueString","args":["café42"]}
+{"fn":"ParseSmartRawValueString","args":["😀7😀"]}
+{"fn":"ParseSmartRawValueString","args":["日本語123"]}
+{"fn":"ParseSmartRawValueString","args":["ß123"]}
+{"fn":"ParseSmartRawValueString","args":["4\u06002"]}
+{"fn":"ParseSmartRawValueString","args":["12\u200934"]}
+{"fn":"ParseSmartRawValueString","args":["12\u066034"]}
+{"fn":"ParseSmartRawValueString","args":["abc\u00a0def"]}
+{"fn":"ParseSmartRawValueString","args":["١٢٣h"]}
+{"fn":"ParseSmartRawValueString","args":["１２３h"]}

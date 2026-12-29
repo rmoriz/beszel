@@ -1,0 +1,55 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "internal/entities/container/",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "entities-container-rs",
+  "exports": [
+    {
+      "name": "IsStoppedStatus",
+      "file": "internal/entities/container/container.go",
+      "line": 225,
+      "params": [
+        {
+          "name": "status",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func IsStoppedStatus(status string) bool"
+    },
+    {
+      "name": "IsCrashedStatus",
+      "file": "internal/entities/container/container.go",
+      "line": 236,
+      "params": [
+        {
+          "name": "status",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(bool)",
+      "prototype": "func IsCrashedStatus(status string) bool"
+    }
+  ],
+  "classes": [],
+  "js_only": [],
+  "end_state": "scaffold"
+}

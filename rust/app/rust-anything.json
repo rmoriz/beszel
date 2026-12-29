@@ -1,0 +1,60 @@
+{
+  "schema": "rust-anything/front-door@1",
+  "name": "hub",
+  "commands": [],
+  "units": [
+    {
+      "name": "hub-systems",
+      "crate": "hub-systems-rs",
+      "path": "../hub-systems-rs",
+      "commands": [],
+      "routes": [
+        "*"
+      ],
+      "switch": "RUST_ANYTHING_UNIT_HUB_SYSTEMS"
+    }
+  ],
+  "lifted": true,
+  "kind": "http",
+  "routes": [
+    "GET /api/health",
+    "GET /api/beszel/first-run",
+    "GET /api/beszel/info",
+    "GET /api/beszel/getkey",
+    "POST /api/collections/users/auth-with-password",
+    "GET /",
+    "GET /nope",
+    "GET /static/manifest.json",
+    "GET /api/collections/users/records",
+    "GET /api/collections/systems/records",
+    "GET /api/collections/systems/records/testsystem00001",
+    "GET /api/collections/network_monitors/records",
+    "GET /api/collections/alerts/records",
+    "GET /api/collections/quiet_hours/records",
+    "GET /api/collections/fingerprints/records",
+    "GET /api/collections/user_settings/records",
+    "GET /api/beszel/heartbeat-status",
+    "GET /api/beszel/config-yaml",
+    "GET /api/beszel/universal-token",
+    "POST /api/beszel/universal-token",
+    "POST /api/beszel/create-user",
+    "POST /api/beszel/api-keys",
+    "GET /api/collections/nope/records",
+    "POST /api/beszel/test-notification",
+    "GET /api/beszel/containers/logs",
+    "GET /api/beszel/systemd/info",
+    "GET /api/beszel/package-updates",
+    "GET /api/beszel/proxmox/guest",
+    "POST /api/beszel/user-alerts",
+    "DELETE /api/beszel/user-alerts",
+    "POST /api/collections/systems/records",
+    "GET /api/collections/systems/records/fe1dmb6v43hl5a0",
+    "PATCH /api/collections/systems/records/fe1dmb6v43hl5a0",
+    "DELETE /api/collections/systems/records/fe1dmb6v43hl5a0",
+    "POST /api/collections/quiet_hours/records",
+    "DELETE /api/collections/quiet_hours/records/ewk4189g47",
+    "POST /api/collections/network_monitors/records",
+    "DELETE /api/collections/network_monitors/records/be83a937",
+    "POST /api/collections/fingerprints/records"
+  ]
+}

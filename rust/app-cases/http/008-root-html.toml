@@ -1,0 +1,16 @@
+[request]
+method = "GET"
+path = "/"
+
+[response]
+status = 200
+literal = ["effects"]
+optional_headers = []
+
+[response.headers]
+content-type = "text/html; charset=utf-8"
+cross-origin-opener-policy = "same-origin"
+vary = "Origin"
+x-content-type-options = "nosniff"
+x-frame-options = "SAMEORIGIN"
+x-xss-protection = "1; mode=block"

@@ -1,0 +1,63 @@
+{
+  "unit": "internal/email/",
+  "files": 7,
+  "fingerprint": "af878b9c872544ce",
+  "file_sha256": {
+    "go.mod": "20e7c15a036061afca1de98b29491b86510a71ffcc058bc4fb4f4dd21c7ec79f",
+    "go.sum": "00d07756de1cb419f6132d6be01e13261f2897fb7fb2c3771e535f8248eaa982",
+    "internal/email/alert.html": "34968aaf38d6f1bd1c50b19a87af4eb56d2b858f6dfe599754c06441474b428f",
+    "internal/email/auth_email_test.go": "7bb36de135ca85f91bce93a58adb89804044d679358767a748346bafe6aac401",
+    "internal/email/email.go": "b9485d0e53827d17dec1df7390043fd08556457b5224c1bea55287c444ed7c18",
+    "internal/email/email_test.go": "49325259a34893bf3cdb40e46bf18351084c86d9274e0b9af2220df0c70c501a",
+    "internal/email/layout.html": "eb77bfe7d3cf820c7e96ba42350d68f53ffdf8f77c185baf071be9ff08058155"
+  },
+  "closure": 2,
+  "producer": {
+    "version": "6.4.0",
+    "sha256": "f5b81639af78f719accc38ed2ad4f6a6ed48dcaa8aec4b92099d8f1ff0cd95af",
+    "target": "aarch64-macos"
+  },
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": false,
+    "no_messages": false
+  },
+  "time_zone": {
+    "TZ": null,
+    "localtime": "Europe/Berlin"
+  },
+  "locale": {
+    "LC_ALL": "en_US.UTF-8",
+    "LC_CTYPE": null,
+    "LC_MESSAGES": null,
+    "LANG": "de_DE.UTF-8"
+  },
+  "cases": 231,
+  "cases_hash": "0c331c71c161d248",
+  "generated": 236,
+  "dropped": 0,
+  "inapplicable": 5,
+  "explored": [],
+  "sources": true,
+  "runtime": {
+    "program": "go",
+    "version": "go version go1.27.5 darwin/arm64"
+  },
+  "invocation": {
+    "args": [
+      "record",
+      "rust/email-rs",
+      "--from-tests",
+      "--inputs",
+      "/private/var/folders/yv/wmw_npmn7y5c2lwxjywt_f800000gn/T/opencode/email-inputs.jsonl",
+      "--",
+      "go",
+      "test",
+      "-tags",
+      "testing",
+      "./internal/email"
+    ],
+    "cwd": "../.."
+  }
+}

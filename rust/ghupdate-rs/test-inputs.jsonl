@@ -1,0 +1,29 @@
+{"fn":"ColorPrint","args":["\u001b[33m","hello"]}
+{"fn":"ColorPrint","args":["\u001b[32m","Update completed successfully!"]}
+{"fn":"ColorPrint","args":["\u001b[90m","---"]}
+{"fn":"ColorPrint","args":["","empty color"]}
+{"fn":"ColorPrint","args":["\u001b[36m",""]}
+{"fn":"ColorPrint","args":["",""]}
+{"fn":"ColorPrint","args":["\u001b[33m","héllo… ünicode"]}
+{"fn":"ColorPrint","args":["color","line1\nline2"]}
+{"fn":"ColorPrint","args":["\u001b[33m","quote \" and ' and \\ backslash"]}
+{"fn":"ColorPrint","args":["\u001b[33m","\u001b[0m reset already\u001b[0m"]}
+{"fn":"ColorPrint","args":["\u001b[33m","tab\tand\rreturn"]}
+{"fn":"HandleSELinuxContext","args":[""]}
+{"fn":"HandleSELinuxContext","args":["/"]}
+{"fn":"HandleSELinuxContext","args":["/usr/local/bin/beszel"]}
+{"fn":"HandleSELinuxContext","args":["/nonexistent/path/binary"]}
+{"fn":"HandleSELinuxContext","args":["/tmp/path with spaces/beszel agent"]}
+{"fn":"HandleSELinuxContext","args":["/tmp/quotes'\"$path/beszel"]}
+{"fn":"HandleSELinuxContext","args":["/tmp/ünicode-路径/二进制"]}
+{"fn":"HandleSELinuxContext","args":["relative/path/binary"]}
+{"fn":"HandleSELinuxContext","args":["./beszel"]}
+{"fn":"HandleSELinuxContext","args":["../beszel"]}
+{"fn":"HandleSELinuxContext","args":["getenforce"]}
+{"fn":"HandleSELinuxContext","args":["semanage"]}
+{"fn":"HandleSELinuxContext","args":["restorecon"]}
+{"fn":"HandleSELinuxContext","args":["chcon"]}
+{"fn":"HandleSELinuxContext","args":["/usr/sbin/semanage"]}
+{"fn":"HandleSELinuxContext","args":["/usr/sbin/restorecon"]}
+{"fn":"HandleSELinuxContext","args":["/usr/bin/chcon"]}
+{"fn":"HandleSELinuxContext","args":["line\nbreak\tpath"]}

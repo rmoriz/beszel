@@ -1,0 +1,9 @@
+{
+  "schema": "rust-anything-cases/1",
+  "cases": {
+    "version": {
+      "digest": "0a4dbac673fbcc62f1b8b7bfac9a3b18a6ae37a638c68b92bd5232e300fb6e32",
+      "wild": []
+    }
+  }
+}

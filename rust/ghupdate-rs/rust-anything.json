@@ -1,0 +1,82 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "internal/ghupdate/",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "ghupdate-rs",
+  "exports": [
+    {
+      "name": "ColorPrint",
+      "file": "internal/ghupdate/ghupdate.go",
+      "line": 38,
+      "params": [
+        {
+          "name": "color",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        },
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "void",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "prints": true,
+      "native_return": "()",
+      "prototype": "func ColorPrint(color, text string)"
+    },
+    {
+      "name": "HandleSELinuxContext",
+      "file": "internal/ghupdate/selinux.go",
+      "line": 10,
+      "params": [
+        {
+          "name": "path",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false,
+          "native_type": "string"
+        }
+      ],
+      "returns": "void",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(error)",
+      "prototype": "func HandleSELinuxContext(path string) error"
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "ColorPrintf",
+      "file": "internal/ghupdate/ghupdate.go",
+      "line": 42,
+      "reason": "is variadic"
+    },
+    {
+      "name": "Update",
+      "file": "internal/ghupdate/ghupdate.go",
+      "line": 89,
+      "reason": "uses the type `Config`, which is not a struct of plain fields declared in this file"
+    },
+    {
+      "name": "FetchLatestRelease",
+      "file": "internal/ghupdate/ghupdate.go",
+      "line": 246,
+      "reason": "uses `context.Context` from another package"
+    }
+  ],
+  "end_state": "scaffold"
+}

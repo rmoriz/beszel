@@ -1,0 +1,48 @@
+{"fn":"NormalizeTags","args":[null]}
+{"fn":"NormalizeTags","args":[[]]}
+{"fn":"NormalizeTags","args":[[""]]}
+{"fn":"NormalizeTags","args":[["   "]]}
+{"fn":"NormalizeTags","args":[["\t\n\u000b\u000c\r \u0085\u00a0\u1680\u2000\u2001\u2002\u2003\u2004\u2005\u2006\u2007\u2008\u2009\u200a\u2028\u2029\u202f\u205f\u3000"]]}
+{"fn":"NormalizeTags","args":[["\u001c\u001d\u001e\u001f"]]}
+{"fn":"NormalizeTags","args":[["  prod ", "eu   west"]]}
+{"fn":"NormalizeTags","args":[["\u00a0a\u2003b\u3000"]]}
+{"fn":"NormalizeTags","args":[["İ", "i", "I", "ı"]]}
+{"fn":"NormalizeTags","args":[["Σ", "σ", "ς", "ΣΑΣ"]]}
+{"fn":"NormalizeTags","args":[["ΣΑΣ", "σασ"]]}
+{"fn":"NormalizeTags","args":[["ß", "SS", "ss"]]}
+{"fn":"NormalizeTags","args":[["a,b"]]}
+{"fn":"NormalizeTags","args":[["a", "b,c"]]}
+{"fn":"NormalizeTags","args":[["a , b"]]}
+{"fn":"NormalizeTags","args":[[" , "]]}
+{"fn":"NormalizeTags","args":[["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"]]}
+{"fn":"NormalizeTags","args":[["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"]]}
+{"fn":"NormalizeTags","args":[["éééééééééééééééééééééééééééééééé"]]}
+{"fn":"NormalizeTags","args":[["ééééééééééééééééééééééééééééééééé"]]}
+{"fn":"NormalizeTags","args":[["😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀"]]}
+{"fn":"NormalizeTags","args":[["😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀"]]}
+{"fn":"NormalizeTags","args":[["e\u0301e\u0301e\u0301e\u0301e\u0301e\u0301e\u0301e\u0301e\u0301e\u0301e\u0301e\u0301e\u0301e\u0301e\u0301e\u0301"]]}
+{"fn":"NormalizeTags","args":[["e\u0301e\u0301e\u0301e\u0301e\u0301e\u0301e\u0301e\u0301e\u0301e\u0301e\u0301e\u0301e\u0301e\u0301e\u0301e\u0301e\u0301"]]}
+{"fn":"NormalizeTags","args":[[",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"]]}
+{"fn":"NormalizeTags","args":[["a ", "A", " a"]]}
+{"fn":"NormalizeTags","args":[["a\tb", "c\nd"]]}
+{"fn":"NormalizeTags","args":[["t1","t2","t3","t4","t5","t6","t7","t8","t9","t10","t11","t12","t13","t14","t15","t16","t17","t18","t19","t20"]]}
+{"fn":"NormalizeTags","args":[["t1","t2","t3","t4","t5","t6","t7","t8","t9","t10","t11","t12","t13","t14","t15","t16","t17","t18","t19","t20","t21"]]}
+{"fn":"NormalizeTags","args":[["t1","t2","t3","t4","t5","t6","t7","t8","t9","t10","t11","t12","t13","t14","t15","t16","t17","t18","t19","t20","T1"]]}
+{"fn":"NormalizeTags","args":[["杜", "ド", "日本語"]]}
+{"fn":"ProxmoxGuestId","args":["system-id",0]}
+{"fn":"ProxmoxGuestId","args":["system-id",1]}
+{"fn":"ProxmoxGuestId","args":["system-id",100]}
+{"fn":"ProxmoxGuestId","args":["system-id",4294967295]}
+{"fn":"ProxmoxGuestId","args":["system-id",4294967294]}
+{"fn":"ProxmoxGuestId","args":["system-id",2147483648]}
+{"fn":"ProxmoxGuestId","args":["",0]}
+{"fn":"ProxmoxGuestId","args":["",123]}
+{"fn":"ProxmoxGuestId","args":["",4294967295]}
+{"fn":"ProxmoxGuestId","args":["sys",4294967295]}
+{"fn":"ProxmoxGuestId","args":["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",42]}
+{"fn":"ProxmoxGuestId","args":["système-äöü-日本語-😀",100]}
+{"fn":"ProxmoxGuestId","args":["İstanbul/ΣΑΣ",0]}
+{"fn":"ProxmoxGuestId","args":["id with spaces",42]}
+{"fn":"ProxmoxGuestId","args":["a",100]}
+{"fn":"ProxmoxGuestId","args":["b",100]}
+{"fn":"ProxmoxGuestId","args":["a\u0000b",42]}

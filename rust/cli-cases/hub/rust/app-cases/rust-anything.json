@@ -1,0 +1,24 @@
+{
+  "schema": "rust-anything/app-cases@1",
+  "name": "go-hub",
+  "run": [
+    "../../record/go-hub.sh"
+  ],
+  "timeout_secs": 30,
+  "effects": {
+    "db_dump": "sqlite3 data/data.db \"SELECT email, verified, CASE WHEN updated = created THEN 'initial' ELSE 'changed' END FROM _superusers ORDER BY email;\"",
+    "dumped": [
+      "data/data.db"
+    ]
+  },
+  "fresh": [
+    "data"
+  ],
+  "recorded": [
+    "version",
+    "superuser-create",
+    "superuser-update",
+    "superuser-upsert",
+    "superuser-delete"
+  ]
+}

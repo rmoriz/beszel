@@ -1,0 +1,4 @@
+bin.name = "go-hub"
+args = ["--dir", "data", "superuser", "upsert", "fourth@example.com", "password789"]
+status.code = 0
+fs.sandbox = true

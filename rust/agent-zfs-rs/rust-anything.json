@@ -1,0 +1,77 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "agent/zfs/",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "agent-zfs-rs",
+  "exports": [
+    {
+      "name": "PoolStats",
+      "file": "agent/zfs/zfs.go",
+      "line": 73,
+      "params": [],
+      "returns": "({ DisplayName: string; MountID: string; IODevice: string; Raw: boolean; Name: string; Size: int; Alloc: int; Free: int; Health: string })[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "([]PoolStat, error)",
+      "prototype": "func PoolStats() ([]PoolStat, error)"
+    },
+    {
+      "name": "Datasets",
+      "file": "agent/zfs/zfs.go",
+      "line": 141,
+      "params": [],
+      "returns": "({ Name: string; Used: int; Avail: int; Mountpoint: string })[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "([]Dataset, error)",
+      "prototype": "func Datasets() ([]Dataset, error)"
+    },
+    {
+      "name": "PoolStatuses",
+      "file": "agent/zfs/zfs_status.go",
+      "line": 45,
+      "params": [],
+      "returns": "({ Name: string; State: string; Status: string; Scrub: { State: string; Progress: string; Errors: int }; Vdevs: ({ Name: string; State: string; ReadErrs: int; WriteErrs: int; ChecksumErrs: int })[] })[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "([]PoolStatus, error)",
+      "prototype": "func PoolStatuses() ([]PoolStatus, error)"
+    },
+    {
+      "name": "ARCSize",
+      "file": "agent/zfs/zfs_unsupported.go",
+      "line": 7,
+      "params": [],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "(uint64, error)",
+      "prototype": "func ARCSize() (uint64, error)"
+    },
+    {
+      "name": "PoolKernelStats",
+      "file": "agent/zfs/zfs_unsupported.go",
+      "line": 11,
+      "params": [],
+      "returns": "({ Name: string; Health: string; NRead: int; NWrite: int })[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "([]PoolKernelStat, error)",
+      "prototype": "func PoolKernelStats() ([]PoolKernelStat, error)"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

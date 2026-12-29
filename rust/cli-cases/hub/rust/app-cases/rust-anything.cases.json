@@ -1,0 +1,25 @@
+{
+  "schema": "rust-anything-cases/1",
+  "cases": {
+    "superuser-create": {
+      "digest": "4064dd690d99174b488b10b52be6994536761993de00a8c7157000b2003bef0b",
+      "wild": []
+    },
+    "superuser-delete": {
+      "digest": "0cd762353690ed2477450f918802215cd33d125ecd1a39b35857ea75e4f199a9",
+      "wild": []
+    },
+    "superuser-update": {
+      "digest": "ed4dc4ffc3ae56120cf399051436e5dd0be5f20290a51df988d290d473ab93ce",
+      "wild": []
+    },
+    "superuser-upsert": {
+      "digest": "ad9afdd1f6eee554b555c541e070aae1635addf74d8c47aa4bab4f4239d50722",
+      "wild": []
+    },
+    "version": {
+      "digest": "ac72e49b5e13005640ee703f09f82adf05cd0c2cbab041256f043c960a8261da",
+      "wild": []
+    }
+  }
+}

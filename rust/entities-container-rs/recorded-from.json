@@ -1,0 +1,53 @@
+{
+  "unit": "internal/entities/container/",
+  "files": 4,
+  "fingerprint": "7ec62acff7cecd56",
+  "file_sha256": {
+    "go.mod": "20e7c15a036061afca1de98b29491b86510a71ffcc058bc4fb4f4dd21c7ec79f",
+    "go.sum": "00d07756de1cb419f6132d6be01e13261f2897fb7fb2c3771e535f8248eaa982",
+    "internal/entities/container/container.go": "b118349458659575ce8da493dc0f36836ad649b9c378f62964ba904167a2c98e",
+    "internal/entities/container/container_test.go": "4cdaa4b8f42fa3fef43be1694722d0b22e6cc0e49dd5e08fd9381777684963b7"
+  },
+  "closure": 2,
+  "producer": {
+    "version": "6.4.0",
+    "sha256": "f5b81639af78f719accc38ed2ad4f6a6ed48dcaa8aec4b92099d8f1ff0cd95af",
+    "target": "aarch64-macos"
+  },
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": false,
+    "no_messages": false
+  },
+  "time_zone": {
+    "TZ": null,
+    "localtime": "Europe/Berlin"
+  },
+  "locale": {
+    "LC_ALL": "en_US.UTF-8",
+    "LC_CTYPE": null,
+    "LC_MESSAGES": null,
+    "LANG": "de_DE.UTF-8"
+  },
+  "cases": 487,
+  "cases_hash": "c54ba8511c42c2ed",
+  "generated": 487,
+  "dropped": 0,
+  "inapplicable": 0,
+  "explored": [],
+  "sources": true,
+  "runtime": {
+    "program": "go",
+    "version": "go version go1.27.5 darwin/arm64"
+  },
+  "invocation": {
+    "args": [
+      "record",
+      "rust/entities-container-rs",
+      "--inputs",
+      "rust/entities-container-rs/extra-inputs.jsonl"
+    ],
+    "cwd": "../.."
+  }
+}

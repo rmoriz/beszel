@@ -1,0 +1,57 @@
+profile = { release.lto = true, release.codegen-units = 1 }
+[package]
+name = "hub"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.94"
+publish = false
+description = "Native pure-Rust Beszel hub (PocketBase-compatible subset + Beszel API)"
+
+[[bin]]
+name = "hub"
+path = "src/main.rs"
+
+[dependencies]
+tokio = { version = "1.55", features = ["macros", "rt-multi-thread", "net", "signal", "time"] }
+tokio-stream = { version = "0.1", features = ["sync"] }
+axum = { version = "0.8", features = ["ws"] }
+tower-http = { version = "0.7", features = ["set-header"] }
+sqlx = { version = "0.9", features = ["runtime-tokio", "sqlite-bundled"] }
+bcrypt = "0.19"
+jsonwebtoken = { version = "12", features = ["rust_crypto"] }
+rand = "0.9"
+uuid = { version = "1", features = ["v4"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+ssh-key = { version = "0.7.0-rc.12", features = ["ed25519", "getrandom", "rsa"] }
+russh = { version = "0.65", default-features = false, features = ["aws-lc-rs"] }
+rust-embed = "8.14"
+mime_guess = "2.0"
+email-rs = { path = "../email-rs", default-features = false }
+lettre = { version = "0.11", default-features = false, features = ["builder", "smtp-transport", "tokio1-rustls", "aws-lc-rs", "webpki-roots"] }
+serde_yaml_ng = "0.10"
+reqwest = { version = "0.13", default-features = false, features = ["rustls", "json", "form"] }
+hub-systems-rs = { path = "../hub-systems-rs", default-features = false }
+records-rs = { path = "../records-rs" }
+base64 = "0.22"
+hmac = "0.13"
+sha2 = "0.11"
+x509-parser = "0.18"
+rumqttc = { version = "0.25", default-features = false, features = ["use-rustls"] }
+tokio-xmpp = { version = "6", features = ["insecure-tcp"] }
+futures = "0.3"
+tokio-rustls = "0.26"
+rustls-pemfile = "2"
+p256 = "0.14"
+rcgen = { version = "0.14", default-features = false, features = ["aws_lc_rs", "pem"] }
+multer = "3"
+aes = "0.9"
+flate2 = "1"
+minicbor = { version = "2", features = ["derive", "alloc", "std"] }
+ed25519-dalek = "3"
+md-5 = "0.11"
+duct = "1.1"
+tar = "0.4"
+zip = { version = "9", default-features = false, features = ["deflate"] }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "gif", "webp"] }

@@ -1,0 +1,56 @@
+{"fn": "GetFingerprint", "args": ["", "", ""]}
+{"fn": "GetFingerprint", "args": ["", "myhost", "mycpu"]}
+{"fn": "GetFingerprint", "args": ["/Users/rmoriz/Sync/Projekte/beszel/rust/agent-core-rs/testdata/saved", "", ""]}
+{"fn": "GetFingerprint", "args": ["/Users/rmoriz/Sync/Projekte/beszel/rust/agent-core-rs/testdata/trimmed", "", ""]}
+{"fn": "GetFingerprint", "args": ["/Users/rmoriz/Sync/Projekte/beszel/rust/agent-core-rs/testdata/empty", "", ""]}
+{"fn": "GetFingerprint", "args": ["/Users/rmoriz/Sync/Projekte/beszel/rust/agent-core-rs/testdata/space dir ünï/saved", "", ""]}
+{"fn": "GetFingerprint", "args": ["/nonexistent-beszel-agent-core-rs/dir", "", ""]}
+{"fn": "GetFingerprint", "args": ["/nonexistent-beszel-agent-core-rs/dir with space ü", "host", "cpu"]}
+{"fn": "GetFingerprint", "args": ["/nonexistent-beszel-agent-core-rs/数据 目录", "主机", "处理器"]}
+{"fn": "SaveFingerprint", "args": ["/Users/rmoriz/Sync/Projekte/beszel/rust/agent-core-rs/testdata/save", "first-fp"]}
+{"fn": "SaveFingerprint", "args": ["/Users/rmoriz/Sync/Projekte/beszel/rust/agent-core-rs/testdata/save", "second-fp"]}
+{"fn": "SaveFingerprint", "args": ["/Users/rmoriz/Sync/Projekte/beszel/rust/agent-core-rs/testdata/save", ""]}
+{"fn": "SaveFingerprint", "args": ["/Users/rmoriz/Sync/Projekte/beszel/rust/agent-core-rs/testdata/save", "multi\nline"]}
+{"fn": "SaveFingerprint", "args": ["/Users/rmoriz/Sync/Projekte/beszel/rust/agent-core-rs/testdata/save", "unicode-ü-数据"]}
+{"fn": "SaveFingerprint", "args": ["/Users/rmoriz/Sync/Projekte/beszel/rust/agent-core-rs/testdata/space dir ünï/save", "unicode save"]}
+{"fn": "SaveFingerprint", "args": ["/nonexistent-beszel-agent-core-rs/dir", "x"]}
+{"fn": "SaveFingerprint", "args": ["/nonexistent-beszel-agent-core-rs/dir with space ü", "x"]}
+{"fn": "SaveFingerprint", "args": ["/Users/rmoriz/Sync/Projekte/beszel/rust/agent-core-rs/testdata/afile/sub", "x"]}
+{"fn": "SaveFingerprint", "args": ["/Users/rmoriz/Sync/Projekte/beszel/rust/agent-core-rs/testdata/nonempty", "x"]}
+{"fn": "SaveFingerprint", "args": ["", "fp"]}
+{"fn": "DeleteFingerprint", "args": ["/Users/rmoriz/Sync/Projekte/beszel/rust/agent-core-rs/testdata/save"]}
+{"fn": "DeleteFingerprint", "args": ["/Users/rmoriz/Sync/Projekte/beszel/rust/agent-core-rs/testdata/save"]}
+{"fn": "DeleteFingerprint", "args": ["/Users/rmoriz/Sync/Projekte/beszel/rust/agent-core-rs/testdata/space dir ünï/save"]}
+{"fn": "DeleteFingerprint", "args": ["/nonexistent-beszel-agent-core-rs/dir"]}
+{"fn": "DeleteFingerprint", "args": ["/nonexistent-beszel-agent-core-rs/dir with space ü"]}
+{"fn": "DeleteFingerprint", "args": ["/Users/rmoriz/Sync/Projekte/beszel/rust/agent-core-rs/testdata/afile/sub"]}
+{"fn": "DeleteFingerprint", "args": ["/Users/rmoriz/Sync/Projekte/beszel/rust/agent-core-rs/testdata/nonempty"]}
+{"fn": "DeleteFingerprint", "args": [""]}
+{"fn": "GetAddress", "args": [""]}
+{"fn": "GetAddress", "args": ["8080"]}
+{"fn": "GetAddress", "args": ["/tmp/beszel.sock"]}
+{"fn": "GetAddress", "args": ["1.2.3.4:9090"]}
+{"fn": "GetAddress", "args": ["7070"]}
+{"fn": "GetAddress", "args": [":8080"]}
+{"fn": "GetAddress", "args": ["[2001:db8::1]:8080"]}
+{"fn": "GetAddress", "args": ["::"]}
+{"fn": "GetAddress", "args": ["127.0.0.1:"]}
+{"fn": "GetAddress", "args": ["a:b"]}
+{"fn": "GetAddress", "args": [" unix"]}
+{"fn": "GetAddress", "args": ["/tmp/a b/beszel.sock"]}
+{"fn": "GetAddress", "args": ["0"]}
+{"fn": "GetAddress", "args": ["/tmp/space dir ünï.sock"]}
+{"fn": "GetNetwork", "args": [""]}
+{"fn": "GetNetwork", "args": ["8080"]}
+{"fn": "GetNetwork", "args": ["1.2.3.4:8080"]}
+{"fn": "GetNetwork", "args": ["[2001:db8::1]:8080"]}
+{"fn": "GetNetwork", "args": ["/tmp/beszel.sock"]}
+{"fn": "GetNetwork", "args": ["/"]}
+{"fn": "GetNetwork", "args": ["relative/path"]}
+{"fn": "GetNetwork", "args": ["unix"]}
+{"fn": "GetNetwork", "args": ["tcp"]}
+{"fn": "GetNetwork", "args": ["/tmp/a b.sock"]}
+{"fn": "GetNetwork", "args": ["\\path"]}
+{"fn": "GetNetwork", "args": ["C:\\x"]}
+{"fn": "GetNetwork", "args": ["a/b"]}
+{"fn": "GetNetwork", "args": ["/tmp/space dir ünï.sock"]}

@@ -1,0 +1,30 @@
+[package]
+name = "records-rs"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.94"
+publish = false
+description = "Rust port of `internal/records/` (record rollups, averaging, retention deletion)"
+
+[lib]
+crate-type = ["rlib"]
+
+[dependencies]
+sqlx = { version = "0.9", features = ["runtime-tokio", "sqlite-bundled"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+rand = "0.9"
+
+[profile.release]
+lto = true
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+
+[lints.rust]
+unused_lifetimes = "warn"
+trivial_numeric_casts = "warn"
+
+[workspace]

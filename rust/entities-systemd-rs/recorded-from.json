@@ -1,0 +1,58 @@
+{
+  "unit": "internal/entities/systemd/",
+  "files": 4,
+  "fingerprint": "1220045bee26acf2",
+  "file_sha256": {
+    "go.mod": "20e7c15a036061afca1de98b29491b86510a71ffcc058bc4fb4f4dd21c7ec79f",
+    "go.sum": "00d07756de1cb419f6132d6be01e13261f2897fb7fb2c3771e535f8248eaa982",
+    "internal/entities/systemd/systemd.go": "2e1b3b5bf0c02d58383b118b4652e86936626d8bb5bb3093da83b9dfe2186d68",
+    "internal/entities/systemd/systemd_test.go": "9f52a846846fc18b60d979c8cc5735af6ec5d0fd9c3f4a6ccdab9bbe7de07fd8"
+  },
+  "closure": 2,
+  "producer": {
+    "version": "6.4.0",
+    "sha256": "f5b81639af78f719accc38ed2ad4f6a6ed48dcaa8aec4b92099d8f1ff0cd95af",
+    "target": "aarch64-macos"
+  },
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": false,
+    "no_messages": false
+  },
+  "time_zone": {
+    "TZ": null,
+    "localtime": "Europe/Berlin"
+  },
+  "locale": {
+    "LC_ALL": "en_US.UTF-8",
+    "LC_CTYPE": null,
+    "LC_MESSAGES": null,
+    "LANG": "de_DE.UTF-8"
+  },
+  "cases": 439,
+  "cases_hash": "497b6c0b4081c5cc",
+  "generated": 439,
+  "dropped": 0,
+  "inapplicable": 0,
+  "explored": [],
+  "sources": true,
+  "runtime": {
+    "program": "go",
+    "version": "go version go1.27.5 darwin/arm64"
+  },
+  "invocation": {
+    "args": [
+      "record",
+      "rust/entities-systemd-rs",
+      "--from-tests",
+      "--",
+      "go",
+      "test",
+      "-tags",
+      "testing",
+      "./internal/entities/systemd"
+    ],
+    "cwd": "../.."
+  }
+}

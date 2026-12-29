@@ -1,0 +1,19 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "internal/entities/proxmox/",
+  "language": "go",
+  "kind": "ffi",
+  "crate_name": "entities-proxmox-rs",
+  "exports": [],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "RunningStats",
+      "file": "internal/entities/proxmox/proxmox.go",
+      "line": 56,
+      "reason": "takes a slice of *Guest pointers"
+    }
+  ],
+  "end_state": "scaffold"
+}
