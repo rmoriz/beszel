@@ -216,8 +216,11 @@ remaining work for real feature and platform parity with the Go original. Sizes 
   Verified `cargo check --tests` for Windows GNU hub+agent (zig cc, including the embedded-asset
   build script path), FreeBSD hub+agent (zig cc) and OpenBSD hub+agent (nightly build-std +
   OpenBSD 8.0 headers). Actual VM execution: FreeBSD 14.4 arm64 and OpenBSD 8.0 arm64 both ran
-  the cross-built test binaries (agent 62+1, hub 116 tests) with all passing; Windows
-  build/test + LHM helper smoke are on the `windows-latest` CI runner (no local Windows VM).
+  the cross-built test binaries (agent 62+1, hub 116 tests) with all passing. Real
+  `windows-latest` CI execution also passed: LHM helper built (0 warnings/errors) and answered
+  `getTemps`, hub 116/116, agent 59/59 (Unix-only tests excluded) + fetchsmartctl 1/1; local
+  Windows VM was not available. Full final CI run: all jobs green except GitHub-hosted
+  `macos-15-intel` runner acquisition capacity (external; local macOS tests pass).
 - [x] **Agent CLI & tools** (M): agent CLI flags/subcommands (fingerprint/health/update,
   single-dash compatibility, hub URL/token/key handling), native `fetchsmartctl` binary with
   SHA-1/SHA-256 validation and skip-existing behavior, and packaging/install scripts.

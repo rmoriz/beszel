@@ -408,12 +408,21 @@ User must approve item-by-item:
     (`FreeBSD 14.4-RELEASE ... arm64`; `OpenBSD ... 8.0 GENERIC.MP#122 arm64`).
   - LHM helper built locally with .NET 9.0.321 and embedded; local Windows VM execution is not
     available, covered by CI `windows-latest` job with helper build/smoke step.
-- Windows CI evidence (run 52588981663, `windows-latest`): LHM helper `dotnet build` succeeded
-  with 0 warnings/0 errors and answered `getTemps`; hub tests **116/116 passed**; agent tests
-  **59/59 passed** (Unix-only socket/LHM-script tests excluded on Windows) plus fetchsmartctl
-  **1/1**; release builds succeeded. Windows workflow steps now use `shell: bash` so failing
-  tests fail the job, and SSH test inactivity timeout was raised to 60s because Windows sensor
-  collection (PowerShell/CIM) can exceed 5s.
+- Windows CI evidence (final run 52600826086, `windows-latest`): LHM helper `dotnet build`
+  succeeded with 0 warnings/0 errors and answered `getTemps`; hub tests **116/116 passed**;
+  agent tests **59/59 passed** (Unix-only socket/LHM-script tests excluded on Windows) plus
+  fetchsmartctl **1/1**; release builds succeeded. Windows workflow steps now use `shell: bash`
+  so failing tests fail the job, and SSH test inactivity timeout was raised to 60s because
+  Windows sensor collection (PowerShell/CIM) can exceed 5s.
+- Final CI run 52600826086 (fork `rmoriz/beszel`, branch `rust-port-ci`, commit
+  `e1214c7b`): hub job fully green (HTTP replay **93/93**, HTTP drift No drift, CLI replay
+  **5/5** and **1/1**, CLI drift No drift, obligations `GOOS=linux` green, CLI smoke PASS,
+  interop **5/5 PASS**), Windows/Ubuntu native green, FreeBSD/OpenBSD VM jobs green, cross
+  checks (aarch64/x86_64 Linux + FreeBSD) green, cargo-deny green. Only `native
+  (macos-15-intel)` was cancelled by GitHub with "not acquired by Runner of type hosted"
+  (hosted-runner capacity, not a test/code failure); local macOS arm64 tests/builds pass and
+  native CI release builds now disable LTO (`CARGO_PROFILE_RELEASE_LTO=false`) to avoid slow
+  Intel LTO compilation.
 - Obligations CI parity (ADR-049/050): CI runs on Linux and scans Linux-specific Go files
   (`battery_linux.go`, `btrfs_linux.go`, `cgroup_linux.go`, `zfs_linux.go`) in addition to the
   Darwin files scanned on macOS. The 21 additional Linux export/error-path obligations were
